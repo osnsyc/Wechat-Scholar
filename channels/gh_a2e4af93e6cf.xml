@@ -10,6 +10,30 @@
       <title>gh_a2e4af93e6cf</title>
     </image>
     <item>
+      <title><![CDATA[【ICLR2027投稿满分论文】上下文语言模型：让智能体自己编辑上下文，长任务不再只靠摘要]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/OjCID6HU81iaL2iba2r2WvvIwPeBWUjylLvI6mww4q5ccUtkzlYyAqYN7XnRxdCU1qDEJEicpauJbo14gwmQPR29LUsctqoiczGBqPghhhZvrH8/640?wxtype=jpeg&amp;wxfrom=0"/><p>导读智能体持续搜索、运行代码和调用工具时，上下文会不断增长。常见做法是由外部运行框架决定何时摘要、保留哪些消息、什么时候检索。但任务需求并不固定：有时必须逐字保留证据，有时只需修改一个状态，有时应该把</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzU2OTA0NzE2NA==&amp;mid=2247675917&amp;idx=1&amp;sn=6d848700b5582ae1822c7b62b34c9fcb&amp;chksm=fdc7176903542079d410042b185e078a7a260099e5344a32ed3d019db50bcd4608f0ab5f7be2&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sun, 29 Nov 2026 11:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[NeurIPS 2026口头报告｜技能越多越有用？统一目标强化学习与无监督技能预训练]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/OjCID6HU81jIuI2VibFrVKB3UxrJ1PFnXw5e55Qe9q5eBGtSjLqljDf1RPTkUSVDDyt6cMLbAjlWnxAw12RwibnTvLY9WcZmRwMdibGibhEdOMA/300?wxtype=jpeg&amp;wxfrom=0"/><p>导读无监督强化学习希望先学会一批可复用技能，再把技能用于下游任务。一个常见思路是最大化技能与行为之间的互信息：不同技能产生不同的行为，观察者便能判断智能体执行了哪个技能。但“行为容易区分”为什么意味着</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzU2OTA0NzE2NA==&amp;mid=2247675917&amp;idx=2&amp;sn=0b9fe7d12c96c77058355da363098ad3&amp;chksm=fd7aa4c1b0700044724243756f5cdabeda8605fffc64a4801909f2974ddbe13d772eaf5e931a&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sun, 29 Nov 2026 11:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[信通院等联合发布指南：智能体高质量数据集，到底该怎么建？]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/OjCID6HU81iaJB15eZZekx5BibZS0QU8zNazibTrcFg2h7B5ibJiblpfckaprVBEuqibpxNQyt1icDsgPCIiak5mcgwo7ytczZkeLoUEtrZJPkEHO6A/300?wxtype=jpeg&amp;wxfrom=0"/><p>导读企业已经积累了大量文档、工单和日志，为什么智能体仍然不会把任务做完？一个重要原因是：现有数据记录了知识和结果，却没有完整记录任务如何推进、工具为什么这样调用、失败后如何恢复，以及最终效果怎样验证。</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzU2OTA0NzE2NA==&amp;mid=2247675917&amp;idx=3&amp;sn=4d0b0b5256909ee38dbc6ff94d8d2fe3&amp;chksm=fddb90421e23ab659b1c37aae52053f12065432affbb70283eff4dab3589dac2db45552fbb02&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sun, 29 Nov 2026 11:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[2026必看AI干货!《大模型/AIGC/GPT-4/Transformer/DL/KG/NLP/CV AI+X》集合]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/AefvpgiaIPw3vtmBzicEHsOGAnzCphlwo85oj2micfcR5nLR0bO6Ev78qJ0nImoUNgZUsBXCCUvyWGpbgWITJ9EVA/300?wxtype=jpeg&amp;wxfrom=0"/><p>【导读】专知整理2025年来在DeepSeek/Sora/ChatGPT/GPT-4/Transformer/扩散模型/深度学习/机器学习/知识图谱/NLP/CV/因果推理的综述论文，欢迎大家查看！综</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzU2OTA0NzE2NA==&amp;mid=2247675917&amp;idx=4&amp;sn=253a9750264c5e3eebce67bb6616d19b&amp;chksm=fd8d16a15020414a9512bc77e7c7855a15f40ccdf2b4cd6349fcaae81c38b6fd074e7482387b&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sun, 29 Nov 2026 11:00:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[综述｜大模型强化学习运维：从训练配置到可信改进的全生命周期]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/OjCID6HU81guianGQnc8iaEf6qfGDPgvmqluztiaH31c4zZgyIrpyVQIxGyXBRgBJ4E6PnYQBKBsUXBCiaIUD2GxTxDqDYnrhzec7jSTJql9Stk/640?wxtype=jpeg&amp;wxfrom=0"/><p>导读大模型强化学习的难点，已经不只是“选哪种算法”。一次训练还需要协调生成、工具交互、奖励计算、梯度更新与模型评测：生成端可能等待长尾任务，训练端可能消费过时轨迹，评判器可能把投机行为当作进步，而更高</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzU2OTA0NzE2NA==&amp;mid=2247675904&amp;idx=1&amp;sn=61fa7682e51b9b993af54c00ad7d8b36&amp;chksm=fd0ce3c1a02366da5b8c1227dee8394d6c8f5b51537b3626b0d3e7e557aa6d3a23c6765039e6&amp;scene=0&amp;xtrack=1#rd</link>
@@ -284,30 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/OjCID6HU81gP0O6QvhvibDshicP9MUMxh9p7de8GevG2aH6wGibdjf9tfDcHLk6fPQ9pkeLh8QhT3Zs55olO7oXsetichhsOKVNI8nvRDt0mYw0/640?wxtype=jpeg&amp;wxfrom=0"/><p>综述｜从模型到系统：高效多模态学习的全栈路线图论文：From Models to Systems: A Comprehensive Survey of Efficient Multimodal Lea</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzU2OTA0NzE2NA==&amp;mid=2247675750&amp;idx=1&amp;sn=2110a905118a34cdd4fe60abd0daed79&amp;chksm=fd6fb9a301838a713ac6d89f726d33093ad12031edf1803bf758a9e718359b778534922135f8&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Sun, 20 Sep 2026 11:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[综述｜从参数到行为：大语言模型融合的统一框架与实践边界]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/OjCID6HU81jKRLSfAicXKribFvkHBMYZzkE7MFDFPVcDfG9ic0vYue6vLxss3N9NCPNE8XM8p91Jaj4KBwUa0zwWpjCvsKZexnPH3AJNn8J1Ys/300?wxtype=jpeg&amp;wxfrom=0"/><p>综述｜从参数到行为：大语言模型融合的统一框架与实践边界论文：From Parameters to Behaviors: A Survey of Model Fusion for Large Langu</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzU2OTA0NzE2NA==&amp;mid=2247675750&amp;idx=2&amp;sn=c618d35d1300cbfb1ba3f17d72c128db&amp;chksm=fd7f42e9fee0077c8fa4bd6f90aa686466180aaa68be3c0d32fbde3c17271e4ddba44d43c8dd&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sun, 20 Sep 2026 11:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[2026必看AI干货!《大模型/AIGC/GPT-4/Transformer/DL/KG/NLP/CV AI+X》集合]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/AefvpgiaIPw3vtmBzicEHsOGAnzCphlwo85oj2micfcR5nLR0bO6Ev78qJ0nImoUNgZUsBXCCUvyWGpbgWITJ9EVA/300?wxtype=jpeg&amp;wxfrom=0"/><p>【导读】专知整理2025年来在DeepSeek/Sora/ChatGPT/GPT-4/Transformer/扩散模型/深度学习/机器学习/知识图谱/NLP/CV/因果推理的综述论文，欢迎大家查看！综</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzU2OTA0NzE2NA==&amp;mid=2247675750&amp;idx=3&amp;sn=441570d5d37b9d4cec9f95cf98f9ba47&amp;chksm=fd7c320068d1b747261b179c92219380a2a6b8d6d17d97eb6855ea94412928fff23c2d07f41a&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sun, 20 Sep 2026 11:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[综述 | 具身智能世界模型：从可信预测、可控干预到行动效用]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/OjCID6HU81gJicxfoNhPUWRiaiaFNdvCKcGjNib8GHLtuibvkjMib58RxZD7hZnKHfLjwLFYYyJOQpCOBjCMHVz44q5pKEib8yRj9q6YVLkf3RyxlA/640?wxtype=jpeg&amp;wxfrom=0"/><p>综述 | 具身智能世界模型：从可信预测、可控干预到行动效用导读当人伸手拿起杯子时，通常不会在脑海中生成一段高清操作视频，而是预估重量、抓取阻力和接触结果，据此调整动作。这个例子提示我们：世界模型的价值</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzU2OTA0NzE2NA==&amp;mid=2247675740&amp;idx=1&amp;sn=9ebd9d869aa17203f171c68f6ee3e079&amp;chksm=fdb3272b1e9ab8c2273f246dc8e85f493627c1f8ebd599febf7388bf93a9521bf2d962586764&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 18 Sep 2026 11:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[综述 | 生成式物理人工智能：五类模型、系统架构与落地挑战]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/OjCID6HU81hYokIiatCicOT4qDy9aic2h0pf9sQiah2fZ9b8rcVYRia2TaBiaxFnx0icM8PL3bTKXyeazrp629L63ghnOjlsCZaPbJqGJyicpnVNQFc/300?wxtype=jpeg&amp;wxfrom=0"/><p>综述 | 生成式物理人工智能：五类模型、系统架构与落地挑战导读生成式人工智能正在从生成文本和图像，走向生成机器人动作、连续轨迹和环境未来。但这一步并非简单地给大模型接上机械臂：物理系统需要同时处理感知</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzU2OTA0NzE2NA==&amp;mid=2247675740&amp;idx=2&amp;sn=c711a1070b076e6f1505434f9902fc76&amp;chksm=fd950fed304e378bca8351d0570280695de6ded8dd246e66f27e1e1ae6a36f422f48cd746891&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 18 Sep 2026 11:00:00 +0800</pubDate>
     </item>
   </channel>
 </rss>
