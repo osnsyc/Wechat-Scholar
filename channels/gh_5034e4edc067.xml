@@ -10,6 +10,12 @@
       <title>gh_5034e4edc067</title>
     </image>
     <item>
+      <title><![CDATA[24KB 纯汇编系统，开机直接跑 Qwen3-0.6B]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/QsOstc0fpvkLF1TaPVTAbiaLUad052iaYqCnX212g68HWGx0PwdvMNrbVnFKib6O88yzLiaWNhulwLaCWJVZ7Zk68jbaXsnBjdGN8icWdzVlFUvM/640?wxtype=jpeg&amp;wxfrom=0"/><p>开发者 Alexey Fateev 最近把 Qwen3-0.6B 装进了一套自己写的操作系统。系统启动后，屏幕上直接出现 asm-llm>，敲一句问题，千问就在本机 CPU 上回答。这套系统属于他的开</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&amp;mid=2650457821&amp;idx=1&amp;sn=d5c620f921660a0f2ca729db42d4b65c&amp;chksm=bf162468d69f22882863a563fd5b1d8a452483a78f4f376086c9d91fe3fb9a54a81040273583&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sun, 29 Nov 2026 20:58:36 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[Anthropic 重回神经元：用神经元检测风险与审计模型]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/QsOstc0fpvnNTibyBHOUfZ8Hbcc8jZ2fqWHMuKozPKhbhVIyN8r3uMP9H6c6FrokR3VOibcrjwHmunmkKlDDib6Xt3B7toK1vAtJXKyt5nZMuc/640?wxtype=jpeg&amp;wxfrom=0"/><p>前情提要：Anthropic 重回神经元：回应可解释性的三个质疑Anthropic 这组研究的下篇，把神经元分析用到了有害内容检测、行为引导、后门审计和机器遗忘上。Jasmine Shone 和 Li</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&amp;mid=2650457773&amp;idx=1&amp;sn=b3c3e0f93f5dedaa73b2eb3965bd2ec5&amp;chksm=bf3cd16f6b692dcc7814791e016aa3421a7c52f4ddb0a64ec30e82e5baec05a99edadd4cac0e&amp;scene=0&amp;xtrack=1#rd</link>
@@ -302,12 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/QsOstc0fpvk9VicsumEL3lgA92rorib41wGfM1qrHpNpYcfRpkWazLfF6GZMIpFwFHjXbTCibf0OaibhLKhhEgvu5WfQaBuCYWLib4J0icRrwx9Mo/640?wxtype=jpeg&amp;wxfrom=0"/><p>辛顿等 22 位研究者联名发表了一篇递归自我改进（RSI）论文：当 AI 接手 AI 研发，技术进步会不会快到触发“智能爆炸”？论文 9 月 28 日公开，由 GovAI 的 Alan Chan 和剑</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&amp;mid=2650455155&amp;idx=1&amp;sn=b629d9e819fe734a358b76f92898c263&amp;chksm=bfd778d9b6f41753a673304c9e683458e97068e59f1917118821ca4eb8334828f4dc41e0fe10&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Thu, 15 Oct 2026 09:26:49 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Claude Code 写代码太快，Anthropic 五个月换掉 Git]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/QsOstc0fpvkCaoViaJtuice2qdUYnqzJiaESv92SicxSnlXjfbIBy8zbrOKWNY9G6rmCCqmtJ6wZwaqo2QFMlkEYTRkNlTzQURM7a6M3OzhHdbU/640?wxtype=jpeg&amp;wxfrom=0"/><p>Anthropic 把自家主代码库的 Git 换掉了。Claude 团队公开了这次迁移：七个人，用五个月做出版本控制系统 Scion、代码评审工具 Antique，连同代码搜索、权限管理等配套，把整个</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&amp;mid=2650455125&amp;idx=1&amp;sn=d69e5ed5dfc7a6f59f4efe2a8dfcf030&amp;chksm=bf6e706c4189074d122ffda0d4946cf32bd1148f5bbf38f2133fe2aaac9e2611281092d10b69&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 14 Oct 2026 14:22:22 +0800</pubDate>
     </item>
   </channel>
 </rss>

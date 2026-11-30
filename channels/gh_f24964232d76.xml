@@ -10,6 +10,12 @@
       <title>gh_f24964232d76</title>
     </image>
     <item>
+      <title><![CDATA[Humming 接入 SGLang：DeepSeek-V4.1-Flash 的 4 bit 权重，进寄存器才变成 FP8]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/gvzXpmzO2KamLHsULAHiak0IQ6prLOgFnqtT0RERkEvQFvbwC0fYRINuotyNlvScPITef2Pa6swXK13u9ZCvJVZGEuguWDM7JQwjXBsBt2f8/640?wxtype=jpeg&amp;wxfrom=0"/><p>原文与说明原文：LMSYS 博客《Humming in SGLang: Flexible Low-Bit Kernels for Efficient MoE Serving》（https://www.</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ==&amp;mid=2247532977&amp;idx=1&amp;sn=bf12b5b02911e1edc5db4ba109e36a11&amp;chksm=9e696658f9a3bf059555ad671923678b565c7fb171c325ff2b9c9f88e77d5937abd6649e1380&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sun, 29 Nov 2026 20:14:29 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[DeepSeek 同一天更新四个底层库：读 DeepGEMM 的一万行改动]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/gvzXpmzO2KbXGDibJr78eHWiaMLklibF6yUFCByIm8YIqIHpmSLuwPVicmLX0icQXduQn1peC9FeHKxaajVcMJpAG6yCmdmnD5o6apGFE16ibrK0s/640?wxtype=jpeg&amp;wxfrom=0"/><p>AI 总结本文由 AI 阅读 DeepGEMM 公开仓库的源码和 PR 之后总结，发布前由人看过。文中的代码片段都和源码逐行核对过，但没有编译，也没有实测性能。标了「推断」的地方是读代码得出的理解，不</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ==&amp;mid=2247532957&amp;idx=1&amp;sn=71e9ffe7c7df2011b8b2a7696930fb84&amp;chksm=9e398a55a9dbc3b7a7dfaeb2bb2c2be1c9c1104ae8a7013cec7007fed6a33836bdd63870aff7&amp;scene=0&amp;xtrack=1#rd</link>
@@ -302,12 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/gvzXpmzO2KZS8nE7WW9yATaTlQy1esGdEdL5UEyhFBSsA3EfaOXn4Xiax5nfV4Ry8qhem3C7iaEmgoIv7I497G2Haa0k3pvfQ1licBib9Dauw8M/640?wxtype=jpeg&amp;wxfrom=0"/><p>👆点击“博文视点Broadview”，获取更多书讯做过大模型生产部署的人，大概率都踩过这些一模一样的坑：实验室里 demo 跑得顺风顺水，一上线稍微加并发，延迟直接翻倍、GPU 利用率常年卡在 30%</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ==&amp;mid=2247532172&amp;idx=1&amp;sn=3d96ccfeafafd3cdd661f3a84af10b23&amp;chksm=9eab65a9483b2d3ed0b303c13761d8bfa5c6d92bc74779da646dd2b58d38f61d2fc64410398e&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Fri, 21 Aug 2026 14:17:36 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[重新审视 CPU 资源作为语音模型 Serving 过程的一等公民]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/gvzXpmzO2KYBJ8E9vqKMMWpck4TziaWtEEiccHjcibZUmpN7eeB8Iq2uPgq7ribjN4MZzW6DFA29QWNg0SbDHNZaq8SBRCDJDepBd6qYbGgpak0/640?wxtype=jpeg&amp;wxfrom=0"/><p>重新审视 CPU 资源作为语音模型 Serving 过程的一等公民从 2023 年 SGLang 项目启动开始，我们一直对于 long context inference 有非常大的投入。最初的时候，</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ==&amp;mid=2247532167&amp;idx=1&amp;sn=e4f4edb73b3cfc8a484f37bb4169b5e2&amp;chksm=9e0ba940764353fecd58af01d181acfbeb6f05e290be71b1cac63c721d7520ba1f9a08d79a59&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 20 Aug 2026 12:06:05 +0800</pubDate>
     </item>
   </channel>
 </rss>

@@ -10,6 +10,12 @@
       <title>gh_2687fae329dc</title>
     </image>
     <item>
+      <title><![CDATA[ANSYS中如何查看装配体的重心和惯性矩]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/czPkr0aDycAQxGuFIweDusBofkgC40Ttc1nO5Z4JdlwNpsJ8w8FUhREakOAfEHwdphKtMWDiaYnickKHvgUMibjHFGKeWTZYQA3Xk73HWezmYI/640?wxtype=jpeg&amp;wxfrom=0"/><p>博集华仿（华仿CAE）深耕结构仿真周一周三周日，晚八点直播教学1问题背景博集华仿在 ANSYS 中，查看单个零件的重心和惯性矩，是很简单的。很多小伙伴，不知道如何查看装配体合在一起时的重心和惯性矩。以</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzkwNzMwNDk2Mw==&amp;mid=2247514274&amp;idx=1&amp;sn=6df6d927df09f4ae19bbf07a5e81d67c&amp;chksm=c1a6eb2ade4dcb58b88a924efca4e69f486000ce2575ae59683f962bb577cb83c41003194f84&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sun, 29 Nov 2026 21:05:32 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[精通 ANSYS 网格划分 - 壳体篇]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/czPkr0aDycCt2qVodYzwRU26LnGxsapO8vUfOHcxkDteNTeqRSbqxibKdyuODPCmO8nMHiazjH1yw6SDploA3icWZNib6ZdQOdVSSrGj9ms88AY/640?wxtype=jpeg&amp;wxfrom=0"/><p>精通壳体网格划分（ANSYS 2025）最近我在更新 ANSYS 2025 网格划分教程。熟悉我的兄弟都知道，我推出过非常完整的 ANSYS 2023 网格划分教程（全网最全，看过的兄弟都懂的）。我发</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzkwNzMwNDk2Mw==&amp;mid=2247514253&amp;idx=1&amp;sn=f0e2f82ace47253fc0e96cafc6db5810&amp;chksm=c1698472e427596276017c6041d8f8e37c0d2a8fbfaac0888ddbb99e0f4f6ac0a6b1af15ce47&amp;scene=0&amp;xtrack=1#rd</link>
@@ -302,12 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/czPkr0aDycADfnAG7dPL7UwBF6tRQ8xeFgJCTxiar5c3xyUTqcBn8tZve8FkGqvOXia5ZWPqoO3D3zt9SodD8PQuQkQ3Pe9E3oDpw1vRtHrWA/640?wxtype=jpeg&amp;wxfrom=0"/><p>同一个零件，可用实体单元、壳单元或梁单元来离散。选单元不是几何偏好，而是物理假设的选择。一）实体单元无任何几何简化，实体单元节点一般具有三个自由度。最直观，最常用。适用：块体、厚壁容器、局部应力集中区</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzkwNzMwNDk2Mw==&amp;mid=2247513461&amp;idx=1&amp;sn=425f3497ad3354583e56db3a68117898&amp;chksm=c1d116bf0f1901e29d3919bcceb86053e4053903936a1617b03fca04473230dd4728532ad339&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Thu, 27 Aug 2026 10:43:41 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[仿真中位移解收敛了，应力结果就正确了？当然不是！]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/czPkr0aDycB05pPLeRJEYVnGib4hL3IKUav4ElzibUYeAHsZqU8gicsFm9QmibAxqJqGqiaYXVeYibzac9DHb12zrDsaX1yTATb95HaRWGCf674yI/640?wxtype=jpeg&amp;wxfrom=0"/><p>危机：位移收敛后，应力仍可能不可靠！ 1）外推有误差 2）平均会掩盖 3）云图能骗人 4）奇异点永不收敛一、外推：从高斯点到节点的猜测有限元先求解位移，再由位移求导得到应变，由</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzkwNzMwNDk2Mw==&amp;mid=2247513455&amp;idx=1&amp;sn=9ebde6257d1a12926d04a5c3a4e92014&amp;chksm=c124fa44c676a0fe6b81fc18af90ea0f54a0ed9757087aae8b10f81d3785b7e3dcaf9146a8f9&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 26 Aug 2026 11:59:00 +0800</pubDate>
     </item>
   </channel>
 </rss>
