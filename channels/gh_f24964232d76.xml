@@ -10,6 +10,12 @@
       <title>gh_f24964232d76</title>
     </image>
     <item>
+      <title><![CDATA[微软用 SGLang 做 RL：只加推理卡不改 batch，rollout 反而更旧]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/gvzXpmzO2Kb8R7I9k83YGXpRBclgo2gWsLibrZWENOy3JwUHI2qicMabuWJicoXISnrDZ6VxRXsuRYicA4Jia1atHTBtg7ib3nQw8hia8bjAq7bs8Q/640?wxtype=jpeg&amp;wxfrom=0"/><p>原文与说明原文：微软 AI 团队 2026 年 11 月 23 日发布的《RL infrastructure at Microsoft AI》（https://microsoft.ai/news/rl</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ==&amp;mid=2247532984&amp;idx=1&amp;sn=7749f783037abd0aed0e5ee3fd5cf335&amp;chksm=9ef343046252379dec1a2091c55c9441040dd28844d35511f2857238f79c1dfb3229617fa095&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 30 Nov 2026 11:09:58 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[Humming 接入 SGLang：DeepSeek-V4.1-Flash 的 4 bit 权重，进寄存器才变成 FP8]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/gvzXpmzO2KamLHsULAHiak0IQ6prLOgFnqtT0RERkEvQFvbwC0fYRINuotyNlvScPITef2Pa6swXK13u9ZCvJVZGEuguWDM7JQwjXBsBt2f8/640?wxtype=jpeg&amp;wxfrom=0"/><p>原文与说明原文：LMSYS 博客《Humming in SGLang: Flexible Low-Bit Kernels for Efficient MoE Serving》（https://www.</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ==&amp;mid=2247532977&amp;idx=1&amp;sn=bf12b5b02911e1edc5db4ba109e36a11&amp;chksm=9e696658f9a3bf059555ad671923678b565c7fb171c325ff2b9c9f88e77d5937abd6649e1380&amp;scene=0&amp;xtrack=1#rd</link>
@@ -302,12 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/gvzXpmzO2KYWxZ3iax8ZGcB5Xn8ZsicQHz68M6NHib2SwczAwn7YunrXIVKlx7y1r8KWduQbXVibrDy8ibXWADMJIXLzSK7eTEibH4L3M204TKNmk/640?wxtype=jpeg&amp;wxfrom=0"/><p>来自 https://github.com/mit-han-lab/ncu-report-skill 仓库，也就是https://github.com/mit-han-lab/kernel-desig</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ==&amp;mid=2247532180&amp;idx=1&amp;sn=139f981090296dd0183d46afd5462a00&amp;chksm=9ef3b713aecb1f2e020e0a5976e530d85198b635c3f943fb38ba76ff74e8621bb2a4032be601&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Mon, 24 Aug 2026 21:18:28 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[一线AI工程师都在看的大模型推理工程实战（文末送三本书）]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/gvzXpmzO2KZS8nE7WW9yATaTlQy1esGdEdL5UEyhFBSsA3EfaOXn4Xiax5nfV4Ry8qhem3C7iaEmgoIv7I497G2Haa0k3pvfQ1licBib9Dauw8M/640?wxtype=jpeg&amp;wxfrom=0"/><p>👆点击“博文视点Broadview”，获取更多书讯做过大模型生产部署的人，大概率都踩过这些一模一样的坑：实验室里 demo 跑得顺风顺水，一上线稍微加并发，延迟直接翻倍、GPU 利用率常年卡在 30%</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ==&amp;mid=2247532172&amp;idx=1&amp;sn=3d96ccfeafafd3cdd661f3a84af10b23&amp;chksm=9eab65a9483b2d3ed0b303c13761d8bfa5c6d92bc74779da646dd2b58d38f61d2fc64410398e&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 21 Aug 2026 14:17:36 +0800</pubDate>
     </item>
   </channel>
 </rss>

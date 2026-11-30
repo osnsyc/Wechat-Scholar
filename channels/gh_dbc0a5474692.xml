@@ -10,6 +10,18 @@
       <title>gh_dbc0a5474692</title>
     </image>
     <item>
+      <title><![CDATA[不加数据、不扩参数，训练速度狂飙近7倍！这家公司让AI自己重构网络架构]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/5L8bhP5dIqFicEFpyt0NPfQOFblNqOqGDprLCwVtWdGfOVfrzpW2cfCCn6OQnew0o4KHxeBZwiaibFibhvutrM0hPSnW5pbEgAuFXsPLyXxCYrw/640?wxtype=jpeg&amp;wxfrom=0"/><p>机器之心发布SuperMimic 原本需要训练 3 小时才能达到的水平，现在只需要 26.6 分钟，训练速度提升近 7 倍。这项突破来自元环智能对网络架构的重新设计，以及进一步的工程优化。过去几年，更</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651077091&amp;idx=1&amp;sn=e0ac6ecfb1a4fae9cd0c88b8ab21065c&amp;chksm=853269601c47700f9fcced5b86006b21718b3f8c8a17b32881b7301839671205778f9de2143b&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 30 Nov 2026 12:03:06 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[线性注意力大「瘦身」！循环状态无损压到6-bit]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/5L8bhP5dIqElmWJgAMTCu78JkauO1nibq59BfSOFK0nzWBgZGhztzr7ulcBTniaxDbWDTdrbyic1ZTSuWwFicyLkDqWxbFdZSibYyUDPvel4zuxg/300?wxtype=jpeg&amp;wxfrom=0"/><p>在大模型推理的显存账本里，最为人熟知的两项是权重和 KV Cache。线性注意力（Linear Attention）改写了后者：它把历史信息压缩进一个固定大小的循环状态（Recurrent State</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651077091&amp;idx=2&amp;sn=c7e238b5f0cab22298d3d2f4f9196b44&amp;chksm=851ef23d0b597cbb49c2dc276cde9c010f83188bfa43bf5dca3e43f7d0ad664015a90d8463dc&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 30 Nov 2026 12:03:06 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[纯国产算力训出的285B智能体，真能干活吗？实测来了]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/5L8bhP5dIqFfwO51Ehydyk8ic3AsygoqUDOOeKx7sZEEruE9m3xaRb2icVvepf3GVbzomUYPmiaVIm55UDl7KoplSf77yorR3fBTvEbfDLI0Lw/640?wxtype=jpeg&amp;wxfrom=0"/><p>编辑｜Panda英伟达虽多事之秋，但其最新一轮「秀肌肉」已经把 AI 智能体的竞争拉到了一个很现实的指标上：每瓦功耗能产出多少 token。11 月 16 日，英伟达公布 Vera Rubin 平台首</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651076952&amp;idx=1&amp;sn=eec293a524b2dff3442b90ce19b821a4&amp;chksm=858aa3ee987f69284b05db0fe24f292f603d857b5434aa4c79546b593d4a3906fbf6dd1b0441&amp;scene=0&amp;xtrack=1#rd</link>
@@ -296,18 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/5L8bhP5dIqEdiamtBlqibl2MiaFicARwetiaicl9hajLHDLQxPhumBUTdRgBFUHq1ibuibt8ibuaZs2H1uFQKWdUgN0hTsmymrGvJdaHJRMV3TJhJ7zI/300?wxtype=jpeg&amp;wxfrom=0"/><p>Coding Agent 的上下文越长，每一步调用的开销越高，能否在不影响任务完成的前提下压缩上下文？Coding Agent 解决软件问题时，需要反复查看代码、修改程序、运行测试：每一步返回的文件内</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651074362&amp;idx=3&amp;sn=da18bc335c6b6345ee976e60b4009347&amp;chksm=85333b082d9e5bd0a801d1a6aa8d1456e23bc03740f309e298a995151082b619a0680eff429f&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Fri, 13 Nov 2026 14:26:38 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[10秒生成4K图：MiniMax再次拿出开源SOTA]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/5L8bhP5dIqEECuGN3cbjcLkAytASmicdric9G1ojGme75IFn78IS5RwlOKECCQ5pkzN4LSBHdvLoBvUY3zgOeuPhmQ64NFydSJerfoSnhIGR8/640?wxtype=jpeg&amp;wxfrom=0"/><p>编辑｜泽南、杨文「GPT is cooked.」这两天，这句话在 AI 社区里反复出现。让人坐不住的是 MiniMax 刚发布的图像模型 MiniMax H3 Image。这是一个原生 4K 直出、1</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651074135&amp;idx=1&amp;sn=94195be03009adcb3b3e390782573b38&amp;chksm=854b56ec5f669de7fe35f94f9e50851f8ffdf2f1b43a868018e977d93135148bfea22ed1f085&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 12 Nov 2026 20:25:27 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Grok Bot 1.0正式发布！马斯克教AI和你的团队一起工作]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/5L8bhP5dIqHy2lG4gQt0jiczTaBm9FPbfArFNTtyYKWdptyBK32Cyvc70OowcJWibyGicRR0dlLc3gMMhbNaabJ4l4H7bmK2f3AmOybgkCt6q0/300?wxtype=jpeg&amp;wxfrom=0"/><p>机器之心编辑部感觉 xAI 改成 SpaceX Super Intelligence 之后，马斯克在 AI 上很久没有过什么大动静了。就在刚刚，Grok Bot 1.0 版本正式发布了。「机器人可以共</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651074135&amp;idx=2&amp;sn=2019b2d7e4f158bb07852a889f5a7b17&amp;chksm=85831a075f1f7b58d2e8c09e2f500762fcc31b4e765fd16886b1ff3f5292e46b049121763014&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 12 Nov 2026 20:25:27 +0800</pubDate>
     </item>
   </channel>
 </rss>
