@@ -10,6 +10,18 @@
       <title>gh_6fec50c6ef0d</title>
     </image>
     <item>
+      <title><![CDATA[Inkling 2 Mini实测：单聊快1.7倍，8并发被Qwen3.8 反超]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/2tDg2pWHTrSu1NWK4EpxJ3hlnqPKtpsh55WdG1MR80HpicEXUPibSRd9NvsveciabqeAWF5icpbIibOqib1UlhuibdIia3J4KuMXyCMkMebLTs1hmfo/640?wxtype=jpeg&amp;wxfrom=0"/><p>本地模型圈这几天热闹。Project Maya 刚放出 v1.1.85，把 594B 的 Inkling 2 Small 正式接了进来，一条命令就能配好图片识别、思考档位和 100 万 token 的</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247506997&amp;idx=1&amp;sn=a95399767cb32a9ececfe9840713d74a&amp;chksm=c1c7a144adb39c4f5957230dd96e32df891739170b034b97a01f6af7c84b2f794ea359e5cb83&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 01 Dec 2026 08:39:38 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[AI写代码时你在干等？让两个模型吵一架，注意这3个坑]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/2tDg2pWHTrSoJcpW3zlibowFkDiaoyJulNLwOmutmmWWrhqPVHMtdF5icqSIMEZ7iattbjPd6b8ib7LdOCWu6viaFNIEBLicbtmwLNrADoM7ibYGK6E/300?wxtype=jpeg&amp;wxfrom=0"/><p>说实话，AI 在那儿一行行往外吐代码的时候，你平时在干什么？我以前的答案是：盯着看。真就只是看着，改动一行行刷出来，我冲着还没完全读懂的代码点点头，心里安慰自己等它跑完再好好过一遍。有时候确实做到了，</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247506997&amp;idx=2&amp;sn=380085d4f4863397d094841a582d2b13&amp;chksm=c1269f991e5df3f6c9dea32409dacd4cfa0777f79f060f8ccd2976165649c924bebdc248f9bc&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 01 Dec 2026 08:39:38 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[GLM-5.3塞进一台Mac，GLM-5.5曝3万亿参数]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/2tDg2pWHTrTw0r8JVPnZibKH8xGy4Cib3KPLjklppPC4E6E69AtqFLY6wbj47Jk7Ej6wuMFDANQ01FZOyNeBv7yDbe8aGfQzzLOUsFbciaJuOA/640?wxtype=jpeg&amp;wxfrom=0"/><p>把完整版旗舰大模型塞进一台桌面机，连续跑满一整天，没崩，也没动硬盘交换。几乎同一周，另一条消息在圈里传开：智谱管理层在上海路演时说，下一代旗舰的参数量是当前版本的四倍，年底发布。一边往桌面上塞，一边</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247506979&amp;idx=1&amp;sn=63cca12ea0a253a8daf36ab4032f42e5&amp;chksm=c13c2cfdbd374bab156cda3db8f905546206f73f89f2fdf1588a4a880475c874c5a07a69bb60&amp;scene=0&amp;xtrack=1#rd</link>
@@ -295,18 +307,6 @@
       <title><![CDATA[GLM-5.3-Flash每秒16token，128K照样跑]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/2tDg2pWHTrRnXzeEdmCjuPABcvvWKB70DTa0AHPSXdq2PxuQ3orMZtBiboUB3iaACAnengyOJHhHBCnmSyyvFSiaMEIfTdEjrmunnyzYP0bHoI/640?wxtype=jpeg&amp;wxfrom=0"/><p>3210 亿参数的模型，塞进一台 128GB 的小机器，还能开 128K 上下文，每秒吐 16 个 token。有人把这套实测数据连图带表全贴了出来，结论却出人意料：能跑，但未必值得跑。一台机器，一</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247506025&amp;idx=1&amp;sn=ca16f37fa7ccb22b5efed6e3f9717110&amp;chksm=c1c050352321d7de7abef4e4dd683948a0556b1df3a708e6582759a841c4fbf881021103d5db&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 09 Nov 2026 08:19:13 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[AI编程诀窍036：把管理员密钥交给 AI？这是引狼入室]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/2tDg2pWHTrT8uLAC2gzJpx9icRTdbL6uRicaRialGCMHicKOxPtAlicibQr3wNC2RukRdujcVvYfm0KSknTaQZjJbxg7PRkViccEd7pMjoQKAO9iaW4/300?wxtype=jpeg&amp;wxfrom=0"/><p>最常见的错法 ❌把一个 AI 智能体直接接到生产环境的 API 上，还顺手塞给它一把管理员密钥——这么干的人不少，理由也差不多：给每一次工具调用单独划权限，太琐碎，先记着，回头再弄。省下的是几分钟的麻</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247506025&amp;idx=2&amp;sn=79b1435e3f580d44b8b5c269312b356d&amp;chksm=c179b698f88ce07ec8ed0ac0d424413b9bba2b7a4419c6cef1f340e079c1e85f01928a5364d6&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 09 Nov 2026 08:19:13 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[用 n8n 加语音 AI Agent，20 分钟赚 4.3 万刀]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/2tDg2pWHTrS2hqLlnjvUUjJ32FFbv8ZM41ibibpdxo6K7ibvIega9QgtSraPiaoqMJOLyVJkRarXW4DMtpsRITS1MLfp9IgDallbIgiadYNFmAuw/300?wxtype=jpeg&amp;wxfrom=0"/><p>最近 AI Agent 圈子有个挺实在的变化：它不再只是演示里陪你聊天的小玩具，而是真能接到日常活儿里、帮人把重复劳动卸下去的工具。这一波好几个真实打法凑在一起，正好拼出一份「普通人能抄的作业」——</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247506025&amp;idx=3&amp;sn=8e8a042f5d2b55a93e94262233589829&amp;chksm=c123d789da34c246bbfd4fc54a9d6bdb53b6688ef4b59025404b6244948d6863bbc0a7e97eb5&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Mon, 09 Nov 2026 08:19:13 +0800</pubDate>
     </item>
   </channel>
