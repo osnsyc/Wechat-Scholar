@@ -10,6 +10,18 @@
       <title>gh_184d6798db0d</title>
     </image>
     <item>
+      <title><![CDATA[数值模式 | WRF 的 topo_wind 到底是什么，什么时候开才有效]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/8iaZOnD9R5Qge4C7GWWLFqmZDPUQjqlb5Spml7KbcVjYeSWkKibUwkU8wTmYgBWniaF3UoO8egs4UCXnMAiceIsWIr26YMFooicXdYWv2mIoKG9Q/640?wxtype=jpeg&amp;wxfrom=0"/><p>数值模式 | WRF 的 topo_wind 到底是什么，什么时候开才有效WRF 有一个长期没解决的老毛病。平原和谷地里把近地面风报大，山顶和山脊上报小。2012 年 Jiménez 和 Dudhia</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzkzMDYxNDYzOQ==&amp;mid=2247492377&amp;idx=1&amp;sn=91ed3b9b3e6bde784e4f56dfb6afb49c&amp;chksm=c3538a7aef91bb64787558c95eecfaab8a81282dccf21a526c8ae2b9777a3dc5fa6079b71033&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[雷达系列 | 雷达反演库PyDDA 2.7.0更新了什么]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/8iaZOnD9R5QiaL56XchYFnmDQfOUrBZaQvLwfy0n0AfJQ70kVpCQwhMzGoG7J5WQy1ERtEXg871TqxlKuGerytv1PkC6rlTOwzLA1zK3mEcQQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>雷达系列 | 雷达反演库PyDDA 2.7.0更新了什么之前我们写过PYDDA反演雷达风场的文章。那么这次我们来看看它最新的版本有哪些花活。 11 月 24 日 18:26 UTC，GitHub 上给</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzkzMDYxNDYzOQ==&amp;mid=2247492373&amp;idx=1&amp;sn=19e9ad5310fe9f7544c2824809307e7b&amp;chksm=c3ee0fd64fb2523b9ab2fe02aa960b0525ba902650f31b2ceaab7d7a5c5c185d6f5fdc8d98b1&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 01 Dec 2026 18:14:25 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[AI 气象 | 雄安愿景声明点名的 Anemoi、CREDIT、XMetAI、MLCast 都是什么来头]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/8iaZOnD9R5QiavCfKuibib1YweOKWnT4s0CbX18xoQoH4wcAZCDaU415zHicn0jpN81G1wIVzIhEw0yQ3ibZZHoB2ibpZogDXVd8rCvg9HiauYJIGV8/640?wxtype=jpeg&amp;wxfrom=0"/><p>AI 气象 | 雄安愿景声明点名的 Anemoi、CREDIT、XMetAI、MLCast 都是什么来头11 月 28 日，中国气象局发布《气象人工智能国际合作发展雄安愿景声明》。声明里有一句：模型体</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzkzMDYxNDYzOQ==&amp;mid=2247492364&amp;idx=1&amp;sn=977e1c38f9c79e4c16850b18ba4be31b&amp;chksm=c3399fd6e834640079452a447a271b929add7f7447183c8a9b7b30ceb26ddda74397e0f1158e&amp;scene=0&amp;xtrack=1#rd</link>
@@ -296,18 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/8iaZOnD9R5QjAHmrTtrTnfGL12XERpqCWSOBO1ibnJvJiajUibshJf5Xib4E1dBMGnkiccic48rEzY7m6mYdbGzqExv7CWENL4qF6QuzqZRzC9hk9E/640?wxtype=jpeg&amp;wxfrom=0"/><p>气海拾遗 | 2026-09-04模式·新引擎超越三小时极限的无数值模式、观测驱动的强降水临近预报深度学习方法An NWP-Free, Observation-Driven Deep Learning</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzkzMDYxNDYzOQ==&amp;mid=2247491913&amp;idx=1&amp;sn=28dfb27bc3a616fafebcaf34960fbe03&amp;chksm=c3386bcdf22cf5e10a4e77d9bc89b3ef9a32f6678fcfa7b4632f32662a754e4d91c7ed9ba1c2&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Fri, 04 Sep 2026 11:28:59 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[论文复现｜挑战一百行代码复现 SCIENCE 平面图]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/8iaZOnD9R5QiakjTyQWUew41UIsqKloTxU0ia3edM1ITjN3wib1sVSZHDoejcz9ia1yDuU5URicDu4iaB1sUXcQY5kVnSJDiaBTbn8xKKzadUMy4RVs/640?wxtype=jpeg&amp;wxfrom=0"/><p>论文复现｜挑战一百行代码复现 SCIENCE 平面图前言最近南信大有一篇光伏与鸟文章上了SCIENCE，近来是比较热门。 尽管并非大气科学内容，其第一幅图还是可以尝试Python复现一下的。 其实SC</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzkzMDYxNDYzOQ==&amp;mid=2247491908&amp;idx=1&amp;sn=550abc636af241d4ab20ac116068d90e&amp;chksm=c32c9be59a2cc6095d53301217149d1acbd402de4733a12c373fee35c38629b75ff7bdf005b8&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sun, 30 Aug 2026 11:48:22 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[SG | 欧洲METEOSAT长期观测揭示了热带非洲与大西洋对流组织结构的变化]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/eL0qRIgC7XHFLU2JZyJKt2CnJ9p3HY4hxF0Y2HIJpmicclpfVWEeMPKSMdgkI8TXuskPSfvnc5vvQKMiaic72BicoO12TCnT5GumveylZmjXI9w/300?wxtype=jpeg&amp;wxfrom=0"/><p>Roca, R., T. Fiolleau, V. O. John, and J. Schulz, 2024: METEOSAT Long-Term Observations Reveal Chang</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzkzMDYxNDYzOQ==&amp;mid=2247491908&amp;idx=2&amp;sn=c1775e13384bfdec78cc82d9eda475e3&amp;chksm=c3748863c8464c7f4e0846a7ed4fca03c00bd365822f4da20a4e845cd0755fa818f1dcecdec9&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sun, 30 Aug 2026 11:48:22 +0800</pubDate>
     </item>
   </channel>
 </rss>
