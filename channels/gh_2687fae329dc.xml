@@ -10,6 +10,12 @@
       <title>gh_2687fae329dc</title>
     </image>
     <item>
+      <title><![CDATA[一个仿真案例实战：汇集焊缝连接与螺纹连接]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/czPkr0aDycBKW9egXke5xMCpmcwTynCcc6rPDu0HkIibQGxgdsyF1x2wTXPqH805JtaTpX2CfScqSn9oBJlIzgRbgDPvz6bgsu75xFe8MAcg/640?wxtype=jpeg&amp;wxfrom=0"/><p>博集华仿（华仿CAE）深耕结构仿真周一周三周日，晚八点直播教学免费培训群1工程背景博集华仿B 通过围焊与 C 连接，A 通过螺栓与 B 连接。这种连接形式在仿真中应该如何定义？这种板件结构应该使用壳单</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzkwNzMwNDk2Mw==&amp;mid=2247514292&amp;idx=1&amp;sn=7f44f6ff04c479615995089f8c67c85e&amp;chksm=c19db331787279d70b8570da897b0a48ff073d1fec8019a4613a0f0be611ff3713cb44f7e467&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 02 Dec 2026 18:30:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[ANSYS中如何查看装配体的重心和惯性矩]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/czPkr0aDycAQxGuFIweDusBofkgC40Ttc1nO5Z4JdlwNpsJ8w8FUhREakOAfEHwdphKtMWDiaYnickKHvgUMibjHFGKeWTZYQA3Xk73HWezmYI/640?wxtype=jpeg&amp;wxfrom=0"/><p>博集华仿（华仿CAE）深耕结构仿真周一周三周日，晚八点直播教学1问题背景博集华仿在 ANSYS 中，查看单个零件的重心和惯性矩，是很简单的。很多小伙伴，不知道如何查看装配体合在一起时的重心和惯性矩。以</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzkwNzMwNDk2Mw==&amp;mid=2247514274&amp;idx=1&amp;sn=6df6d927df09f4ae19bbf07a5e81d67c&amp;chksm=c1a6eb2ade4dcb58b88a924efca4e69f486000ce2575ae59683f962bb577cb83c41003194f84&amp;scene=0&amp;xtrack=1#rd</link>
@@ -302,12 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/czPkr0aDycAJAnibEsibSia7THezpFmGKCRGytHoxosthMrtFFxVibuWUicpOGd12cia1ibmYSfU1nSNMDGwYsJk7hxdXqfQ9X5junUpHRSUloxibyE/640?wxtype=jpeg&amp;wxfrom=0"/><p>1梁壳单元共节点是很多人的误区博集华仿当梁单元与壳单元固接，是否直接使用共节点？以下是笔者前作中读者的投票：很多读者选择了可以。大概能猜到理由：因为梁单元节点有六个自由度，壳单元节点有六个自由度，所以</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzkwNzMwNDk2Mw==&amp;mid=2247513516&amp;idx=1&amp;sn=0aa89109ec9e93c7bde2ce2acd6f8165&amp;chksm=c18f630417684e6c3580b4e27821540581fbc4298b148b70f4fdd1c9f353eddfb7948c2da903&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Fri, 28 Aug 2026 11:12:10 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[实体单元、壳单元、梁单元的适用场景与连接定义]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/czPkr0aDycADfnAG7dPL7UwBF6tRQ8xeFgJCTxiar5c3xyUTqcBn8tZve8FkGqvOXia5ZWPqoO3D3zt9SodD8PQuQkQ3Pe9E3oDpw1vRtHrWA/640?wxtype=jpeg&amp;wxfrom=0"/><p>同一个零件，可用实体单元、壳单元或梁单元来离散。选单元不是几何偏好，而是物理假设的选择。一）实体单元无任何几何简化，实体单元节点一般具有三个自由度。最直观，最常用。适用：块体、厚壁容器、局部应力集中区</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzkwNzMwNDk2Mw==&amp;mid=2247513461&amp;idx=1&amp;sn=425f3497ad3354583e56db3a68117898&amp;chksm=c1d116bf0f1901e29d3919bcceb86053e4053903936a1617b03fca04473230dd4728532ad339&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 27 Aug 2026 10:43:41 +0800</pubDate>
     </item>
   </channel>
 </rss>
