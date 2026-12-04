@@ -10,6 +10,12 @@
       <title>gh_c3787dd12b7d</title>
     </image>
     <item>
+      <title><![CDATA[强化学习连续控制篇：DDPG、TD3与SAC]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/XOYhOkUDlAHHPbYouj0WpvUn6BC1f6k0sicdIeQpvb1FlZeibwDcAia2EDbvWo1Eag8x06f0b2lJNkO0ibicUOF0Tc0DGHvUPnIwvv2tLk0B0gvk/640?wxtype=jpeg&amp;wxfrom=0"/><p>一、连续控制为什么需要新的方法现实控制系统中的动作往往是连续变量，例如机械臂关节力矩、车辆转角、无人机推力或移动机器人速度。DQN依赖对离散动作求最大Q值，因此无法直接处理无限多的连续动作。连续控制算</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzU1NjEwMTY0Mw==&amp;mid=2247623132&amp;idx=1&amp;sn=12e767bf625d978aa108cb140baa803b&amp;chksm=fa4ab4906cabc063c79d4b9c830296964497964d13d462234ae15aae423493e3fc1a101eb977&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 03 Dec 2026 17:20:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[强化学习工程实践篇：环境、训练、调参与ROS 2落地]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/XOYhOkUDlAGkCZLpv2Vcg4jhhXkE5a16zdREIFuLqTF4WSbs8ib9UapxIyibVejzovh8wictNwS4GzmwHJ6Gl1JHC4Rg25Yw1xPdOtbgt0kGxM/640?wxtype=jpeg&amp;wxfrom=0"/><p>一、强化学习工程项目与算法学习的区别真正的强化学习项目并不是“选择一个PPO然后开始训练”。一个可复现、可部署的工程系统至少包含任务定义、环境封装、状态与动作接口、奖励与终止、训练脚本、评估脚本、日志</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzU1NjEwMTY0Mw==&amp;mid=2247623130&amp;idx=1&amp;sn=2030436c619d6c7104091172bd81a0d2&amp;chksm=fa6bbdea9f92399fa2030189997e3c12013a100a38b4fbe2aaf63c6a9e8daf2404b6fc4ddf60&amp;scene=0&amp;xtrack=1#rd</link>
@@ -301,12 +307,6 @@
       <title><![CDATA[ROS2 与 Gazebo 仿真]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/XOYhOkUDlAGfqxNufd99c70ysKLwusr2fkvN4RC5ClOjaIsWldnALutwSvZ2rDvt0FRyWWpZLibeAiaKWwkawEJ4dYZeJ22gqLqMt86Htxqjc/640?wxtype=jpeg&amp;wxfrom=0"/><p>一、为什么搞机器人要先搞仿真搞机器人的人都懂这个痛：一台入门级的差速底盘加激光雷达，大几千块，高端平台动辄几万；每次测试要搬场地、摆障碍、充电；真正棘手的偶发故障——比如某个墙角导致定位跳变——实车上</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzU1NjEwMTY0Mw==&amp;mid=2247622303&amp;idx=1&amp;sn=5d22f5a6de8d1ee465fb2a0555f413e6&amp;chksm=fad92149c820d2e0a4695f839b976086e45a8c57fe08cdca7ec1653f3968a43eb6564528b233&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 21 Oct 2026 17:20:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[芯明：用空间智能技术为物理AI打造感知数据底座]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/XOYhOkUDlAEibVcvzZkAHckGrldWbibo3PdS1IBToIJL3RKmziayOaDFhgzvcqgewzsicSliale7bBmgZfw0jd1dHVzO2tGD7jS6zQYLaCS3S160/300?wxtype=jpeg&amp;wxfrom=0"/><p>10月16日至18日，ROSCon China 2026在上海举办，全场汇聚超千位行业观众、300余家企业，共同碰撞机器人开源生态的创新火花。大会期间，芯明发表了题为《如何用空间智能技术为物理AI打造</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzU1NjEwMTY0Mw==&amp;mid=2247622303&amp;idx=2&amp;sn=7ecc3957da1413858adaa6390f40c8e9&amp;chksm=fafd512ca140573d65ae1809961a3f9eae46ee37375a3993a033327deeeec7d740a7a8159e16&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Wed, 21 Oct 2026 17:20:00 +0800</pubDate>
     </item>
   </channel>
