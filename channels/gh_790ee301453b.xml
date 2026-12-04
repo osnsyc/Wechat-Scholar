@@ -10,6 +10,12 @@
       <title>gh_790ee301453b</title>
     </image>
     <item>
+      <title><![CDATA[Google DeepMind新研究：视频模型也是出色的上下文学习者]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/1OK6lXCJmDJHAfHDHCK65ZstJknibfYAB0VvKbv5NgYnUc6tBW0BEuibbdaiciciaQF4liaLXg1fZQTgrLZmb5Ncicl6ibkNmkyduKmeb2u5pFS74mU/640?wxtype=jpeg&amp;wxfrom=0"/><p>从零样本提示到少样本上下文学习的转变，是大语言模型（LLM）成为通用基础模型过程中的重要里程碑。在这项工作中，Google DeepMind 团队发现，现有的生成式视频模型也是上下文学习者，且不用更新</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=Mzg4MDE3OTA5NA==&amp;mid=2247607664&amp;idx=1&amp;sn=78342fe00f6b52cad7b7384aa211e2a0&amp;chksm=ce7d2d51c06c78588226eb03e32e36926345f5961d2daa6ac91abf57dbd65143fd1763728dee&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 04 Dec 2026 08:24:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[杨立昆团队新作：柏拉图式推理]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/1OK6lXCJmDJl87VIFtUEtw3eyEUydpxsrExgPZibnpNdj2QKBRgKFHQKZ3rgFXWeVIEMUHgc3LzYYmSibRzSoDZWicg4yib32ppkA84dFES61Ac/640?wxtype=jpeg&amp;wxfrom=0"/><p>科学正以语言之外的多种模态记录世界，从脑活动到物理模拟，自监督编码器能从中学到丰富的表示。理解这些编码器学到了什么需要用语言推理，但多模态推理依赖大量配对数据，而大多数模态永远不会有这样的数据。为此，</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg4MDE3OTA5NA==&amp;mid=2247607642&amp;idx=1&amp;sn=8bc53783a5ea2cc3e5bf0f05bccc0a91&amp;chksm=ce43bf343ce5bc368fc6f165301be6f094bb4c438628205eca71cf23ace6cddc53cf61106789&amp;scene=0&amp;xtrack=1#rd</link>
@@ -302,12 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/1OK6lXCJmDIOCXURV3eOgJ6R9Seic8abhNvJ1ibmy1GpyrfosVFlgY51QuL3qOVl5Ho2OKDaByC4kds48Vxnhp8ibyTQFG66cwGMOzJW3jLKcA/640?wxtype=jpeg&amp;wxfrom=0"/><p>智能体（Agent）的能力并不完全由底层模型决定，负责管理记忆、制定规划、编排工具调用并在失败时触发恢复机制的 Agent Harness，同样至关重要。一个 SOTA 基础模型，如果被置于错误的记忆</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg4MDE3OTA5NA==&amp;mid=2247606578&amp;idx=1&amp;sn=3fe865b86dc2058a5cb2246ca12ae896&amp;chksm=ce96bbce58ecc3dab94b0573db3a41060d7f3c92aa2f6c2f6bc86f08b75465dcae0cb3a5f5f0&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Wed, 02 Sep 2026 15:20:15 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[西湖大学团队提出Code World Model：让Coding Agent成为世界模型的大脑]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/1OK6lXCJmDIg9bK43nk3pwsMaUkAANaR34e258YibjSHApicupTZ3yku7NQwINwQWXdFG5SllP8nypTIuhtNrYChDic7lgeicCIzIdFYrXEkMw4/640?wxtype=jpeg&amp;wxfrom=0"/><p>世界模型要做到真正支持开放世界交互，难点并不只是生成一段看起来连贯的视频。在复杂环境中，实体、关系、规则和事件都会持续变化，某个动作产生的影响可能不会立即出现，却会在很长时间后继续改变世界状态。以游戏</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=Mzg4MDE3OTA5NA==&amp;mid=2247606543&amp;idx=1&amp;sn=7fa4b40382b126ea2e6ae9b2769db6a4&amp;chksm=cead0bf105feacdf23a2347f1454b2e67fba62897ebfaef80d5f828c8c26b533a410aad82c85&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 01 Sep 2026 15:13:15 +0800</pubDate>
     </item>
   </channel>
 </rss>
