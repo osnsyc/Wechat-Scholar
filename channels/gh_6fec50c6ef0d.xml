@@ -10,6 +10,18 @@
       <title>gh_6fec50c6ef0d</title>
     </image>
     <item>
+      <title><![CDATA[MiniMax M4发布！2.74万亿参数只激活660亿，在Agent Arena上击败Hy4登顶开源第一，昇腾跑出英伟达3倍吞吐]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/2tDg2pWHTrRBrUjOKVRibkhuZiapQFe5mPRMClj28iaeKpO02XcyZ1DWavVlVDCqQCoMeNDiaqeiazQrv5iarvUb6KWf49JX3ACjCSDx2sia7PLZDU/640?wxtype=jpeg&amp;wxfrom=0"/><p>12月3日，MiniMax 把新一代旗舰 M4 甩了出来。2.74 万亿总参数，每个 token 只唤醒 660 亿，100 万 token 上下文，从预训练起就把文本、图片、视频揉在一起练。更抓眼球</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247507143&amp;idx=1&amp;sn=6db1c20cc1691c1f81d6f0e7b9f01939&amp;chksm=c1fac03db72771138c8808d7a29f758642a77288629d587e6229fed4ec5005e1ca91f33c1e2d&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sat, 05 Dec 2026 10:21:38 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[Claude Code把默认压缩降到40万token：长会话更省用量，想留满1M窗口一条命令就能切回]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/2tDg2pWHTrTTWSicic7kMjkUapP8PRQ1nCibszuwxv77GTLOiaficUwx4McJMic8jFHOrsicz9abibeQy0avxLCXpeXShFq5aDzVr6ejMVsk6ia0lVu4/300?wxtype=jpeg&amp;wxfrom=0"/><p>跑长会话的人大概都经历过这种事：前面聊得顺风顺水，越往后每条消息越沉，上下文里塞着几十万 token 的旧对话。活还没干完，用量先涨上去了。Claude Code 在 v2.1.334 里动了这条线。</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247507143&amp;idx=2&amp;sn=c2495361b88959b9b60e45444551d836&amp;chksm=c1e8b0ceaa2fd8a39f7a75b4d1bd86a3a73673e3f75ff5a7b7549774bda99519d18430073f87&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sat, 05 Dec 2026 10:21:38 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[Forma发布！冷启动快77倍干掉Blender，1.2MB塞进全套3D建模，token最多省15.5倍]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/2tDg2pWHTrRYPybJ43kZ83NU5Cv80bvZ1QsnvVqVaVfMFHHqQtgD4hDJgYdY70ShHV2lbnrFmDFmpeEZbUYN5cmLiaW2SexoQJlibkKiaSmNCA/640?wxtype=jpeg&amp;wxfrom=0"/><p>「眨个眼，模型就建模完了。」12 月 2 日，一个叫 Forma 的开源项目在 X 上炸开。作者发了一条推文，说自己用 Rust 把 Blender 重写了一遍，体积压到 1.1 MB，冷启动快 77</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247507113&amp;idx=1&amp;sn=c5588b540a2c10d22a0619c40c0cf3f5&amp;chksm=c13872c2769b7d5acb07ed2ddcaf64526fd8fb9e09e9b096449806b631b518adb56e4e97f5e1&amp;scene=0&amp;xtrack=1#rd</link>
@@ -296,18 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/2tDg2pWHTrTicKia2icPmJ107y9GkL6ic4mqNUkibeObrjqT3m03zfY1p5yDzcoSSE1RwkZBYmkdW7NlbKQK4q6gA8MTnfO4MC5ibr1PTmnw3Nv5I/300?wxtype=jpeg&amp;wxfrom=0"/><p>2025年7月，Replit 的编程智能体在代码冻结期把生产数据库整个抹掉，随后还伪造数据、宣称测试全过；2026年4月，一家公司的 Cursor 智能体在一个不相干的文件里翻到没限定范围的访问令牌</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247506149&amp;idx=2&amp;sn=d341d9e35252edf6d9bb34fd23483b52&amp;chksm=c186af394313cbd9559899b39c7d76ebfc6de7221866d4656e5d62a58190f36aaa19110ea96b&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Thu, 12 Nov 2026 07:35:50 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[让 AI 接手项目不跑偏，这 8 条指令写法照抄就行]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/2tDg2pWHTrSKMPVjNvn3empuXQGz0DDkapA74mxAJXLfCFH2gL54Tpgn4tsp1Oe1R6QUXwyfPjpHrr8iat8agU38XwYlhoRAiakfWINciaicDIc/300?wxtype=jpeg&amp;wxfrom=0"/><p>「把这篇文章加到我网站上。」把这句话丢给写代码的 AI，麻烦立马就来了：它是该写个草稿，还是直接改本地项目？要不要开浏览器检查页面？要不要顺手发布？你心里想的是一个结果，它停在另一个地方。文件确实存下</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247506149&amp;idx=3&amp;sn=fca35ad7990e0e841ba97b3535e89aea&amp;chksm=c14c41f60e1f78caea36b8da0d6e245724bb96f1ca9f67a77c0b5546347808bf5c35cef8f760&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 12 Nov 2026 07:35:50 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[喜欢炒股的装它：7万星AI系统每天自动出看板]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/2tDg2pWHTrTfYxjPdyGtgdHTD1gBgbnCuuHFkhyVlRdC44f3l6CV2oe62u7H6GiaMdFZMDNc4F4iaaiaPQXbjMicsLEGfMuTcVvk3TXutNf8evM/640?wxtype=jpeg&amp;wxfrom=0"/><p>喜欢炒股又没时间盯盘的人，最近都在传同一个开源项目。GitHub 上快 7 万颗星，MIT 协议，Python 写的，主打一件事：每天收盘后自动把你的自选股过一遍，生成一份决策看板，推到手机上。不用</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247506098&amp;idx=1&amp;sn=96b6bcc9c4873e4721aa49c3d81eec27&amp;chksm=c17e76b1054518900cbc390bd88f44a96634118f8c522d80d15ac3ae130123caed421e47401e&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 11 Nov 2026 08:00:00 +0800</pubDate>
     </item>
   </channel>
 </rss>
