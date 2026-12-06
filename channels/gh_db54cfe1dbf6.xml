@@ -10,6 +10,12 @@
       <title>gh_db54cfe1dbf6</title>
     </image>
     <item>
+      <title><![CDATA[只有约 200 个采样点，HDR 屏该用哪种模型？]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/OKiavzEIrxLernEJj1ia0J0ib9qhDZYSEKgIoCtc9XeOKaHBiaL1MJzVY4jtndnykqWiaCgLwwolelCkZaXicVMhmNEDjLGHME7NwP2D5fdlZUuMA/640?wxtype=jpeg&amp;wxfrom=0"/><p>同一台 HDR 电视，同一个白色码值，把白块从一角放大到满屏，亮度可能掉一大截。校准软件如果只记住了 RGB 码值，就会希望这两次读数相同。LUT 网格再密，也补不上一个根本没记录的变量。浙江大学的</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzIyMjIxNDk3OA==&amp;mid=2651701520&amp;idx=1&amp;sn=1783ef6ffb0532bdeacaa5e774f1c241&amp;chksm=f20352021cc662471e275f5a5aa5ac66bc1f250a0a171026e6ef09c34725d28f59de53a7f996&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sat, 05 Dec 2026 21:10:09 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[让 11 个人调同一个白点，12 台屏能对齐吗？]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/OKiavzEIrxLehp1fENEAPceXtwCyL2lf4DU0uvvJ6Pib0WUG0l1xbe7WztM4XicS9wBxQm9Q2tpxiaJgVyRiaelSZQ4uFAsMlsbXRHf4906upA6U/640?wxtype=jpeg&amp;wxfrom=0"/><p>实验室里，一个人盯着上下两块白色，按方向键把上面那块往绿里挪了一格，又往蓝里挪了一格，直到它和下方的参考灯看起来一样。下一位观察者可能停在别的地方。两个人交回的 RGB 不同，仪器测出的白点也会随选用</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzIyMjIxNDk3OA==&amp;mid=2651701495&amp;idx=1&amp;sn=49a4eab2dd6cf9582049a39c224a58d0&amp;chksm=f28327c186ca061476e5d3d2b56fd659d5dac1ddcc3f7f61bf7435a0223d17636ed78324a162&amp;scene=0&amp;xtrack=1#rd</link>
@@ -302,12 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/CcxCmIu7ee2mmCZ5w0iaWmIH8NibFxWhp77QrYvrOsDTAbbvUrumz9WVQP9lR1Isicvziaia6WhyFCbrzzvWF98wBTZaylt9lpteGRRXVJib6EPc8/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：Changyao Tian等 解读：AI生成未来论文链接：https://arxiv.org/abs/2603.09877开源代码 (GitHub) ：https://github.com/O</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzIyMjIxNDk3OA==&amp;mid=2651700890&amp;idx=1&amp;sn=3e03a75b8cf1e3d47a7fcf7573e635eb&amp;chksm=f21b0223f367c908564a4cff81ecf29cd28914b6f4d672a3d5ca2e731823579a1a1ccc2f6107&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Tue, 17 Mar 2026 21:36:55 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[这才是目标检测的新范式 | DETR正式告别匈牙利匹配算法，训练效率翻倍，大目标检测猛增4.2AP]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/UVAep1ZQCficla7pHcfk0n1evOiaaymdmtcObqCOG1GWfCU9lon1a1ib5dtCIXomtibMy3220gnO0XCYA6paXRoIgULkvU1AcyyRPcI7fDe9ic9g/640?wxtype=jpeg&amp;wxfrom=0"/><p>还在为DETR训练时那令人抓狂的匈牙利匹配等待时间而烦恼吗？一个耗时超过50ms的离散匹配步骤，正悄悄吞噬着你的GPU算力和训练耐心。今天，一项名为“Beyond-Hungarian”的研究彻底颠覆</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzIyMjIxNDk3OA==&amp;mid=2651700888&amp;idx=1&amp;sn=2a9a92f4f2a331b5d8c87ce198378f2f&amp;chksm=f230ea3000cc957209e65a18a3ec8b86c81e2ecddb0385c2c610e814a451309232a9453e3c51&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 16 Mar 2026 22:26:34 +0800</pubDate>
     </item>
   </channel>
 </rss>

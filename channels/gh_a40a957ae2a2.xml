@@ -10,6 +10,12 @@
       <title>gh_a40a957ae2a2</title>
     </image>
     <item>
+      <title><![CDATA[LiveCodeBench v6从48.3%到66.7%，提高了18.3， 只增加22.8 MB adapter，Qwen4-35B-A3B其他参数冻结，训循环中间 12-27层，训练40 步？？？ Github：https://github.com/jasontitus/loopedqwen Strata也适配Qwen4-35B-A3B，速度我已经能干到100多tokens/s了， 今天还在用从效果上来看，跟昨天结论一样， <a class="normal_text_link mp_article_text_link" data-itemshowtype="0" data-unique-id="mxaht6hp-6xhjdd" target="_blank" href="https://mp.weixin.qq.com/s?__biz=Mzg5MTU1NTE1OQ==&amp;mid=2247505566&amp;idx=1&amp;sn=f98470f47f3bb342d258446f29c4a3e7&amp;scene=21#wechat_redirect">Qwen4-35B-A3B终于来了，Qwen4-27B也即将开源！【附实测】</a> 如果你还在用 Qwen3.6-35b-a3b，Qwen3.8-27b，直接丢到垃圾桶， 然后换成这个Qwen4-35B-A3B模型就行， 如果你在用 Qwen-Flash-Next，可以替换大部分场景，有一些还是换不来， 参数量即智能，还是有一定道理的， 当然，参数量大，后训练也要充分。]]></title>
+      <description><![CDATA[<p>LiveCodeBench v6从48.3%到66.7%，提高了18.3， 只增加22.8 MB adapter，Qwen4-35B-A3B其他参数冻结，训循环中间 12-27层，训练40 步？？？</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=Mzg5MTU1NTE1OQ==&amp;mid=2247505571&amp;idx=1&amp;sn=cbcb909c5619a26d18ee5e2fcd68be2e&amp;chksm=ce7d1ae8f202d0593702191ed2ffb4b3ff2db04fb5421be2b91243d24db1d3f988e6a2c3b3c3&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sat, 05 Dec 2026 22:22:41 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[Qwen4-35B-A3B终于来了，Qwen4-27B也即将开源！【附实测】]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/oUDMrTdAeRPXtogl8wtqr4oBRN2SAf7adztvjLsCW6L8CgYiaNaXcAQj2LAk5j7myqAfYLjMxltGdNLLz5nLVeXJyZGCGgt3NUVtPDlFLMjY/640?wxtype=jpeg&amp;wxfrom=0"/><p>大家好，我是刘聪NLP。今天上午Qwen4-35B-A3B终于来了，效果部分可以媲美 Qwen3.8-Flash-Next，只能用牛逼来形容，你要知道，他俩架构一样，详细架构可以看这篇，Qwen3.8</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5MTU1NTE1OQ==&amp;mid=2247505566&amp;idx=1&amp;sn=f98470f47f3bb342d258446f29c4a3e7&amp;chksm=ce4315ff2b369db1851498ce7c2527a8f6525344a30660d5e5fcdc20123c3b22b83446ba8442&amp;scene=0&amp;xtrack=1#rd</link>
@@ -302,12 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/oUDMrTdAeRND7FibFicYjXFtMnwUI5MMadzAkRQ2lb2WgzFetib0b0EY4ShjWswJRgWW3Q5YMwDESg52RL3EJBpaz0S8B8vPOiczosUal50ZJ5w/300?wxtype=jpeg&amp;wxfrom=0"/><p>大家好，我是刘聪NLP。又到了汇总时间，不过今天已经是9月份了，因为一些事情，耽搁了，昨天没汇总完。好巧不巧，DeepSeek在31号下班前后又开源模型了，DeepSeek好爱在月底最后一天开源呀，7</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5MTU1NTE1OQ==&amp;mid=2247502553&amp;idx=2&amp;sn=0e90654b02411bd6da71e297bf78a020&amp;chksm=ced5288ddae52b7a2d12ef8eaa9bf00e32872a9d31540517b9fdd00286b9ae0e78617fd0112c&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Tue, 01 Sep 2026 16:30:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[飞书知识库+豆包工作，我把知识管理做成了一键Skill，已开源]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/oUDMrTdAeRMkq7oREr2epYmicl5wcnibSHCwBKCKKjibRib323v7Rw2qxPcrjcMKqGLiaLoPhnDgvUDMnse1hc4uFsa7kqW7nsibhHw8fAYn1Fic9k/640?wxtype=jpeg&amp;wxfrom=0"/><p>大家好，我是刘聪NLP。前几天，Work Agent又新增一员大将-豆包工作，我跟几个好朋友们又给豆包工作搞了个大的，应该明天会开源，大家可以期待一下。在这几天对豆包工作深度使用中，我发现了一个知识管</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=Mzg5MTU1NTE1OQ==&amp;mid=2247502436&amp;idx=1&amp;sn=f9dbdc90a8eee73546a4f7c5d59d856a&amp;chksm=ce187f581ffc6ce669b44b549ce618b289f67fe066490a39db86e00503628f7524d0f8b34465&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 31 Aug 2026 13:35:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

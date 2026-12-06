@@ -10,6 +10,12 @@
       <title>gh_c3787dd12b7d</title>
     </image>
     <item>
+      <title><![CDATA[端到端Word模板解析：Word‑XML+大模型+向量库的通用占位识别填充方案]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/XOYhOkUDlAGOicPrQS4DL9e8A2E0zC79aAVxUrOM7ax4SnetHUzxyOf0xZ7rSf82OWzBj8hajnKnuv4u4CgeMEKiaum6Pia2bPDBb2ldEeaNibI/640?wxtype=jpeg&amp;wxfrom=0"/><p>本文来自真实项目落地经验，介绍一套通用 Word 模板占位解析方案：不再重度依赖 POI/Aspose 做规则式占位识别，直接提取 Word 内部 OpenXML 交给大模型识别占位位置与业务语义；再</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzU1NjEwMTY0Mw==&amp;mid=2247623161&amp;idx=1&amp;sn=dfb9b04fe60c5d2eb217090c503b4264&amp;chksm=fac9e6c6368e1d00f2f77e048e3692fbeff931a9da4a69be18a6b31e9c167b96f76456a694ca&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sat, 05 Dec 2026 17:20:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[ROS2 可视化与数据回放实战：Foxglove Studio 与 rosbag2]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/XOYhOkUDlAF9ScdKU3uHQ1VZpQnYctECHvW8Byjxyd0V03y3WTia7dMcr0OJYRTiaoSiahGzX0YwWViclDud3kzSjJc3PB3g5YnyOx5OSwG5tm4/640?wxtype=jpeg&amp;wxfrom=0"/><p>引言机器人系统跑起来之后，最大的困惑往往是"到底哪一环出了问题"。视觉化工具能把节点间复杂的消息流、坐标变换、传感器数据直观呈现出来，而数据回放工具则能让你离线、反复地分析一段运行时数据，而不必每次都</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzU1NjEwMTY0Mw==&amp;mid=2247623151&amp;idx=1&amp;sn=cdaee9ffb4f2dba124f7ab4e89e14d68&amp;chksm=facdc356479a1c178c8bef069ad9215282c1eab79ecbf93f702250d08d5adbdae1df2a00c7d2&amp;scene=0&amp;xtrack=1#rd</link>
@@ -302,12 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/XOYhOkUDlAEImGzZFyLkZqJk0URvVyKmjUPEicfgdHqkliametcT59eVNicCvaBSW1iaZe9Mac4KOVTxLCrlWZLlAmXIkJ6JKrg8H1xAiagVORiaw/640?wxtype=jpeg&amp;wxfrom=0"/><p>一、三种通信方式ROS2 节点之间通信有三种方式，记住它们的分工就够用了。话题（Topic）是发布订阅模式，一对多、单向、持续的数据流，适合传感器数据、状态信息这种"一直有数据在流动"的场景。服务（S</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzU1NjEwMTY0Mw==&amp;mid=2247622305&amp;idx=1&amp;sn=9d32815bd81633f4c375d8e760583a9d&amp;chksm=fa2070e9bad9c48d68cc1eada9de29655607429ffa0153c5efe08bf7512ff9c6ec2271ca3af9&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Fri, 23 Oct 2026 17:20:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[CAN 总线与 CANopen 协议实战]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/XOYhOkUDlAHiazRUyLpTUoe7LSCTLrACB6NwC0WHiaicV3FPaRVzcVPWbBEWZqFrZQeeY43P2nHYScpficEje2cDtIN18LlBMwHewUjliciauhzicY/640?wxtype=jpeg&amp;wxfrom=0"/><p>一、工业现场为什么到处都是 CAN走进任何一座现代化工厂，电机驱动器、传感器、PLC、工业机器人之间连得最多的通信线缆，往往不是以太网而是 CAN。CAN（控制器局域网络）是博世 1986 年为汽车电</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzU1NjEwMTY0Mw==&amp;mid=2247622304&amp;idx=1&amp;sn=007e90e09108106dbae0a59df23b8c37&amp;chksm=fa229c281c8d156e5c92c9744198ed7e516f6887c8bd7297a1e22278f9670b0fddeb3d187a32&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 22 Oct 2026 17:20:00 +0800</pubDate>
     </item>
   </channel>
 </rss>
