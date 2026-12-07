@@ -10,6 +10,18 @@
       <title>gh_6fec50c6ef0d</title>
     </image>
     <item>
+      <title><![CDATA[Qwen4-35B-A3B四分量化只要3.4GB显存：老机器也能跑，速度实测34tok/s]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/2tDg2pWHTrSWTUkl84PibbBk8SiaJU980g3F4nQ6wosbicCoZqDJU7d5a24KRuia26nd0jmqIMxHa6r7IEDhQk9tMHOxpA2KJJXRXMgaKljcqhQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>一台 2017 年的工作站，只有一张 V100 32GB 显卡。有人拿它做了个朴素的测试：把 Qwen4-35B-A3B 的四比特量化版本跑起来，看看这个模型到底有多少东西必须待在显卡上。答案比很多人</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247507195&amp;idx=1&amp;sn=171706cf1d0e0e0cc9f112415a257f8c&amp;chksm=c121635dc5fba535d78d6115d5559edcc11bc5a1178afb4a7a70f436d7013cda61017bea4027&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 07 Dec 2026 09:54:10 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[上线前让AI当一回黑客：三轮压力测试把应用砸个遍，问题不修先拿证据]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/2tDg2pWHTrRgGFzRllYnIDh2G7kPgpFODDmcG8EOFlbwOjJbHydttYUpxby63FGJp3G2pJqT4gGicyFOlNknmiaaxCrmV7YZPx2mupRRGWL98/300?wxtype=jpeg&amp;wxfrom=0"/><p>应用快上线了，代码看着挺顺，自己点几下也没事。这时候最该做的，是让 AI 换一副心思，专门来把应用弄坏。有人把一套上线前的审计提示词整理出来了，核心要求就一句：先别修，先证明问题真的存在。整件事分三轮</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247507195&amp;idx=2&amp;sn=5a0bcd489fec19001b9e3a44f162797d&amp;chksm=c15e075022b8415ae17afd31564b8c114890e290a22a9ec909a68409791cce09497184957d85&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 07 Dec 2026 09:54:10 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[AI做UI总被吐槽丑？一份DESIGN.md抄进134个大厂审美，照着做就有品牌级质感]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/2tDg2pWHTrTm1ThJPjOUmNibBPyueEy4VTz58vzjrajRYlGmHNF1mOoxBRPJ36v3n4fBZAicRszISawuFnOhEZiab5xEfkZ8Y2tYNnq8tcm3hA/640?wxtype=jpeg&amp;wxfrom=0"/><p>AI 写代码早就不是什么新闻了。真正让人抓狂的是另一头：界面丑得没法看。你让 AI 做个登录页，干净；再让它做个仪表盘，它像换了家公司。按钮一会儿圆角一会儿方角，灰色一点点漂移，间距全凭当天心情。单看</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247507178&amp;idx=1&amp;sn=1b5db13e2762c7d2792dbf8b49539529&amp;chksm=c1ec4633940920beb3e74f3aba0c8e87431ee189c6843b4308dd8904ce28dc984235eda72a02&amp;scene=0&amp;xtrack=1#rd</link>
@@ -295,18 +307,6 @@
       <title><![CDATA[Qwen3.8单卡700tps，本地党这次真赢了]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/2tDg2pWHTrTibVEpA64ricmta80ibBcOZWdXXMU6ClY7gHd0EdTlFjibsicaXx6bGLuGV5TPa66m2MgXo5zoa32D6KzgOocu70p5YAqTb7KAAzE4/640?wxtype=jpeg&amp;wxfrom=0"/><p>本地跑大模型最磨人的是等。一条提示词丢进去，光标闪半天才蹦出第一个字，再好的模型也用不顺手。这两天社区里连着冒出一批实测数字，把这道等待砍掉了一大截：单张消费级显卡跑 27B 模型，速度被推到了以前</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247506225&amp;idx=1&amp;sn=4c83320ae549b7c68f1654a1ea33ce07&amp;chksm=c1aaa68acc33e372265bee771861ab2649f4187f1e965c051a3ef6758ee997c27d5a84d321ec&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 13 Nov 2026 07:34:10 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[AI编程诀窍040：提示词正在打架？让 AI 列出矛盾处，这 4 个坑先看清]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/2tDg2pWHTrSUfEoNgUswLcWD4nkSqJFgTm5YESSic7EenkC0IfU6gIsJRxwzLTadaiaGIrA3cMkxofI6Rx8ibj5iboqYKXoKyWROeZwhqqoZYXw/300?wxtype=jpeg&amp;wxfrom=0"/><p>你的规则互相打架时，替你拍板的是 AI。常见错法你跟 AI 一起干了几个小时、几天、几周，控制台一直热着。提示词写了一堆，智能体、指令、记忆、技能越叠越高。干着干着你把业务摸清楚了，主意也改了几轮，</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247506225&amp;idx=2&amp;sn=d1530ac4719af72586fda5f1e878fc16&amp;chksm=c1feac00b23c1a3f00d9c0cee741d68023d9e731b3ca4949c08d86e720dfbce731ce037b807a&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 13 Nov 2026 07:34:10 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[GPT Image 2.6发布！在图像双榜上击败2.5]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/2tDg2pWHTrSnib36Ke8e9hZ9SwCqMG6v2HTglf1Nh7cH8rk49y0aBLk2p2t9yo2DZWArwlEXW8AaZEA4UEia4u1LSUiazojZia0TUiamENR9HmlI/300?wxtype=jpeg&amp;wxfrom=0"/><p>图像生成这块，最近出了件挺反常的事：同一家公司的两款新模型，把文生图和图像编辑两张榜的前二名全包了。更反常的是这两款的走法完全相反。一款把出图时间砍掉近一半，另一款主动变慢，反倒坐上第一。质量涨了，</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247506225&amp;idx=3&amp;sn=ba21325af47839d1536741cdd8709388&amp;chksm=c192b754a664115dd67f763e372abd3ff707fb20ab416356f11f3b94d4e60225f8967f1c185e&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Fri, 13 Nov 2026 07:34:10 +0800</pubDate>
     </item>
   </channel>

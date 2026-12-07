@@ -10,6 +10,12 @@
       <title>gh_790ee301453b</title>
     </image>
     <item>
+      <title><![CDATA[韩家炜团队提出「同策略自演化」OPSE：让LLM自己出题、自己写提示、自己教自己]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/1OK6lXCJmDLTc0ddOaD5vPwfBsWYJzygVC1kf1Y8rOuM3fPYjv8icuZNP9VvQ4RCxPicD3pthmKf6xic1jN13Ymogq9cYB6w2padXziaBFzjuJk/640?wxtype=jpeg&amp;wxfrom=0"/><p>同策略自蒸馏（OPSD）给每道训练题配一份特权信息，用它引导教师模型沿学生模型自己的 rollout 做预测。没有人工编写的训练题，也没有参考答案，模型能不能学会生成题目和提示，让自己在逐轮自我蒸馏中</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=Mzg4MDE3OTA5NA==&amp;mid=2247607700&amp;idx=1&amp;sn=55adf9ef0dc453453b635dc639b3c9a2&amp;chksm=ce7e679ca96b01b7d01684b05e52fcc0bedb7518b327576c05080a7b97b2b7ca0cd11608d183&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 07 Dec 2026 11:49:56 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[RSI首次走向机器人硬件：同济团队让机器人学会自己改硬件]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/1OK6lXCJmDJr7jjHicrrembQ6IDQI7WXQfB06iceq5WUVVEMXibuMVX0NZge7heEwYlq3MkJ62WM1iat7rwS6xV9H14sAzgVAuRTNxib8GdDB3d4/640?wxtype=jpeg&amp;wxfrom=0"/><p>设想一个 agentic 机器人要从深箱底部取出一个零件，如果它的夹爪因太宽而无法通过开口，仅靠改变抓取轨迹是无法取出零件的。那么，agent 能否从自己的尝试中发现这种物理限制，重新设计相关部件，再</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg4MDE3OTA5NA==&amp;mid=2247607690&amp;idx=1&amp;sn=546a0c0dcf6a1da8b5a943f8022e66dc&amp;chksm=ceb59ab81ff7edee6966278bdf9d34633f1f409ef573b8f0d4a8982f6ee3f2502c28c3446fb1&amp;scene=0&amp;xtrack=1#rd</link>
@@ -302,12 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/1OK6lXCJmDLQib4gm5mPCdCK1HI32gDOU0BWmYRibmCrNJ444u9eKkMSQsaj65JGRGkXfKib2iaRiaoiaMKXykZ7bTNiczM7x2sskiak0FLcKtKSYeA/640?wxtype=jpeg&amp;wxfrom=0"/><p>基于大语言模型（LLM）的 coding Agent，已经能够完成代码生成、仓库级问题修复等任务。然而，当目标从“解决一个局部问题”变成“从零构建一个完整、可运行、可部署的软件系统”时，真正的挑战就不</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg4MDE3OTA5NA==&amp;mid=2247606637&amp;idx=1&amp;sn=ea58437173adbb2cda47b6a8734b501f&amp;chksm=ceabbc2b60bdbaf7cdd74bef5578f6a1ab53e9122d417baaa9b384a4011c87de2010969d02a2&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Fri, 04 Sep 2026 15:58:16 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[微软新研究：无需后训练，只加4个Token，滑动窗口注意力反超线性注意力]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/1OK6lXCJmDI68G6iaayJXBwZSfC7J8LCGcEN1CYxJVkbs2UBcoFOV6Q51l5QytibyPxe3OHdBTfQAmXgIQ3kXdjK4jo774a25Lr62KpicRPH98/640?wxtype=jpeg&amp;wxfrom=0"/><p>随着大语言模型（LLM）上下文长度不断增加，推理阶段的内存占用和能源消耗正逐渐成为实际部署中的关键瓶颈。标准全注意力机制会为每个新 token 保留此前所有 token 的 Key 和 Value，K</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=Mzg4MDE3OTA5NA==&amp;mid=2247606597&amp;idx=1&amp;sn=e281d3d8011c81d324ff083a6b63e734&amp;chksm=ce82ba0546b96725210a3666760cc7956395e8703e5b83aea21d654f3e66f678af00f94e6d91&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 03 Sep 2026 16:53:08 +0800</pubDate>
     </item>
   </channel>
 </rss>
