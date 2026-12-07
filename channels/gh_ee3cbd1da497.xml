@@ -10,6 +10,12 @@
       <title>gh_ee3cbd1da497</title>
     </image>
     <item>
+      <title><![CDATA[苹果做出383M 的模型，不靠大语言模型也能画图]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/NNRB91r8oSVxU7v2K9wIVXk2BLfiaoWZ4foEG7qwjyia2GvibQGiblqJtz23rsP12CxBHJKfVicCo3H5CNhdTj4xUtaJNibGtgh7Bx2QgCUsLmvWk/640?wxtype=jpeg&amp;wxfrom=0"/><p>苹果的研究人员从头训了一个 383M 的模型，叫 CoRe。推理的时候，它旁边没有现成的大语言模型，没有单独的文本编码器，也没有把图画进压缩空间的 VAE。在 COCO 上，FID 是 10.10，这</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzIzNjc0MTMwMA==&amp;mid=2247619656&amp;idx=1&amp;sn=a11cae9c5501404e748f07597a46bc10&amp;chksm=e96f852159cc0a1c7ca5b4f456bba9ca4ff3ab6960c2476f356c2f43dcdf90363ce3158f762b&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sun, 06 Dec 2026 21:19:44 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[Qwen4-35B-A3B正式开源！能力稳步上升]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/NNRB91r8oSXiar2RCeRZSHxmYNgrsNqHO9yKnba50UlkF3ogQROGSSX7sov5sb8t2hqOFPS2nbQhiaCtFPISJZduakiaXUj2cnoPk1aaiaLlzsM/640?wxtype=jpeg&amp;wxfrom=0"/><p>12 月 4 日，通义把 Qwen 4 的第一份能下载的模型放上 Hugging Face，名字叫 Qwen4-35B-A3B。Hugging Face 在一台苹果 M5 上用 4-bit 权重试了推</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzIzNjc0MTMwMA==&amp;mid=2247619646&amp;idx=1&amp;sn=08ba39388a7a2cf9b85120a4b0cd976f&amp;chksm=e9fe1b467a01f97b9ff786624aca537bce2974deee5156029e29a76dd0bcd2fcd555e348936c&amp;scene=0&amp;xtrack=1#rd</link>
@@ -302,12 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/NNRB91r8oSWFNH8lcjQNvOfKIS3lhp0icF34ibQgkqKziaokNXkucGuicBdawYBUVGOcrzAEBEibEzFXYgfBT8Wg2eoXZnZlyGZjXabsSvXqaGkM/300?wxtype=jpeg&amp;wxfrom=0"/><p>RTX PRO 6000 上，Qwen3.8-27B 加 DFlash2，单请求相对自回归做到 10.87 倍。同一行的原系统是 4.46 倍。这是论文表 1 的一行，不是所有卡、所有 batch 的</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzIzNjc0MTMwMA==&amp;mid=2247619209&amp;idx=3&amp;sn=0ab15b7e28f38dbca13cc887b6637db8&amp;chksm=e994b397cad23263ae8ef2427fe7336c32e0cd57325e23ea889bf8902acb53e42ae23caacbff&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Wed, 04 Nov 2026 18:15:50 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[科学计算超越GPT-6 Astra！Deep Principle开源Hydrogen-1.0]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/NNRB91r8oSWzXr5rrv3O83tVazSRB5oiaIHhZoflcTBUuia6JLW6rSp7aQZ2tdVH55ibpia1JknLicA2vCEYsKHQcVcOmUuHmsGRI7mRxGydTVicM/640?wxtype=jpeg&amp;wxfrom=0"/><p>11 月 2 日，Deep Principle 放出 Hydrogen-1.0。官方自测里，科学计算比 GPT-6 Astra 开到最大思考高 5.13 个点，一步正向反应预测高 4.76 个点。权重</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzIzNjc0MTMwMA==&amp;mid=2247619179&amp;idx=1&amp;sn=e076b9e47e0f7db4f72b4c920775cb37&amp;chksm=e9bc467a79258cfe357c3220b07c2f09760de0c862847ee88a8e342694bb61f154b3b1bc92f6&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 03 Nov 2026 20:08:10 +0800</pubDate>
     </item>
   </channel>
 </rss>

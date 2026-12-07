@@ -10,6 +10,12 @@
       <title>gh_c3787dd12b7d</title>
     </image>
     <item>
+      <title><![CDATA[嵌入式 ESP32-S3 入门到进阶：双核、任务、外设、NVS 与 Wi-Fi/BLE 实战]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/XOYhOkUDlAHibdxa3lMaHqknZb2K0cptIykWPxLcmjWVbzdUAPgpoM7VnuDHDrjfYb4gUWYibibzDTH8G1xarxYQ2ZCYaxLAS2nr9IBEGdQEOw/640?wxtype=jpeg&amp;wxfrom=0"/><p>引言ESP32-S3 是乐鑫推出的一款高性能、带 AI 加速（向量指令）的双核 MCU，主频最高 240MHz，集成 Wi-Fi 和 BLE 5.0，还带丰富的外设（GPIO、ADC、SPI、I2C、</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzU1NjEwMTY0Mw==&amp;mid=2247623171&amp;idx=1&amp;sn=8d117ab62cfb351d6e12dfdd3f2d7fe3&amp;chksm=fa81c4883daf3ba491b049c42cbd30cdf3836f50af82f4293dc66b1c5f5e92fef07e08020add&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sun, 06 Dec 2026 17:20:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[端到端Word模板解析：Word‑XML+大模型+向量库的通用占位识别填充方案]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/XOYhOkUDlAGOicPrQS4DL9e8A2E0zC79aAVxUrOM7ax4SnetHUzxyOf0xZ7rSf82OWzBj8hajnKnuv4u4CgeMEKiaum6Pia2bPDBb2ldEeaNibI/640?wxtype=jpeg&amp;wxfrom=0"/><p>本文来自真实项目落地经验，介绍一套通用 Word 模板占位解析方案：不再重度依赖 POI/Aspose 做规则式占位识别，直接提取 Word 内部 OpenXML 交给大模型识别占位位置与业务语义；再</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzU1NjEwMTY0Mw==&amp;mid=2247623161&amp;idx=1&amp;sn=dfb9b04fe60c5d2eb217090c503b4264&amp;chksm=fac9e6c6368e1d00f2f77e048e3692fbeff931a9da4a69be18a6b31e9c167b96f76456a694ca&amp;scene=0&amp;xtrack=1#rd</link>
@@ -302,12 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/XOYhOkUDlAEwJxEYClVU0QCJicV9eicMTrOjBy0tbjb8YeROQyU62TW8RSYvQU8EN3KCOF2xwIUFfnIdesicKqY49BrYRaibN9jpluouj0sffzU/640?wxtype=jpeg&amp;wxfrom=0"/><p>如果把一段路口监控视频丢给电脑，它能认出行人，这不算特别难；能认出红绿灯，也不算特别难。真正麻烦的是：它怎么知道这个人正在闯红灯？毕竟，画面里同时出现行人、红灯和斑马线，并不代表一定发生了违规。行人可</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzU1NjEwMTY0Mw==&amp;mid=2247622306&amp;idx=1&amp;sn=1ebcf5b06570a7934a7ac23be47fb3f5&amp;chksm=fa47f273d711d63f2c60f38f648ece570dec935c4cc8387e04bde4404ba2694c82cfa4b4356c&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Sat, 24 Oct 2026 17:20:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[ROS2 通信编程实战]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/XOYhOkUDlAEImGzZFyLkZqJk0URvVyKmjUPEicfgdHqkliametcT59eVNicCvaBSW1iaZe9Mac4KOVTxLCrlWZLlAmXIkJ6JKrg8H1xAiagVORiaw/640?wxtype=jpeg&amp;wxfrom=0"/><p>一、三种通信方式ROS2 节点之间通信有三种方式，记住它们的分工就够用了。话题（Topic）是发布订阅模式，一对多、单向、持续的数据流，适合传感器数据、状态信息这种"一直有数据在流动"的场景。服务（S</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzU1NjEwMTY0Mw==&amp;mid=2247622305&amp;idx=1&amp;sn=9d32815bd81633f4c375d8e760583a9d&amp;chksm=fa2070e9bad9c48d68cc1eada9de29655607429ffa0153c5efe08bf7512ff9c6ec2271ca3af9&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 23 Oct 2026 17:20:00 +0800</pubDate>
     </item>
   </channel>
 </rss>
