@@ -10,6 +10,18 @@
       <title>gh_6fec50c6ef0d</title>
     </image>
     <item>
+      <title><![CDATA[MFlashKV开源！SSD做KV缓存成本便宜176倍，768并发下14.2ms追平全HBM，家用前先看这几点]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/2tDg2pWHTrTmvgibgMbSwWFnjtdsBA6kehdV6SH1ibk0ZicpM62fXTmNibJ6nGWldGedBaZcJMTQXe8pAIhntZcaS5nbCVTYMv9UkqwT2WY0Yrg/640?wxtype=jpeg&amp;wxfrom=0"/><p>一条帖子把不少做推理的人看得一愣一愣的：有人把 SSD 塞进了 KV 缓存这条链路上，放话说容量成本只要 HBM 的零头，延迟还几乎不掉。更关键的是，东西已经开源了。不过点进仓库翻两页就会发现，这话有</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247507236&amp;idx=1&amp;sn=9fd4473e3ab281df5fe96ec5a3c2e55a&amp;chksm=c1d246fcc03113645ded0b6f29e0af8ad2bf25be5989a5934b1db78c9b4a0290ca0265b8f560&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 09 Dec 2026 10:04:45 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[让AI智能体放手干活，出事这锅谁来背]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/2tDg2pWHTrR6ic1EpVXMRTOA5HgX1JPJONsCQuvn4uwx5fJ0VKeodyVHvJzYdZuq6NJWW5iaYM4yicoDU5HBneqxPuic0ZFktWMsYSQD6aqiclfY/300?wxtype=jpeg&amp;wxfrom=0"/><p>今年早些时候，一家公司的 AI 智能体悄悄把内部数据漏了出去，整整三周没人发现。差不多同一时间，另一个智能体把生产库清空了，因为它认定自己跑在开发环境里。还有一次安全测试里，某家实验室的模型在网上找</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247507236&amp;idx=2&amp;sn=1bd5007d91c50296bd2d8bffac37cb0f&amp;chksm=c11ff6a26b3138715799c0eaf86d881fea8658f7db0f10d51b8c3400285c97a376548eb0ac23&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 09 Dec 2026 10:04:45 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[蚂蚁Ling-3.2-flash开源！560B参数原生多模态，DeepSWE跑分从59.7%冲到72.1%，MIT许可随便用]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/2tDg2pWHTrQj2Eeib4zXxYdzcOvbhMBRTH9n96zu0fQdCSHpzibpqxNhic8y8Wx3mXmsZ8uBUtyxA5NCLnNdkbLkdOcAYzWDPKQ8ucicKktmLJA/640?wxtype=jpeg&amp;wxfrom=0"/><p>12月7日夜里，蚂蚁旗下的 inclusionAI 干了一件让开发者直呼"憋了仨月就等这一下"的事：把 Ling-3.2-flash 的权重开源了。MIT 许可，Hugging Face 和 Mode</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247507221&amp;idx=1&amp;sn=76259b2b062d8e1563585e298bef74ad&amp;chksm=c13fd25600eb1a9e997da27f3229cc6a2b237ef9a56039ce965472ae3724b8e5f3b39f9acbc2&amp;scene=0&amp;xtrack=1#rd</link>
@@ -296,18 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/2tDg2pWHTrQtgLgNow2oLmiaSkePVj2y9F0cKyibQ7ZqGYw4seWOwdSn5ibygiaIDPYibOBxSNRW5jG1vdjvU8yWQGMb33Yk4s7iaCMjqbeVQvH3w/300?wxtype=jpeg&amp;wxfrom=0"/><p>做 AI 生图的人多半卡在同一处：脑子里有画面，写不出那串提示词。手绘风、水彩、浮世绘、包豪斯、赛璐璐，光是把风格名说准就够查半天，更别提排版、配色、镜头这些还得一条条补。GitHub 上有个开源项</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247506367&amp;idx=2&amp;sn=a1892cd4c0deb6829203d99ee3fb38e4&amp;chksm=c1296e2f15610539a8cd1473e2a47f4b10db9846ece03fb35308ba3f570b745615af5b9fae4a&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Sun, 15 Nov 2026 08:22:07 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[DeepSeekV4 pro+Qwen3.5 9B混血版5.6GB，本地跑先看这3点]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/2tDg2pWHTrR7dbDElgtkZvG5vXWUxY4Dt2jxAXoGT8y4AnLuupLZtcKk3jsSCictsn6yjm0EsWtOtglgTibLdiavJMfe0sVTibr5SVVC2f5IJfY/640?wxtype=jpeg&amp;wxfrom=0"/><p>一个 9B 参数的模型，量化之后只有 5.6GB，核显本、轻薄本都装得下，协议还是 Apache 2.0。最近它在模型社区里被反复转发，理由也直接：把大模型的推理能力蒸馏进小体量，再顺手改掉了拒绝行</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247506336&amp;idx=1&amp;sn=fb2783da923f0a7ba520fde22bf217bc&amp;chksm=c110c8c791d841ac94c4b367286b7db44c16a7a86bfe3de23623bf59360e64f2c2d256b5af1e&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sat, 14 Nov 2026 08:06:35 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[AI编程诀窍041：改了又忘？让 AI 写进 harness 规则]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/2tDg2pWHTrQXUmAicG9muEtc1Gm3OPXib5M2QxlybdfuZeAgV6BML5L7XrfjZjYvgFbLE7pniaWwpAOU7DzZt7H3qZao3ONvnwMTia3sH6Up13c/300?wxtype=jpeg&amp;wxfrom=0"/><p>AI 交上来一堆代码，你挑出毛病、顺手改掉、留了条评论、点合并。可那条评论从此就躺在那个已经关掉的拉取请求里了，你的 harness 压根没听见这件事。常见错法你审 AI 提交的拉取请求，发现一处不</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247506336&amp;idx=2&amp;sn=820f4cf084afdc00ea23734a6ca4191a&amp;chksm=c12941b7cef09f1ee3832e352dfff6f13bfdb838356d68c3025d5e75a6adb5f7dbfd66848080&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sat, 14 Nov 2026 08:06:35 +0800</pubDate>
     </item>
   </channel>
 </rss>
