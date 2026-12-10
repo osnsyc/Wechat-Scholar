@@ -10,6 +10,12 @@
       <title>gh_e07180c244d1</title>
     </image>
     <item>
+      <title><![CDATA[南洋理工S-Lab等提出Embo-Harness：大模型直接控机械臂成功率达83.3%，超越专用策略模型]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/P9MWBRYIGWiblrCA4VibLXXXNSICcbCYWp9DYsSVicwVmWH6M8zHBTzYckkrEZLnTk91xNE5V6hsYRWia8uv9G5hjelcvQHE89iaJbCpGMamJuiac/640?wxtype=jpeg&amp;wxfrom=0"/><p>近年来，通用前沿多模态大模型开始在机器人控制领域展现出突出的零样本泛化能力。南洋理工大学 S-Lab 联合 ACE Robotics、商汤研究院、厦门大学、联想机器人实验室及康涅狄格大学等机构，共同推</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzIwMTE1NjQxMQ==&amp;mid=2247668372&amp;idx=1&amp;sn=80101c42f08070c82509b582b566d2c8&amp;chksm=97ed647509c8bb096e91f2d5d87d85d61d19888cf05c80fbfce7628a212f75dbe7c05c03b39a&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 09 Dec 2026 23:42:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[复旦提出 SAM1K：不训练、不改权重，让 SAM 一次跟踪上千个目标]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/P9MWBRYIGWibAg6dbuYGXFfgw5ML864LMHdoHwAQpIhtUp7PtrhYiarneMUicNH7iaEBvFjQDprhKMEgq8LdQjEiaKk6ib5q8Vy6vffmmgUFdrUoM/640?wxtype=jpeg&amp;wxfrom=0"/><p>单张显卡同时跟踪 1,024 个目标，比同一模型的全帧跟踪快 13.4–14.6 倍；在真实视频上，J&amp;F 与原始 SAM 2.1、SAM 3 的差距不超过 1.5 分。论文标题：Tracking o</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzIwMTE1NjQxMQ==&amp;mid=2247668331&amp;idx=1&amp;sn=c030ed975a680d9e34d47bed0009d850&amp;chksm=976298f8afd84241739e90869700fc013267d58656ef5c2ce27b12d6098f998b00fb55a46f7f&amp;scene=0&amp;xtrack=1#rd</link>
@@ -302,12 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/P9MWBRYIGW91fpUF4mBcSCpaAE5Abicj0icQYPibUPfgicXMbYqjfd5jkXtuYL53XvS9icTyuz0rbTONLxYMXliadeL5l2Mk1vNlKVPXoBD5SD2a0/640?wxtype=jpeg&amp;wxfrom=0"/><p>论文题目： Dual Exam: Controlled Evaluation of Multimodal Agents and World Models论文地址：https://arxiv.org/a</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzIwMTE1NjQxMQ==&amp;mid=2247666799&amp;idx=1&amp;sn=b89ff39c049853e380a3098aff40def5&amp;chksm=97eaddf8475ce73d3b149d0f0bfe1f574df5fa223e5b36e4e6845174347da12f6fae3c63cdbf&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Thu, 29 Oct 2026 23:57:19 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Omni-Woodpecker：全模态幻觉可以在模型内部免训练纠正]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/P9MWBRYIGW9GxHk3oQOQuVFuC3g0STMbVxa0mdRX8uibC92vkCKzBMHPHWOo7Y2qO1ZA4S4O2bDiaWHtQIslfDGyXAaRGqAGPIMw2dP7RKzico/640?wxtype=jpeg&amp;wxfrom=0"/><p>全模态幻觉可能并不来自于证据编码的失败，而是融合表示中证据与先验的失衡。OWP 在解码之前，于模型内部重新平衡二者。全模态大模型（Omni LLM）把大语言模型的能力从文本扩展到语言、视觉和音频的联合</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzIwMTE1NjQxMQ==&amp;mid=2247666780&amp;idx=1&amp;sn=735b3ef0ee1b6e583dd208cb2af6e94f&amp;chksm=9782e40c30eebba0085bc6952882fdf61c12a9a5ab44aa8da2bc9d53fc8a72cf81f17227794d&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 28 Oct 2026 12:30:00 +0800</pubDate>
     </item>
   </channel>
 </rss>
