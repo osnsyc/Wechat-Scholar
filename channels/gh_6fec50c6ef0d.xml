@@ -10,6 +10,18 @@
       <title>gh_6fec50c6ef0d</title>
     </image>
     <item>
+      <title><![CDATA[600MB草稿模型让Qwen4-35B-A3B快2.5倍：MTP先出首个token，DFlash并行补六个]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/2tDg2pWHTrT0nEbG217iaNKZp0DXppJZOUPKlGEsHGB7xMzYrYPpcBqEjNoo7m1J8ISiaPbdD0mAhDzTN1v5MdWmh9s93CUh1G4ftRgxqibNrM/640?wxtype=jpeg&amp;wxfrom=0"/><p>给大模型提速这件事，最近被一个 600MB 的小模型玩出了新花样。12 月 4 日放出的 DMTP，给 Qwen4-35B-A3B 配了个轻量草稿模型，走的是投机解码的路子：小模型先猜几个 token</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247507273&amp;idx=1&amp;sn=8c337d434ca1aefbc2fe3366db89310d&amp;chksm=c1a8400320fe441c01261570109c79bda11bcb1a2470aa3c448de99bdd374bd6a01acdc89c11&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 10 Dec 2026 08:17:58 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[AI 写码提速 35%，审查这笔账该这么算]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/2tDg2pWHTrRSRVzY8G1vqia5X9oWDd5mDDEkaRrzxBc0KQXWziaaadY9ZpKv7XJZ0oiah4NfDIFCG0iaFdzu3VvUDQPs4oHsXLrWSbITC1G9iaLs/300?wxtype=jpeg&amp;wxfrom=0"/><p>AI 编程工具把开发产出拉高了 25–35%，PR 合并更快，团队不加人也能多出货。这套说法本身没错，只是它没讲三个月后会发生什么。一个公共工具类被 AI 智能体改了，而它背后还挂着六个服务。改动过</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247507273&amp;idx=2&amp;sn=394525f70015ca2eb5a17d71bbcffe2e&amp;chksm=c1d31289b27465bcdbafedda1bf1eecc0a41cdef0345b8492f433370c1080a2dc60098ddd50c&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 10 Dec 2026 08:17:58 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[MFlashKV开源！SSD做KV缓存成本便宜176倍，768并发下14.2ms追平全HBM，家用前先看这几点]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/2tDg2pWHTrTmvgibgMbSwWFnjtdsBA6kehdV6SH1ibk0ZicpM62fXTmNibJ6nGWldGedBaZcJMTQXe8pAIhntZcaS5nbCVTYMv9UkqwT2WY0Yrg/640?wxtype=jpeg&amp;wxfrom=0"/><p>一条帖子把不少做推理的人看得一愣一愣的：有人把 SSD 塞进了 KV 缓存这条链路上，放话说容量成本只要 HBM 的零头，延迟还几乎不掉。更关键的是，东西已经开源了。不过点进仓库翻两页就会发现，这话有</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247507236&amp;idx=1&amp;sn=9fd4473e3ab281df5fe96ec5a3c2e55a&amp;chksm=c1d246fcc03113645ded0b6f29e0af8ad2bf25be5989a5934b1db78c9b4a0290ca0265b8f560&amp;scene=0&amp;xtrack=1#rd</link>
@@ -296,18 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/2tDg2pWHTrQhKfMpYdwjoyL17htM4Oeq5jSibpfAI0Pgwz05icjkcDsHWMQfdj8WvwzDabbEhjAibXSNB9YukNZdDxlHNxdWddgJPWRicQgPiars/300?wxtype=jpeg&amp;wxfrom=0"/><p>很多人改图，开口就是「帮我修下照片」「把我脸调一下」「这照片看着怪怪的」。然后抱怨 AI 不听话：脸给换了、背景糊了、字歪了、光影全乱。可回头看那句话，连要改哪儿、留哪儿都没说，模型只能自己猜。指令</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247506395&amp;idx=2&amp;sn=92e1e924c3993086e3fe0523d25a6713&amp;chksm=c1a84f91772b8589352a9edfbd1694128ef3e0e7b3d594e0710854d1996d8183ce529a3ba7f2&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Mon, 16 Nov 2026 08:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[LeapQuant让Qwen线性注意力快4.25倍]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/2tDg2pWHTrRFJDaINEWh894OZoZRqKGbIr2xFCkiaHW5roUvOMibiay8BHI02VFIXRaAWW2B4rezTMAmnYdw6xibWB1MlmB5syRXGnFAvv7ZHRw/640?wxtype=jpeg&amp;wxfrom=0"/><p>把大模型的循环状态从 FP32 压到 8bit 甚至 4bit，精度还能几乎不掉，这种事以前多半得把模型重新训练一遍才敢想。最近冒出来的 LeapQuant 换了条路：不训练，装上就能用。线性注意力</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247506367&amp;idx=1&amp;sn=d0d003b1aa9dce3ba95ab5f697c24587&amp;chksm=c19ad3970cba28808f83ede814ed8b67ef84beee7a359a6b0f222a232e0a8358a0d539fe28b7&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sun, 15 Nov 2026 08:22:07 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[handraw-style爆红：365种风格挑编号就出图]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/2tDg2pWHTrQtgLgNow2oLmiaSkePVj2y9F0cKyibQ7ZqGYw4seWOwdSn5ibygiaIDPYibOBxSNRW5jG1vdjvU8yWQGMb33Yk4s7iaCMjqbeVQvH3w/300?wxtype=jpeg&amp;wxfrom=0"/><p>做 AI 生图的人多半卡在同一处：脑子里有画面，写不出那串提示词。手绘风、水彩、浮世绘、包豪斯、赛璐璐，光是把风格名说准就够查半天，更别提排版、配色、镜头这些还得一条条补。GitHub 上有个开源项</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247506367&amp;idx=2&amp;sn=a1892cd4c0deb6829203d99ee3fb38e4&amp;chksm=c1296e2f15610539a8cd1473e2a47f4b10db9846ece03fb35308ba3f570b745615af5b9fae4a&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sun, 15 Nov 2026 08:22:07 +0800</pubDate>
     </item>
   </channel>
 </rss>
