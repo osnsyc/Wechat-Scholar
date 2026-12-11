@@ -10,6 +10,12 @@
       <title>gh_5034e4edc067</title>
     </image>
     <item>
+      <title><![CDATA[用了两天Qwen4-35B-A3B，只能说。。。]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/QsOstc0fpvkKnRBDTqqUOOibsTqicamf2fHsvkuu1vf01xGUsHv4Vhb7kibpNg1GEqyTVabAEMnHDesjWgDuxiar1oNl2c96cLuAvpcibh9zicslA/640?wxtype=jpeg&amp;wxfrom=0"/><p>先说结论：Qwen4-35B-A3B算得上目前本地部署的最强候选，不过还无法作为我日常使用的主力工具；如果遇到只能离线、本地部署的特殊场景，它完全可以顶上。前两天我在一张22GB魔改RTX 2080</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&amp;mid=2650458626&amp;idx=1&amp;sn=6250f6ba4a0d84f984214ac41c280dda&amp;chksm=bfc555a4031ab93e5e2870856900df78e52d66811fd4b1313282c324b2854b7681b2f909c7f8&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 10 Dec 2026 21:06:46 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[腾讯开源Terminal-RSI：Qwen3.8-27B在Terminal-Bench暴涨34.8分]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/QsOstc0fpvktMmReJQWo3l7JeEOYibkAk4jv6Qgg1pTo177kVlBBDgk02KOt6ZXjjHzUBWHYjwOTclYN5NPsicVw3tnRF2Dfibr8N0q6vHjficA/640?wxtype=jpeg&amp;wxfrom=0"/><p>腾讯把Terminal-RSI开源了，连同训练代码和27B模型权重一起放了出来。配套论文由腾讯混元团队和新加坡国立大学等机构共同署名。整套方法的思路很直接：让终端Agent一边把跑通的经验改写成干净教</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&amp;mid=2650458474&amp;idx=1&amp;sn=56df8469816d4c002163e58176d00e15&amp;chksm=bf05bb4591c43b333faff6a1d2172be4dc40564543e3c9dab7554173ad9ba5d87b9b7d01355b&amp;scene=0&amp;xtrack=1#rd</link>
@@ -302,12 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/QsOstc0fpvnwSvHbx6dhian2tyg53WY7b0m3DxcH632zEZZxPQ4HRwDkM6iaic7mGQ7ibyBp9fvZyyErhIJG2TH2KAMLjE7AibBtnrib8KTc00ZKA/640?wxtype=jpeg&amp;wxfrom=0"/><p>也许你准备做Agent相关研究，收藏了一堆论文，却不知道选题从哪里切入；或者你想从零搭一个科研Agent，帮自己检索文献、整理笔记、辅助处理实验记录，但面对工具调用、记忆、RAG和多智能体这些概念，不</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&amp;mid=2650455853&amp;idx=1&amp;sn=d4a9a9dad68ff720372244f64a5287e2&amp;chksm=bfb57f54049333e7895e5f424282a757de4c9635099d19f94163a8532c916871a87d89e1111a&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Tue, 27 Oct 2026 10:08:06 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Resin 开源，让 Agent 为 DeepSeek-V4.1-Flash 等模型写推理引擎]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/QsOstc0fpvlvFcnSB68FDUI5jpNoQJB7RQBYx5jtibjKzJgszy8FWI7k4GcYFResEiaT9o23uMhBW7KA3vOzDOqDLEn3AiaTiaThic5Jo9ujjWp4/640?wxtype=jpeg&amp;wxfrom=0"/><p>Eric Zhang 开源了一个叫 Resin 的项目，让 Agent 为 DeepSeek-V4.1-Flash 等模型编写推理引擎：调度、缓存和服务接口复用现成底层，Agent 专注于指定模型和硬</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&amp;mid=2650455831&amp;idx=1&amp;sn=ed1e895d6beb02d5f1e1a9154525bd2e&amp;chksm=bf237163e0849a9adf252e892b820ab84c472131ade02da2d9eb74bdcdb278e4ad98a09ff91b&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 26 Oct 2026 20:33:33 +0800</pubDate>
     </item>
   </channel>
 </rss>
