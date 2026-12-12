@@ -10,6 +10,12 @@
       <title>gh_6fec50c6ef0d</title>
     </image>
     <item>
+      <title><![CDATA[Qwen4-35B-A3B单卡实测：改文件625token，写代码365，但四个并发反比原版慢]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/2tDg2pWHTrSDALybFrPTz5oHmb6g8gGpof8kIicWTRK19yTWGbxILqYLYicYL8wI03CibcAuj6Hsts27AibxNhL6vuahsnGdvS2rVUOfso2GXuQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>一张R9700跑满200K上下文，六个补丁把改文件速度从458拉到625，但作者自己把短板列得清清楚楚。前两天，Qwen4-35B-A3B 刚放出来，本地推理引擎 radiance 2.5.0 隔天</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247507317&amp;idx=1&amp;sn=fb7ecc220701b9e24730b8040a0b7bbd&amp;chksm=c1f6aafac027a661d90afe0c3854a5ed2b167fcf3bb2592d619b3cc8aef486e6b597e289b56c&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sat, 12 Dec 2026 11:45:14 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[Qwen4-35B等四款模型单卡实测：智力几乎打平，短提示速度却差近5倍，96GB那款只赢两项，选对才是关键]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/2tDg2pWHTrTmgYJKDACvD6CtytXINTZptuBuiclOWMrNibHAzsgRAmHpUbD5m1hcTD3cP8FAbx7WaF42z8mKT2rWLL35bEAZBh7ibhDVECX5Oo/640?wxtype=jpeg&amp;wxfrom=0"/><p>自己攒了台机器，显卡是 RTX 5090，32GB 显存，配一颗 Ryzen 7 5800X（没有 AVX-512），32GB 内存，Windows 11。想挑个本地跑得顺的模型，可翻来覆去看到的都是</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247507311&amp;idx=1&amp;sn=02bcff2e30717c136506a2f20b21e4d6&amp;chksm=c174c88f685f41d319b6378b0dae676a7bc2054fa8a4bd0c94091664b69b6bc853589514f1e9&amp;scene=0&amp;xtrack=1#rd</link>
@@ -301,12 +307,6 @@
       <title><![CDATA[生图选KREA2还是Qwen2.1？一张人像测不出真本事]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/2tDg2pWHTrSXO29RtCphKFuUyenPhssCW3WMQfDRMoUVWXibuJv8FAz832noACqpYpn5F9PWwAxsQibWiaOurc3ZZFuCRR0eWZohqzsYPIPMn4/300?wxtype=jpeg&amp;wxfrom=0"/><p>把四款模型的出图并排摆在一起，张张都顺眼，反而让人犯了难：KREA2、Z-Image、Moss、Qwen2.1，出图到底该用哪个？有人干脆想，每次四个全跑一遍，互相印证总不会错吧。这个纠结挺常见，讨</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247506483&amp;idx=2&amp;sn=ee35149b3884af205f85c01711378920&amp;chksm=c1b1ba1cf7c764c1c9b9125c196a69a5c421fe71dfa2624599b0c2ff472d641236f5305be394&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 17 Nov 2026 07:30:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[代码整洁不等于看得懂，真正救命的是那行注释]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/2tDg2pWHTrR9icCa4wCvOz7qOx9jibnBu2dpnF9oGXU8bNACp906D5QGEGrJVMibEy1vshzDsnyyAyichB1g4veFaAGaH9ChhDmckdCt24DTibpA/300?wxtype=jpeg&amp;wxfrom=0"/><p>一行看着没用，却撑着线上系统的代码不知从什么时候起，圈子里流行起一条铁律：写注释就说明你代码写得不行，得回去再练练（别真在终端里敲 git good，那不是 git 命令）。理由听着挺硬气：代码需要解</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247506483&amp;idx=3&amp;sn=3483bcdb37d7e5d8eef6d646da1a10a2&amp;chksm=c1466e8e3a335972301c58d2008a9c70935f2b50400244cfff5f2bcc6a01ecf0a13de40f9138&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Tue, 17 Nov 2026 07:30:00 +0800</pubDate>
     </item>
   </channel>
