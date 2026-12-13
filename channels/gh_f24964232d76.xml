@@ -10,6 +10,12 @@
       <title>gh_f24964232d76</title>
     </image>
     <item>
+      <title><![CDATA[2024.1-2026.12 谨以此片献给来自39个国家和地区的2614位SGLang贡献者]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/gvzXpmzO2KagRLMbsCAEqr3GJYdzhWvzT6TTzzAia4u5icOaS47UsDbP4GXOSHGgesdcsFzpHiaGR7edJPZicaytA7VFHxxGFYcM5FzlLADH9WE/640?wxtype=jpeg&amp;wxfrom=0"/><p>从2024年1月第一批代码进仓库，到这个月v1.0发布，SGLang快三年了。这支片子把每位贡献者第一次提交代码的日期，和他们在GitHub主页上公开填的所在地，放到了一颗地球上，谁哪天加入，那座城市</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ==&amp;mid=2247533063&amp;idx=1&amp;sn=ca82c2cf99114099e87150affe75d2a5&amp;chksm=9e0e0181c398c5b201dbf074fa05f9ebd3c2e4275688a853f955bb5190034a5bf1eefe283ac5&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sun, 13 Dec 2026 00:02:01 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[NVIDIA μSmith论文解读：让Agent针对单个模型和GPU从零写推理引擎]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/gvzXpmzO2KYuV1uj3AnSQAJwN1MSjfDiaM23mRZmwlRQTMYBpSgLCNC5IInhDNSmYEGzJDchx9icofLPt0AveqHcWUJrs6ATEKmhRh8AWtMIw/640?wxtype=jpeg&amp;wxfrom=0"/><p>由agent帮忙总结和解读，原文：μSmith: An Agentic Factory for the Fastest Specialized LLM Serving Engineshttps://a</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ==&amp;mid=2247533055&amp;idx=1&amp;sn=f74926915ec63e2b408f14f6900e36d2&amp;chksm=9eb3028dfcdfb89addc605d4dd711bede7cccb8009052b2324df9a6dc5ca11bd8f720cd98ea0&amp;scene=0&amp;xtrack=1#rd</link>
@@ -302,12 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/gvzXpmzO2KY06mkPtZjSdIcwurNynPnuYIsKeSIiau3vziaawXgMGrSVQILK07bjKHAEiakialB9SW9mJL8z6Ps7tJaElC6hMeX5KiaiaWlt9lu6s/640?wxtype=jpeg&amp;wxfrom=0"/><p>SGLang 某些模型的 CUDA Graph 为什么会有上百条 decode cuda stream？0x0 先看这张超难受的profiler图最近优化 DeepSeek-V4.1 Flash，打开</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ==&amp;mid=2247532369&amp;idx=1&amp;sn=c66ae32b023352b98ecb31835eea8e8f&amp;chksm=9ed3b52a7b43fe9446b3356d4eaefb446bd0e64efef7fdddef5df13075b31316998f09928054&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Mon, 14 Sep 2026 23:09:08 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[SGLang 的 DeepSeek-V4.1 Flash Day 0 优化实录：4×B300 上 BS=1 达到 764 tokens/s]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/gvzXpmzO2Kb9y6ZM6RhpbnwfHfdZ8tUNj72Klaiaoyb3TcrF7rA8qnOHssC95AdpvPHjSWXzEdxYrWdvicJLrzj1JYnpCTZYyW9uB0c2GwQc4/640?wxtype=jpeg&amp;wxfrom=0"/><p>SGLang 的 DeepSeek-V4.1 Flash Day 0 优化实录：4×B300 上 BS=1 达到 764 tokens/s0x0. 前言本文提到的 DeepSeek-V4.1 的 Da</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ==&amp;mid=2247532351&amp;idx=1&amp;sn=5c975540efde1b6c2494cd92d24a5a5b&amp;chksm=9eb485fdfc5fba9c2758cc88efaa0fee6f0ebe0bb584531f04ffbcf025479d98f676b48c8a78&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 11 Sep 2026 00:16:10 +0800</pubDate>
     </item>
   </channel>
 </rss>
