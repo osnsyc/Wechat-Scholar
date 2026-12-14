@@ -10,6 +10,18 @@
       <title>gh_2995d5cbc586</title>
     </image>
     <item>
+      <title><![CDATA[前馈模型一次推理就能重建三维，为何仍离不开几何优化？经典几何反而成为基础模型提升精度的关键]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/ysw15j4FS4jUX6ic0Iz4sfAqHKiavoVPnWLFZ34atwFG956icgCh1Jy6DXP2u6mlD1HBOVGXW5KcvibLTV6nWftTxEKGQdDG8nZaNqCB6U6pAUI/640?wxtype=jpeg&amp;wxfrom=0"/><p>前馈式三维重建正在改变传统SfM/MVS的工作方式：过去需要特征匹配、相机位姿估计、三角化和Bundle Adjustment逐步完成的任务，现在大型Transformer已经能够在一次前向传播中直接</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzU1MjY4MTA1MQ==&amp;mid=2247754255&amp;idx=1&amp;sn=53bd13031d4ecf6a6dd2b6bb670af83a&amp;chksm=faa0fb038e717fcffbedbc0b39176fd27cc98603a630efa30cbaadee4bc34dcb6552687abd74&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[一种面向反光曲面的多线结构光OC-Steger 激光条纹中心提取方法]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/ysw15j4FS4ia97LzK6sNtJTXmz38kI0IqrgBSvXSxicpOfkicKWu7z1jicHiab3ZWTpA6m5jo8EkS7p5k80ljZonNpEVOQdlXzgzOOiaE8icickEpiaY/300?wxtype=jpeg&amp;wxfrom=0"/><p>点击下方卡片，关注「3D视觉工坊」公众号选择星标，干货第一时间送达来源：3D视觉工坊3D视觉硬件汇总，包括结构光3D相机(支持室内外/焊接/机械臂抓取等)，相位偏折术、散斑、机械臂抓取和焊接软件，手持</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzU1MjY4MTA1MQ==&amp;mid=2247754255&amp;idx=2&amp;sn=880bf26bf8ee9755de219357223015e5&amp;chksm=fa14a9a6d597b75f0c5b90e470eec483b000163d7c80f5436d120f833af0082bc9aaeb2d2285&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[张正友标定误差降不下来？别再盲目调参，真正的精度关键在亚像素角点与重投影优化！]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/ysw15j4FS4iad95I2XyKH4wXic5tqJumCaf5jPic0utSu6ecdgx3RBa3hEaVx6FJbGYsBJtuzGwtcfYACYp0YvMiaYt1LluNWFpZzLyMM4aWNsY/640?wxtype=jpeg&amp;wxfrom=0"/><p>做过张正友标定的朋友，多少都碰到过这种情况：采集图像、提取角点、运行标定函数，整套流程一步都没走错，可重投影误差就是降不下来，实际测量尺寸时仍然存在明显的像素偏差，反复调整算法参数也收效甚微。其实，很</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzU1MjY4MTA1MQ==&amp;mid=2247754234&amp;idx=1&amp;sn=e50fa29b6da4363bcb5fcd6e98932648&amp;chksm=fac914f3611d9b2f24a03370e5b8416e1ffa7b2711ff9367f94eefa359be6d1b0f3cc853dc13&amp;scene=0&amp;xtrack=1#rd</link>
@@ -296,18 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/ysw15j4FS4ia7EgFyxU1icDxz5w5bkls3KUJEHyPiboGA9LRFziaodRcOqerYaeXrW9JGEfN7JicPUZG8YOrwyLAysgZpZR4yPPa3KaIIN89qY0E/300?wxtype=jpeg&amp;wxfrom=0"/><p>一 产品介绍苏州三迪斯维出品的3D相机采用主动结构光技术，拍摄速度快、成像精细、方案成熟稳定，针对不同应用场景物体可输出高质量点云数据图，精度高、速度快、环境自适应性强，不用系列适用场景不同，分别如下</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzU1MjY4MTA1MQ==&amp;mid=2247753435&amp;idx=2&amp;sn=7fae97b5ad3615adc7a31cee523e6ee8&amp;chksm=fa6b96c834a51b57deebe6b72535a8b0dd5c2bd385fc5757768219ed3cba198e6836acbd9310&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Fri, 20 Nov 2026 07:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[CVPR 2027取号破43000！AAAI超5万、ICLR超6.2万，AI论文正在「挤爆」顶会？]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/ysw15j4FS4jajp6mjj0Ze6GYIAjJRIwrlJZBTzLBtmPFE5A1UJ7Tzkxo5vGJjsgWicksAY1ESo2ofNqSyIHEe14Wfib03h0JmA6aJvEbC1iatI/640?wxtype=jpeg&amp;wxfrom=0"/><p>CVPR 2027 的 Paper ID 已经突破 43000！这个数字再次让 AI 学术圈感受到了顶会竞争的激烈程度。与此同时，AAAI 2027 的系统编号已经超过 5 万，ICLR 2027 更</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzU1MjY4MTA1MQ==&amp;mid=2247753371&amp;idx=1&amp;sn=9fa82cbdeeedbc9ba7ab074a2307fc0f&amp;chksm=fa2cd8d48653d4163cdbf794d8078ab9848a34fc3a0707cc5d3f905c8bbe2b678d6e4a806874&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 19 Nov 2026 07:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[自动驾驶大模型集体崩溃？DriveTeach-VLA：先教它看什么，再教它往哪看，NAVSIM+nuScenes双榜SOTA!]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/ysw15j4FS4iaUb7kUSuKFHMzLYXlgFEZQBuOqscdBeMz9uWRAIrD5sOh3Lb9cicvjfoMYhTLiak244ytIquvIfWWsc5BruTCFiaZlkcG2pBfDLU/300?wxtype=jpeg&amp;wxfrom=0"/><p>点击下方卡片，关注「3D视觉工坊」公众号选择星标，干货第一时间送达来源：3D视觉工坊3D视觉硬件汇总，包括结构光3D相机(支持室内外/焊接/机械臂抓取等)，相位偏折术、散斑、机械臂抓取和焊接软件，手持</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzU1MjY4MTA1MQ==&amp;mid=2247753371&amp;idx=2&amp;sn=6f30aa385bdeae582a729db81970ef03&amp;chksm=fa38169a1a75c55e56c969eee5917b74ebc87657b78aee0d6729d8035d63d6da220a37aa9a68&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 19 Nov 2026 07:00:00 +0800</pubDate>
     </item>
   </channel>
 </rss>
