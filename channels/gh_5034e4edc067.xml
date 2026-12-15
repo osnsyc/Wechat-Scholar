@@ -10,6 +10,12 @@
       <title>gh_5034e4edc067</title>
     </image>
     <item>
+      <title><![CDATA[GGUF终于能直接微调了！Unsloth让8GB显存也能训Qwen4-35B]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/QsOstc0fpvmhQKyZvZY4wDX1Ah9iaAG12JLj9hpiaLrRm01c4DxqoAyUGHmBXsibdt9p6vxPP55jg6tTaA6ib3RRvobNs4OmKLVwnYr5hUHwzRc/640?wxtype=jpeg&amp;wxfrom=0"/><p>下载完一个GGUF模型，把它放进llama.cpp、Ollama或LM Studio里跑推理很顺手，但只要想用自己的数据做一轮微调，就得重新拉一套几十GB的16-bit原始权重，跑完QLoRA再合并、</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&amp;mid=2650458951&amp;idx=1&amp;sn=f3868c8b3802cb7eeb533421bbf06c79&amp;chksm=bfcdd977cb93b51141aade77d399148132cd14ef217cb060313885a6211f9d5041824f7d42fd&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 14 Dec 2026 17:19:22 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[GPT-6.3 Astra 实测后，不得不说。。]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/QsOstc0fpvlWxqAgibKMsFuPyR3Do7VsTBb02T0j4qsr36ZsEicoxESsy639AfpK9nWFPcTg1wFUscjarzyIViaMWOyzQUZwicpkE34T9FibN2QU/640?wxtype=jpeg&amp;wxfrom=0"/><p>昨天 GPT-6.3 Astra 发布了，奥特曼又扬眉吐气了一回：GPT-6 Astra 发布的时候，3D 建模能力独树一帜，我也狠狠地测了一把。这之后，国内外模型发新版本都在强调这个能力。原指望 6</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&amp;mid=2650458855&amp;idx=1&amp;sn=bbe8f0e6ca40f9ed2bc92c24b208f922&amp;chksm=bffaf9e867a3c895902730cdc8e8d1d4728054a668d92b20d85f9bbc15c8fc425d2b762d6244&amp;scene=0&amp;xtrack=1#rd</link>
@@ -302,12 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/QsOstc0fpvn3WjWOnBUtgBFw26BRaZCExCWwl4u1ibdRC0hgQfgXT6EzQoOYw4FJczFCD2deNxcXkr6LfG5ynohj7E3GPFHrnU7QlKKwC4bE/300?wxtype=jpeg&amp;wxfrom=0"/><p>在大模型强化学习（RL）中，训练过程的优化最终需要体现在模型的实际输出上。然而，训练引擎与推理引擎即使共享模型参数，也可能因为数值精度、解码实现和计算后端等差异，产生不同的输出概率分布。当训练端的更新</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&amp;mid=2650456049&amp;idx=2&amp;sn=b8428e3f048a140ac140f0a1c85d22c7&amp;chksm=bfd606e02486d0a0f4a486dea6761a400147d078c8e4b44bfd8c9602fc00af31a8c50d94163b&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Fri, 30 Oct 2026 10:23:15 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Gemini 4 Carbon 登顶，谷歌又杀回来了！！]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/QsOstc0fpvmp7aRjhUibVTgaIhicK8XsmznanIicXgLqgfVOoEVZmg0ibFBp89XmORibc6EOiaWpI0wTjq343ZXmutfxKpxVuewIDs6ibpVG3rOYW4/640?wxtype=jpeg&amp;wxfrom=0"/><p>今天凌晨，Google DeepMind 发布 Gemini 4 Carbon。这次的新旗舰把重点放在自主编程、长程任务和网络安全上，刚亮相就登上 Artificial Analysis 综合智能榜第</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&amp;mid=2650455969&amp;idx=1&amp;sn=b74edf1dd0e30bd3becac1d2145e4cac&amp;chksm=bf6407ac2b8913f563fbde6ac015b26f2162769771b83841b0992d2d4b221b8e70ea512fcbdb&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 29 Oct 2026 11:18:03 +0800</pubDate>
     </item>
   </channel>
 </rss>

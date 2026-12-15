@@ -10,6 +10,12 @@
       <title>gh_ee3cbd1da497</title>
     </image>
     <item>
+      <title><![CDATA[通义千问放出 Qwen-Image-2.1，出图时间从 250 秒降到 37 秒]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/NNRB91r8oSW6JfA6YxhD9rP6teRUVIJe04vBcbFxRwcsNtV6bbxSSmk3iaIZEibJZ0q7p19QVEGQYKWQCVG4bske1HDPDL2gdp5ic0e3OE8Bek/640?wxtype=jpeg&amp;wxfrom=0"/><p>12 月 11 日，通义千问放出 Qwen-Image-2.1。一张 1024 的图，再给八张同样大的参考图，在一张 H800 上走 40 步，全文注意力要 250.3 秒。把提示和参考图算一次、后面</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzIzNjc0MTMwMA==&amp;mid=2247619729&amp;idx=1&amp;sn=3a292aa7f814df0f3618a7ef5204f02c&amp;chksm=e99b0b31d26d1fc0ec17e5c3b79b7f018368d5a96af1c1c3ccb3dc06b3e80549257e5a17cbdc&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 14 Dec 2026 20:02:26 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[NeurIPS 2026 | 无损并行出词，速度快了 7.8 倍]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/NNRB91r8oSWWhq7LD65xLEla8s4h84gDoTib3Zc4kYgqFm5icxqmGGvEmb7LQL96eH742Nafnhicb49VMnY0Nk6seKSD7O5q4RYMyPuNtDzEGo/640?wxtype=jpeg&amp;wxfrom=0"/><p>把伪代码写成代码，Qwen3-8B 贪心解码，一个词一个词往外吐。Orthrus 是它的 7.83 倍，吐出来的序列和冻住的原模型逐个相同。同一套贪心设置里，八项任务平均 5.36 倍。短函数那项 H</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzIzNjc0MTMwMA==&amp;mid=2247619720&amp;idx=1&amp;sn=0e8aa8f7b72c1e73d4ba9e71c9e282e1&amp;chksm=e9c6cd30789902e1f69f876a8123a467c52684717f54642ff17ae706fc80dcf73b11fe560c4c&amp;scene=0&amp;xtrack=1#rd</link>
@@ -301,12 +307,6 @@
       <title><![CDATA[文心一言尚未出局？百度发布280B模型，采用Latent Moe，效果追平Deepseek Flash]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/NNRB91r8oSUrahDYLiaDEsVeIdQCzYkPrRJtfsTJgFK3cupTbFV0vGPgrZBN4JMMzpaEhicpVkJEdKKMMdujWDk3uic9YxlFpTNMqbUd8Y9CDI/640?wxtype=jpeg&amp;wxfrom=0"/><p>11 月 5 日，百度放出 ERNIE-5.5-Flash-Base。它是稀疏的专家混合模型，总参数 2800 亿，每个词真正用到的是 140 亿。预训练用了 33.5 万亿 token。放出来的是预</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzIzNjc0MTMwMA==&amp;mid=2247619256&amp;idx=1&amp;sn=8a14bc6a36beb6c684637d8cad973bd4&amp;chksm=e9cc5a74dd3ce088d752db23ef3ec8cdc4d9797afc38ee0c65827934e8b22381b1d2343696fc&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sat, 07 Nov 2026 16:49:57 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[2008年关于量子计算的猜想被证明！来源是未公开的Anthropic模型？]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/NNRB91r8oSW8pvKyCDlYBIhRYpvB1ecYHiayJvQbWbmibuS9icGPibIwm4ib0LGItfqk1JqfSU28aibabIFSe9M2icCt7pG4vTngwgvKyAbWrC0KwA/300?wxtype=jpeg&amp;wxfrom=0"/><p>11 月 6 日，Physical Superintelligence 写，Scott Aaronson 和 Andris Ambainis 在 2008 年提出的猜想，现在有了证明。他们自己的研究系</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzIzNjc0MTMwMA==&amp;mid=2247619256&amp;idx=2&amp;sn=357419c3f2961da63cd17f8eb497f491&amp;chksm=e9326864935ae5f31ae06f13d59cd0ef42bc9e9715131083eebf098e44690256f3f528530311&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Sat, 07 Nov 2026 16:49:57 +0800</pubDate>
     </item>
   </channel>
