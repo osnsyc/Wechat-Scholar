@@ -10,6 +10,12 @@
       <title>gh_5034e4edc067</title>
     </image>
     <item>
+      <title><![CDATA[浙大博士生宣称彻底解决JEPA，LeCun回应了，吵翻天的JEPA到底卡在哪]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/QsOstc0fpvmm5hBTt2ZvvSYanNiaqjqxjeoe3fQ8icociaSmrjrKNcSwy1GMTTVVZxTibkw878x4EjHNSlPU9TQjQGtxIWEAQoAvdnicDe7cKysg/640?wxtype=jpeg&amp;wxfrom=0"/><p>前两天，浙江大学计算机学院一年级博士生孙俊涵发了一条只有三句话的帖子：“我已经彻底解决了JEPA。一个新时代——多模态时代——正在到来。我会把它开源。”随后又在回复里补了一句：“LLM真的走错路了。”</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&amp;mid=2650459065&amp;idx=1&amp;sn=6da4bb466787aaac3e6dc17d726d9b68&amp;chksm=bf3f9964b56498a1c4ce1e3bfe675c5e577b0a3a4504eb32b1beb7d0206a111cb87ff6f507b2&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 15 Dec 2026 20:17:46 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[GGUF终于能直接微调了！Unsloth让8GB显存也能训Qwen4-35B]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/QsOstc0fpvmhQKyZvZY4wDX1Ah9iaAG12JLj9hpiaLrRm01c4DxqoAyUGHmBXsibdt9p6vxPP55jg6tTaA6ib3RRvobNs4OmKLVwnYr5hUHwzRc/640?wxtype=jpeg&amp;wxfrom=0"/><p>下载完一个GGUF模型，把它放进llama.cpp、Ollama或LM Studio里跑推理很顺手，但只要想用自己的数据做一轮微调，就得重新拉一套几十GB的16-bit原始权重，跑完QLoRA再合并、</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&amp;mid=2650458951&amp;idx=1&amp;sn=f3868c8b3802cb7eeb533421bbf06c79&amp;chksm=bfcdd977cb93b51141aade77d399148132cd14ef217cb060313885a6211f9d5041824f7d42fd&amp;scene=0&amp;xtrack=1#rd</link>
@@ -301,12 +307,6 @@
       <title><![CDATA[Agent 后训练学习指南]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/QsOstc0fpvneExGHSeqGsqbGc5xJW2IR0RNySgKTjqWhUTbbtQwHw5PZd3piauCrwbGgnQKBNwBvmX2Pia3qjGIK3UU8v7xtvbUiayrpvcWdq0/640?wxtype=jpeg&amp;wxfrom=0"/><p>Hugging Face 的 Ben Burtenshaw、Sergio Paniego 和 merve 整理了这份 Agent 后训练学习指南。从监督微调到蒸馏、强化学习，再到真实环境与大规模训练，</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&amp;mid=2650456049&amp;idx=1&amp;sn=3a343aaf2e8103ee256940e65535993d&amp;chksm=bf3ccbb42ee4a0ed85746019b3a2ea7cd89263be44932414f371453f4aa96a944e2bcc066d84&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 30 Oct 2026 10:23:15 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[NeurIPS 2026｜训练策略变强，推理就一定变强吗？MemoraX AI 联合天大、阿里提出 MIPI]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/QsOstc0fpvn3WjWOnBUtgBFw26BRaZCExCWwl4u1ibdRC0hgQfgXT6EzQoOYw4FJczFCD2deNxcXkr6LfG5ynohj7E3GPFHrnU7QlKKwC4bE/300?wxtype=jpeg&amp;wxfrom=0"/><p>在大模型强化学习（RL）中，训练过程的优化最终需要体现在模型的实际输出上。然而，训练引擎与推理引擎即使共享模型参数，也可能因为数值精度、解码实现和计算后端等差异，产生不同的输出概率分布。当训练端的更新</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&amp;mid=2650456049&amp;idx=2&amp;sn=b8428e3f048a140ac140f0a1c85d22c7&amp;chksm=bfd606e02486d0a0f4a486dea6761a400147d078c8e4b44bfd8c9602fc00af31a8c50d94163b&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Fri, 30 Oct 2026 10:23:15 +0800</pubDate>
     </item>
   </channel>
