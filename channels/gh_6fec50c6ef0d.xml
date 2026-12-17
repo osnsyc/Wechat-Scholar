@@ -10,6 +10,12 @@
       <title>gh_6fec50c6ef0d</title>
     </image>
     <item>
+      <title><![CDATA[Qwen4-35B-A3B量化到14GB：跑分几乎没掉、工具调用还反超，但速度图这组数字得留个心眼]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/2tDg2pWHTrQ6QicibKpJfy4XlZ07qAsqmeyPIXqvN2CHic9WEkevWGlh3licaDwu7icZbIkO5oho44kzEmI1vib0roBsqEhicYcJugkkMcmb4BhkmI/640?wxtype=jpeg&amp;wxfrom=0"/><p>把 350 亿参数的模型塞进 14GB，跑分还几乎不掉——这话听着像开挂。有人真把这事儿做出来了，还附上了一组跑分图和速度图。不过把图点开逐张看，故事没那么整齐：有网友照着数据逐条追问，发布方自己也</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247507421&amp;idx=1&amp;sn=c027a5c76fb6c339b6ed718f84e7f283&amp;chksm=c1381ae735b176e57382ef279a42bb1445328fb091e67cdab3052346d42d473350d2b4255285&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 17 Dec 2026 13:03:54 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[DeepSeek V4.1 Flash 1214本地能跑了：1-bit精度留91.2%，515GB砍到250GB，64GB内存+硬盘就能扛]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/2tDg2pWHTrTKrpDUYicJsRYyZF86hMurTUFicpcHSbc91dIZfkyj5a2yLy3ibhN4MoZiatkDoBDhzTop8JZEicydxichOIBOSS0mWzYBqggiaiaVZ0M/640?wxtype=jpeg&amp;wxfrom=0"/><p>过去要一整排机器才喂得饱的千亿模型，如今往桌边一台 64GB 内存的机器上一放，外挂一块硬盘就能开口说话。这事最近在一个本地模型交流社区炸了锅——有人把 DeepSeek V4.1 Flash 压成</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247507403&amp;idx=1&amp;sn=3c7826e95b5026643d4d76e3283cfb95&amp;chksm=c193cebcc47d3a9d67471de0020c1a791b65eda1486d77d3198f4bc2e314eed190274447ea73&amp;scene=0&amp;xtrack=1#rd</link>
@@ -302,12 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/2tDg2pWHTrRxXrE7JNtQJnkKH6icCvmicUO0o1XvqibVTt6rpVlr7CvA0E3vHHjnpx5rf76530bryMAGY5bBVrzsnD8QicLFm1GTjcXBhyclp38/300?wxtype=jpeg&amp;wxfrom=0"/><p>做视觉功能，最磨人的从来不是推理那几行代码。攒数据、标框、训模型、调阈值，哪一样都能吃掉好几周。换个任务，这套活儿还得从头再来。Qwen 3.8 把这条路绕开了。它是一个 270 亿参数的稠密多模态</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247506565&amp;idx=2&amp;sn=f4331aae4174645dac7620d1642cf644&amp;chksm=c1705e12736c9119bde837f6de1a28a90ea0a58df895d8f874a5e80ae984a763ba439dd0be22&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Thu, 19 Nov 2026 07:30:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Codex错误暴跌，Fable5.2登顶编程榜]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/2tDg2pWHTrTUfy7EcL62ODkFiaiaAibmW2q26nLc5oibEYIKIwyFRxKOqFetHumBNxzwqxJL5ia4y6zohRkcBiaLqF0MY49g9TK4MH2Lq2hyaIFwQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>用 Codex 写代码的人，最近大概能松口气了。有人把每天的容量报错率画成一条曲线，十月中旬还在一片红里高位震荡，到十一月十二日，那条线直接贴着零走。图里那几个标记点，就是这段时间的补救动作：十月二</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247506511&amp;idx=1&amp;sn=33878a124008ed673f015b0a4d7445f3&amp;chksm=c1887e911d83bc69c9f3a03f4b79e080ea203a4b42a7b5cdf7e6292be94c8fa284f3221f8244&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 18 Nov 2026 07:51:57 +0800</pubDate>
     </item>
   </channel>
 </rss>
