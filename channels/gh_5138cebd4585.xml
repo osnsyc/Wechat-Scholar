@@ -10,6 +10,18 @@
       <title>gh_5138cebd4585</title>
     </image>
     <item>
+      <title><![CDATA[同样是百万上下文，MiniMax 为什么重做「稀疏注意力」？]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/nFNzd9xjFeBs5ULsCziaxShjnzkp9jS0w7e7WH5pHRjkjPIceibYQPWdic45zficCiaOSH8ibljEwwaF2gQn319MdEZRtNibxp44RrJyLI2HhicLbGA/640?wxtype=jpeg&amp;wxfrom=0"/><p>从 GPU 的矩阵计算到 SSD 的数据读取，MiniMax 把硬件约束写进了注意力架构。想让一个万亿参数的大模型跑得更快，除了换上性能更强的 GPU，还有什么办法？在最近发布的技术论文《MiniMa</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&amp;mid=2247724623&amp;idx=1&amp;sn=70b25a1a5d6d899b37a1050adf9df2b0&amp;chksm=972cf6985ece07df2da01fd9dfa0029a963609761001c9e9526644942ba409ac95627e835bb1&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 17 Dec 2026 09:04:21 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[聚焦智能技术与机器人：施普林格·自然学术资源推荐]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/nFNzd9xjFeDJyEud4kVzWdPEF2uFPnzdNoM0yRmictaLrRYu7udTNAqkHup5uUWY1z8efdsVQlFM8dBOj9MjJItbbdAlrRJ3ibNrlWH5zmVE4/300?wxtype=jpeg&amp;wxfrom=0"/><p>2026年，机器人技术持续受到全球学术界与产业界的广泛关注。随着相关技术与研究方向的持续发展，高质量学术资源为该领域的科研探索与技术创新提供了重要支持。施普林格·自然智能技术与机器人学电子图书合集、人</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&amp;mid=2247724623&amp;idx=2&amp;sn=f5858ba0c23dd693f8c11d1291c3b35c&amp;chksm=971f279cffec1e28befad0d376a2dd8dd6a1b70de893ff869ea2466300f009003f1af1d7a8ac&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 17 Dec 2026 09:04:21 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[ICLR低分元凶找到了？「论文附录」竟能决定生死]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/nFNzd9xjFeCVUhBiahRjy3EibeGde0nXE9efaj45jUS95aSbBwic0O25VtxgyyubDYYBmlaBWVwJqHib5bpibnLJ92dAsyTxPJ0huZvO5NFZ2SAY/640?wxtype=jpeg&amp;wxfrom=0"/><p>ICLR 放榜在即，突然想撤回那句「详见附录」。ICLR 2027 官方投稿指南明确规定，审稿人没有义务阅读论文附录。一项研究却发现，AI 审稿人偏偏盯上了附录。辛辛那提大学团队分析了 2000 篇顶</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&amp;mid=2247724584&amp;idx=1&amp;sn=1c0f0c251b6f25f8b230646fc37db0d5&amp;chksm=97c80c7d46d102723cf27f46474fe64044f14d9cdb54864285cfe9753e7407532e317f215532&amp;scene=0&amp;xtrack=1#rd</link>
@@ -296,18 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/nFNzd9xjFeCYjZ42mlY98BfdUmtvicNGJufZRibB5OsEoTep2oibCs2V9IRribu4Lk6RVVicZiacnOAwgHIicGO9vwCVsInsBtTuy3bE5USPc5FSsc/300?wxtype=jpeg&amp;wxfrom=0"/><p>扩散语言模型能够并行生成多个词元（token），却通常仍需经过多轮去噪，才能得到高质量文本。如果把生成过程压缩到一步，模型能否在一次前向计算中，直接生成一整段连贯的文字？近日，来自香港城市大学、深圳大</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&amp;mid=2247723829&amp;idx=2&amp;sn=50729365492d766992fa8bf441dac962&amp;chksm=9766bac8dc330c19bd7eae391fcac257b33dd034dc61c987b04248a4629aaa92d20972a45310&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Wed, 04 Nov 2026 12:03:24 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[具身智能也需要Harness？港中文发布Agentic Robots综述]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/nFNzd9xjFeBHIEuxuqStcSa3TRI4sBGaI1Cdg1MXc3cEgp00g8RiczMvHVcL24YUKib927oibKWtGcYPY84XiauZicvcjOHnkQ8gA9lJmNhK97rQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>VLA、世界模型、机器人技能都有了，谁来负责协调它们？要让机器人完成“打开抽屉、取出蓝色方块、放到桌面”的任务，仅学会几个单独的动作还不够。抽屉没拉到位、物体被遮挡、抓取后掉落，都可能打断原定计划。机</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&amp;mid=2247723785&amp;idx=1&amp;sn=5f837d3afb37473d4b1b55048c4a878e&amp;chksm=978faa19aecca0f01849cc94c0c7cab099edb39a445e58d5239322ecfa3b40afd1fe15c8048c&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 03 Nov 2026 23:21:37 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[EMNLP 2026 | 多模态数学推理别急着“想”，UniCAR-RL让模型先看清]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/nFNzd9xjFeAJCicWACzyrbOENCY0pJ24u6Y3pRF1SMibP2Aepia0ZZP8qXESlic8IzY6mGL0CIicOiczwa1CKfa1rZremftvXSQCKvlKgXicFLcyhk/300?wxtype=jpeg&amp;wxfrom=0"/><p>©作者 | 黎宇哲单位 | 华中科技大学硕士生研究方向 | 多模态大模型UniCAR-RL 不再让一个最终答案奖励同时承担“看”和“想”的监督，而是用三条共享参数的 RL 分支把感知与推理拆开优化，再</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&amp;mid=2247723785&amp;idx=2&amp;sn=cffe04231f22770e99fc0498534c300e&amp;chksm=97e2591ade5027615826724b5526f874931be4cce4fcc4852768b84e3959b4bf95609fdae65e&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 03 Nov 2026 23:21:37 +0800</pubDate>
     </item>
   </channel>
 </rss>
