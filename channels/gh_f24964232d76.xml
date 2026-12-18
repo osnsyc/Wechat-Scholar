@@ -10,6 +10,12 @@
       <title>gh_f24964232d76</title>
     </image>
     <item>
+      <title><![CDATA[用 Lean 证明 GPU kernel：Lachesis 给 PTX 建了个 1900 行的形式模型（上）]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/gvzXpmzO2KY6eYlbHibG2qFzYlTn6y1icu4ct0kCtR4VX7K6Ww20uGpTWRNJmpmWJ5r7nsOM0mYUnojDhSQicjhY1afb0pRtfYPUOCpHy0b16s/640?wxtype=jpeg&amp;wxfrom=0"/><p>原文：Lachesis: Proving GPU kernels in Lean (Part 1)，作者 Bo Peng（彭博），2026 年 12 月 15 日https://p-b-p-b.git</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ==&amp;mid=2247533154&amp;idx=1&amp;sn=12e5f98e0bf055b549d6ab2fcfc1a02d&amp;chksm=9e950615460b753405596f815840af263ea5049979787cd15343c1433d8d703e4a3a1fb47eb9&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[SGLive：一个只靠截图和语音操作电脑的 agent，跑在 SGLang Omni 上]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/gvzXpmzO2KYNkoDqtZ9Cbd67PYxic5dgo28RuBocTc8mFJw7WmyvyibvkOq4AsSXfCrjzldUIfNXrBQibHYbVU8ibTafqPUStcHXRFicficyWEia2A/640?wxtype=jpeg&amp;wxfrom=0"/><p>SGLive 是 SGLang Omni 团队的一个示例项目。12 月 17 日凌晨提 PR，上午合入 sglang-omni，cookbook 同时上线。下面的内容来自公开的 cookbook、PR</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ==&amp;mid=2247533153&amp;idx=1&amp;sn=5bafade894ceac3e71197740fdac4ecf&amp;chksm=9e6d7fdd2af0cacfe156b6ca18383e01729263ea0a065278155fa6d4aa55ec2006f95442dc4f&amp;scene=0&amp;xtrack=1#rd</link>
@@ -302,12 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/gvzXpmzO2KZ4OsRGm1UWNzf6kYH58y6zhPy5vu8r9ACW7x9Q4QyU0oRwEwo9y3euSUHExV78FPBLv7fZe21yJicLJFJ9ryfxbBMoE9ImOpMU/640?wxtype=jpeg&amp;wxfrom=0"/><p>最近在百度百舸和SGLang联合举办的Meetup上做了一次分享，主题是如何用Agent优化SGLang。现在让大模型写个CUDA kernel不算稀奇，但做过性能优化的朋友都清楚，把代码写出来，只是</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ==&amp;mid=2247532435&amp;idx=1&amp;sn=e984eff0b3b776c254bc740fa06b4c70&amp;chksm=9e1c3ea25eb82ca67d5b26c24b377c3a4e598416d50ded68d6da80de41ab438b31b754a76a49&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Thu, 24 Sep 2026 20:31:29 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[GPT-6 之后，Transformer 还有哪些值得研究的方向？]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/gvzXpmzO2Kbm66r0JXQT06bky9ZE0DMPqvMf0Pj7aMkbt8PKrFicxVdVemyzpfYROTwuHMxVREPM7AibDxkTFERElFiau3maLG3VB3ongoetlY/640?wxtype=jpeg&amp;wxfrom=0"/><p>最近AI圈又被一个名字刷屏了：GPT-6，可以说各种大模型一直层出不穷。那现在还研究Transformer会不会太老了，都被研究完了？实则不然！就说GPT6也被曝出用了Loop Transformer</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ==&amp;mid=2247532396&amp;idx=1&amp;sn=c888cbb415c2aebe9734da1194630620&amp;chksm=9e4cf00021d218bbeb1155c38092a48f7d0cafe738fc7a8d2434cc8aeb49edd8499effcdeb22&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 17 Sep 2026 12:00:00 +0800</pubDate>
     </item>
   </channel>
 </rss>
