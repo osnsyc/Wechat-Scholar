@@ -10,6 +10,18 @@
       <title>gh_5034e4edc067</title>
     </image>
     <item>
+      <title><![CDATA[Anthropic：重新思考Claude Code最佳实践]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/QsOstc0fpvmy1GZ4te32BiaxQgSoEN0C83iaBxYXjSxHibulicrOolOA8n8fW27G6ZJR9wFejA67FBF117QhTQ62nrWCnFz7MaGzY4TnVwfTLIU/640?wxtype=jpeg&amp;wxfrom=0"/><p>Anthropic的Lydia Hallie写了一篇重Claude Code最佳实践的重新思考，相当与时俱进，以下是全文翻译。要用好Claude Code，重点已经从写提示词转向了搭建工作环境。怎样才</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&amp;mid=2650459402&amp;idx=1&amp;sn=b6e728f9b8fb10a61a0f47985337a49e&amp;chksm=bf9642232c934ad7dfa437fb737cd0a3c3e483f2001a5315704773f1636e101069609c04e010&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 18 Dec 2026 21:01:30 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[AAAI 2027｜腾讯微信团队提出 EvoWiki，用状态覆盖提升跨会议问答的可靠性]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/QsOstc0fpvmt1m22DoJgpXKkDFZPHCnNSZXvKFGZB2cjicfu7Bcos8koZDuSUGUAHLSdibOKGp1RIgt4YqySKp3LMHG8JgbsMNxYsywwVZJrE/300?wxtype=jpeg&amp;wxfrom=0"/><p>假设你在跟进一个叫“智策云”的项目。五次会开下来，公测日期从 10 月 31 日推迟到 11 月 15 日，又提前到 10 月 20 日。现在是 10 月，给客户发公测邀请函，该写哪一天？如果要补写</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&amp;mid=2650459402&amp;idx=2&amp;sn=07f980622d6e73f23c12b0c2de6c85f0&amp;chksm=bfba034da160ba8f90b5f4ebfc78da60719ec15dd6fbc2afaf2c5c23f1cfb6b1dc056f67c2bd&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 18 Dec 2026 21:01:30 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[用GPT-6.3 Astra做完这些视频后，我仿佛看到了AI绘画的“六指时刻”]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/QsOstc0fpvmhzhCQia7XSr82p4pZ3Qza6ZUGicLJmhKeE7F415wqh6L4rpvxCEYPX9ibP5FiaMwhw28Z5HhrvRUbe7s9w7TzmIrqzsseKAOPFhw/640?wxtype=jpeg&amp;wxfrom=0"/><p>先说结论：GPT-6.3 Astra做视频确实很强，但细节上还有问题，特别是人物。事情是这样的，前几天GPT-6.3 Astra发布后，我第一时间深度实测了它的3D建模和视频能力，写了篇GPT-6.3</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&amp;mid=2650459305&amp;idx=1&amp;sn=f33daff9ce94380864464d61e7dd3160&amp;chksm=bfacee7cadc0232516b6a4f834386338c25f378448aea1d2b388deb3237ac67add9561aff199&amp;scene=0&amp;xtrack=1#rd</link>
@@ -296,18 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/QsOstc0fpvlxegicznficm5vBzenEUkjXKH2sBvJeuKTh91pNZoGamfGIluPicxib86vC2MNTnJMnZ9d82iceUiboqzn1ab80hv9ic3Mo1IibrBApSU/640?wxtype=jpeg&amp;wxfrom=0"/><p>MIT CSAIL 团队最近让 GPT-6 Astra 做了一件挺大胆的事：直接打开千问 Qwen3.5-0.8B 的权重，找问题，再动手改。不用梯度下降，也不允许写训练循环。最后，Astra 改了约</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&amp;mid=2650456351&amp;idx=1&amp;sn=c5d24d5bf8de0bb26b0e0cfcb2e18348&amp;chksm=bfd4bbeaa2608f136ecfb3b031aad2cb1ae6c05441cb9d9223ee25636fa104f49d18917c8e8b&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Wed, 04 Nov 2026 09:03:47 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[我在 WorkBuddy 中接入 GPT-6.1 Terra，没想到。。。]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/QsOstc0fpvkBb7p4CjszLlE8c6jqXqyicadD1icoiaGCsJ6ODkjIDPFl8Y8Se6dE3rBzXe3Wszp185JptBVYrZJ83F7TQeqwojDYgQZCJc7BuQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>事情的起因是这样的，前几天，OpenAI 给 Pro 账号发 API 福利，我领了 128美刀的额度：Pro 账号可以去 OpenAI 领钱了实话实说，我的 Codex 套餐目前足够使用的，这笔每个月</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&amp;mid=2650456334&amp;idx=1&amp;sn=1541a8d5de4a69959de98605186617a1&amp;chksm=bfb07073943e16675461d912ba6acb94534a6c95923a475fa952c054c8b61fb01ce52084fcc3&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 03 Nov 2026 17:23:32 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[唐杰团队开源 HarnessPro，Agent 更强更便宜]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/QsOstc0fpvljU2cj8oQP5tMfhuQo8EnFgebeZMlk90NBZwMnX1e4xqpOM87pgm99aCGpBqGcOMHVxVGgz1kEtXicMg8pHiam5ibVuqeQLTEaSs/640?wxtype=jpeg&amp;wxfrom=0"/><p>清华大学、智谱等团队开源了 HarnessPro，唐杰是论文的共同通讯作者。它让 Agent 迭代自己的 harness，同时优化任务表现与执行成本。同样搭配 GPT-5.5 和 Codex，在论文的</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&amp;mid=2650456250&amp;idx=1&amp;sn=a109a00cc7178c66e351d342ff2e865e&amp;chksm=bf33df06cd09961b4e07b2156b43382e4324bcae3f8a9a2e0e84947c98a7cfc8c6b7dafcecf1&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 02 Nov 2026 22:30:30 +0800</pubDate>
     </item>
   </channel>
 </rss>

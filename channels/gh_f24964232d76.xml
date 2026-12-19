@@ -10,6 +10,12 @@
       <title>gh_f24964232d76</title>
     </image>
     <item>
+      <title><![CDATA[Disaggregated Quantization：把LLM推理的Prefill和Decode拆开量化]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/gvzXpmzO2KbamwcHTvCb7xOibiaCdVy6vFbg3UVC6TtQ7BCDP8CVo8yeF20icxA2RMSGlou9fBQorn1Wy3R1vib1ZNiaR2n84vibZ4R01qJuFSZV0/640?wxtype=jpeg&amp;wxfrom=0"/><p>论文：Disaggregated Quantization: Specializing LLM Prefill and Decode（https://arxiv.org/abs/2609.26333）</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ==&amp;mid=2247533172&amp;idx=1&amp;sn=42d8f54ccee01fb492712d2aa4fe4c69&amp;chksm=9e2de6a15b46cf2519cc79f5e5ca37138e0a02dbc1fc49e89ab91e42523d89fa79cc8a700bf9&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[用 Lean 证明 GPU kernel：Lachesis 给 PTX 建了个 1900 行的形式模型（上）]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/gvzXpmzO2KY6eYlbHibG2qFzYlTn6y1icu4ct0kCtR4VX7K6Ww20uGpTWRNJmpmWJ5r7nsOM0mYUnojDhSQicjhY1afb0pRtfYPUOCpHy0b16s/640?wxtype=jpeg&amp;wxfrom=0"/><p>原文：Lachesis: Proving GPU kernels in Lean (Part 1)，作者 Bo Peng（彭博），2026 年 12 月 15 日https://p-b-p-b.git</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ==&amp;mid=2247533154&amp;idx=1&amp;sn=12e5f98e0bf055b549d6ab2fcfc1a02d&amp;chksm=9e950615460b753405596f815840af263ea5049979787cd15343c1433d8d703e4a3a1fb47eb9&amp;scene=0&amp;xtrack=1#rd</link>
@@ -302,12 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/gvzXpmzO2Ka9t5RlvOZeo6iay49zhNahdziaAvMibJeJ8pR1ZhDGZRSEll0QEJr8JZMqPNXD7xH96QD4qW9ibfjibMVj5WeCTXH6OWYoehbPlEiak/640?wxtype=jpeg&amp;wxfrom=0"/><p>欢迎关注 SGLang，以及我的 CUDA 学习笔记和 AI Infra SKILLS 仓库：SGLang：https://github.com/sgl-project/sglangCUDA 学习笔记</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ==&amp;mid=2247532447&amp;idx=1&amp;sn=8e0d08b7b56745ea6f6ce4433d544f38&amp;chksm=9e04d6b64ad123f5adb610bb59572759865be7ca023cd464f2b1d54acc612aac8f11269326a0&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Sun, 27 Sep 2026 21:54:05 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[百度百舸演讲：用 Agent 优化 SGLang，从改Kernel修改到端到端验证]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/gvzXpmzO2KZ4OsRGm1UWNzf6kYH58y6zhPy5vu8r9ACW7x9Q4QyU0oRwEwo9y3euSUHExV78FPBLv7fZe21yJicLJFJ9ryfxbBMoE9ImOpMU/640?wxtype=jpeg&amp;wxfrom=0"/><p>最近在百度百舸和SGLang联合举办的Meetup上做了一次分享，主题是如何用Agent优化SGLang。现在让大模型写个CUDA kernel不算稀奇，但做过性能优化的朋友都清楚，把代码写出来，只是</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ==&amp;mid=2247532435&amp;idx=1&amp;sn=e984eff0b3b776c254bc740fa06b4c70&amp;chksm=9e1c3ea25eb82ca67d5b26c24b377c3a4e598416d50ded68d6da80de41ab438b31b754a76a49&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 24 Sep 2026 20:31:29 +0800</pubDate>
     </item>
   </channel>
 </rss>
