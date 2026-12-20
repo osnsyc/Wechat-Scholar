@@ -10,6 +10,12 @@
       <title>gh_f24964232d76</title>
     </image>
     <item>
+      <title><![CDATA[PD Next：重构长上下文稀疏MoE的Prefill与Decode]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/gvzXpmzO2KZuuiaRy2lOdmz7xuBXRRU2PEPyicl8qUPLVibakeTdOiaC2nDo3LKoIjicX3BxNrxMzsG0abHQosYtK3U7esyibMVAweWdzrJSXv7t8/640?wxtype=jpeg&amp;wxfrom=0"/><p>论文：PD Next: Reconciling Prefill and Decode for High-Goodput Sparse-Attention MoE Serving（https://arx</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ==&amp;mid=2247533186&amp;idx=1&amp;sn=fb7430609f57e3a7a516dd225bb1faf7&amp;chksm=9ec3ea66e874450f3c03570a8e47ebbabd61c7d8074b4994a32e8709e8198f8e1267baf34fa9&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sun, 20 Dec 2026 11:37:57 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[Disaggregated Quantization：把LLM推理的Prefill和Decode拆开量化]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/gvzXpmzO2KbamwcHTvCb7xOibiaCdVy6vFbg3UVC6TtQ7BCDP8CVo8yeF20icxA2RMSGlou9fBQorn1Wy3R1vib1ZNiaR2n84vibZ4R01qJuFSZV0/640?wxtype=jpeg&amp;wxfrom=0"/><p>论文：Disaggregated Quantization: Specializing LLM Prefill and Decode（https://arxiv.org/abs/2609.26333）</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ==&amp;mid=2247533172&amp;idx=1&amp;sn=42d8f54ccee01fb492712d2aa4fe4c69&amp;chksm=9e2de6a15b46cf2519cc79f5e5ca37138e0a02dbc1fc49e89ab91e42523d89fa79cc8a700bf9&amp;scene=0&amp;xtrack=1#rd</link>
@@ -302,12 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/gvzXpmzO2KaoZZ6Rlficllw86K96REYW0oFfYbbiaPWuUhYJxDvXic4cOtGNNorJwCibUDUpspclVvOQY4nMqKQxtZEMicqUgyxdRqs5zkI371lM/640?wxtype=jpeg&amp;wxfrom=0"/><p>只了解一点NV GPU的情况，全是个人观点，和任何人，任何框架，任何公司都没关系实话说Mega Kernel技术就是一个不折不扣的浪费GPU资源的巨大营销有一种说法是Mega Kernel把per u</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ==&amp;mid=2247532454&amp;idx=1&amp;sn=a2f57cc9b21cb35489cc10638f61478d&amp;chksm=9ef803785e6b66a0b2622ba909ea82938024a616b0a8c5672a0c2aaef4a3b0b5ae44f2d6313a&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Tue, 29 Sep 2026 16:40:53 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[记录下SGLang Diffusion BCG的实现和调试]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/gvzXpmzO2Ka9t5RlvOZeo6iay49zhNahdziaAvMibJeJ8pR1ZhDGZRSEll0QEJr8JZMqPNXD7xH96QD4qW9ibfjibMVj5WeCTXH6OWYoehbPlEiak/640?wxtype=jpeg&amp;wxfrom=0"/><p>欢迎关注 SGLang，以及我的 CUDA 学习笔记和 AI Infra SKILLS 仓库：SGLang：https://github.com/sgl-project/sglangCUDA 学习笔记</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ==&amp;mid=2247532447&amp;idx=1&amp;sn=8e0d08b7b56745ea6f6ce4433d544f38&amp;chksm=9e04d6b64ad123f5adb610bb59572759865be7ca023cd464f2b1d54acc612aac8f11269326a0&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sun, 27 Sep 2026 21:54:05 +0800</pubDate>
     </item>
   </channel>
 </rss>
