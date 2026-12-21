@@ -10,6 +10,12 @@
       <title>gh_6fec50c6ef0d</title>
     </image>
     <item>
+      <title><![CDATA[英伟达开源Cascade-3！30B总参只激活3B，编程跑分逼近Qwen4，24GB显卡就能本地跑]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/2tDg2pWHTrSweuS8PGbjs1aEeNgH5lVVg3eO6Y0Wib6zArhWmRBp5ub4a0L68ryOutHJTA2ZnlsIWvvKDSa6WXyuiaamBmCBxnXiahB4dwtLibI/640?wxtype=jpeg&amp;wxfrom=0"/><p>这两天开源圈流传一句话：Qwen 坐了很久的开源小模型头把交椅，可能要被人挪一挪了。说这话的由头，是英伟达把一款叫 Cascade-3 的编程模型直接挂到了 Hugging Face 上，权重开放，</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247507554&amp;idx=1&amp;sn=dfb2e7d5f12c3e9f53c11ebc993b009d&amp;chksm=c1408b92a03155a22a9ef122c62cbd7e7fc80729f8a5765a5693afdc14e90efa58f4929a348b&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 21 Dec 2026 09:26:03 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[DeepSeek主干298GB压到100GB还不掉能力？57档量化开源，CPU和苹果M都能跑]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/2tDg2pWHTrR3UVicdcfeWelHeMoDvO4ZzBmWa3oviawibxWM3NORmaaSObr0IpK0Q6Cia0F2mwwI0mtIPmJgiaYPoLoBmSTVrYCMluGIxkicQn6ko/640?wxtype=jpeg&amp;wxfrom=0"/><p>最近本地跑大模型的圈子里炸出一条消息：有人把 DeepSeek V4.1 的模型主干从 298GB 压到了 100GB，能力还几乎不掉。发帖的是位做 AI 视觉的博主，语气相当激动，一句「这事真有人干</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247507467&amp;idx=1&amp;sn=55c194ab45d0ed99632b4f6c23f16448&amp;chksm=c195f152de784827e598038f1d80ed9a7abce7d01c02dc5b836f1e6710d3d13d8e1b74643be2&amp;scene=0&amp;xtrack=1#rd</link>
@@ -302,12 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/2tDg2pWHTrSwrkcSKspwDkZJkiaCwm7fzYjGO1fntW1OU4yE54w4oUsLwrjXNG3a6J5jibmY1UrpcpCjXReY8libsibicptiaLfMnpxUyaodlLwFY/300?wxtype=jpeg&amp;wxfrom=0"/><p>想看清大模型是怎么想的，最省事的办法就是让它把思考过程一步步写出来。可要是它压根不写，答案却还是对的呢？最近有项实验把这件事往前推了一大步：给模型喂一串全是「.」的占位 token，它照样能在里头完</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247506666&amp;idx=2&amp;sn=ef23728d22eae2ea50b5c7e7fe87860d&amp;chksm=c18ebcf8d20cbc5c2be9e5e548d10a8ce7e65ac53c5c8c16c0e5366837fb6490d0e8b48ccdf7&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Sat, 21 Nov 2026 08:56:55 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[220B Hy4 Flash塞进64GB Mac，省22GB内存]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/2tDg2pWHTrQLVibb7pNKSdAYwYlqvFcgdAVnkGU4sVNkUicObNM4yqpzmZlRD4XMrHoMGv7CHiaOicBbGB6ic0iczuCUvYJ5L7ciaISGBODH0uicZKs/640?wxtype=jpeg&amp;wxfrom=0"/><p>一台 64GB 内存的 Mac，能跑 2200 亿参数的多模态大模型？这事一周前还像天方夜谭，如今真有人把它跑起来了。腾讯的 Hy4 Flash 开源后，一个本地模型团队紧接着甩出量化版：把内存占用</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247506613&amp;idx=1&amp;sn=0b9a8361d782cb7524550db8d6b46700&amp;chksm=c1a837d21a0616e3e3fda3183d71a919b91109383b49588ff64582622c5c41df997c2c7a7f8a&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 20 Nov 2026 07:30:00 +0800</pubDate>
     </item>
   </channel>
 </rss>
