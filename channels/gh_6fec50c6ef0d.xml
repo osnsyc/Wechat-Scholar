@@ -10,6 +10,12 @@
       <title>gh_6fec50c6ef0d</title>
     </image>
     <item>
+      <title><![CDATA[Mistral5Nano开源！95B参数只用6.7B激活，一张显卡就能跑，百万上下文还挤进开源前五]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/2tDg2pWHTrQn2CR4jkGpicvrSq1kQgkpBiaqB20NqibkqUsR9VFNSKwDrzfIRoQyRpheBBibM6yAG9ibpNpLeRfmmp12niaKxtBiaeYlz0MJlxVNxI/640?wxtype=jpeg&amp;wxfrom=0"/><p>十二月十七日傍晚，法国 AI 公司 Mistral 在自己账号上丢出两条磁力链接，配了句像诗又像宣言的话：全世界还在为开放权重吵得不可开交，我们把七B这页翻回去，放 NemoChonks 出笼。几小</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247507585&amp;idx=1&amp;sn=a2e74b9b1ecb24b674b58aea29106a8c&amp;chksm=c1677b932ff003c37b952d082232df2d755b626703bd02e08cd5f44a920bb37aa821dee3a282&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 22 Dec 2026 09:16:41 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[英伟达开源Cascade-3！30B总参只激活3B，编程跑分逼近Qwen4，24GB显卡就能本地跑]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/2tDg2pWHTrSweuS8PGbjs1aEeNgH5lVVg3eO6Y0Wib6zArhWmRBp5ub4a0L68ryOutHJTA2ZnlsIWvvKDSa6WXyuiaamBmCBxnXiahB4dwtLibI/640?wxtype=jpeg&amp;wxfrom=0"/><p>这两天开源圈流传一句话：Qwen 坐了很久的开源小模型头把交椅，可能要被人挪一挪了。说这话的由头，是英伟达把一款叫 Cascade-3 的编程模型直接挂到了 Hugging Face 上，权重开放，</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247507554&amp;idx=1&amp;sn=dfb2e7d5f12c3e9f53c11ebc993b009d&amp;chksm=c1408b92a03155a22a9ef122c62cbd7e7fc80729f8a5765a5693afdc14e90efa58f4929a348b&amp;scene=0&amp;xtrack=1#rd</link>
@@ -301,12 +307,6 @@
       <title><![CDATA[8GB显卡跑Hy4 Flash，Maya四档量化任选]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/2tDg2pWHTrSSnQydGQSZJ9vd5XEib9nmia80O2DzeojH3FWM0CBACibDbMkgIuCLwIo1IlDhmuySj3g16Cz4VhMqt7U51Ibf1Cthh4rvLDyovU/640?wxtype=jpeg&amp;wxfrom=0"/><p>一台只有 8GB 显存的家用显卡，把 2200 亿参数的 Hy4 Flash 跑起来了。这不是段子，是本地推理工具 Project Maya 刚放出的 v1.1.68 版本干的事。这一版给腾讯的新模</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247506666&amp;idx=1&amp;sn=fad2c98b47faa8b6ab9734482b39789b&amp;chksm=c1a15369ae204c3018b0cfc433d04b5e93c0fbd49ef084e1079079a8e468774cb2dc23ee4428&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sat, 21 Nov 2026 08:56:55 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Qwen3.6靠占位符学会多步推理，CoT监控要悬了]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/2tDg2pWHTrSwrkcSKspwDkZJkiaCwm7fzYjGO1fntW1OU4yE54w4oUsLwrjXNG3a6J5jibmY1UrpcpCjXReY8libsibicptiaLfMnpxUyaodlLwFY/300?wxtype=jpeg&amp;wxfrom=0"/><p>想看清大模型是怎么想的，最省事的办法就是让它把思考过程一步步写出来。可要是它压根不写，答案却还是对的呢？最近有项实验把这件事往前推了一大步：给模型喂一串全是「.」的占位 token，它照样能在里头完</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247506666&amp;idx=2&amp;sn=ef23728d22eae2ea50b5c7e7fe87860d&amp;chksm=c18ebcf8d20cbc5c2be9e5e548d10a8ce7e65ac53c5c8c16c0e5366837fb6490d0e8b48ccdf7&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Sat, 21 Nov 2026 08:56:55 +0800</pubDate>
     </item>
   </channel>
