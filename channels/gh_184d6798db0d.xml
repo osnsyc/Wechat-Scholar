@@ -10,6 +10,12 @@
       <title>gh_184d6798db0d</title>
     </image>
     <item>
+      <title><![CDATA[数据获取 | Mendeley Data 新开源 8,500 张天气雷达降水强度分类样本]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/8iaZOnD9R5QgD67bIunsDnC8icN4QV30ULDMkzNOR0beKD0W1YmaqibJqZ7KwDtCwk7TVsa3aiblH7LcWyFeoCp5Nddh1v5qsBFFzJP5Sic1tpOU/640?wxtype=jpeg&amp;wxfrom=0"/><p>Mendeley Data 新开源 8,500 张天气雷达降水强度分类样本数据获取 · 2026-12-22做雷达降水分类的人多少都踩过同一串坑：先要把极坐标回波图转成笛卡尔网格，再对着色标反推 dB</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzkzMDYxNDYzOQ==&amp;mid=2247492455&amp;idx=1&amp;sn=18663a433c6760b36d71d83615c0c615&amp;chksm=c3920623b38dbc9dcbb3f2c7400c74402094de1b786c1ef7017a8d1ba97f151f3c9098a402be&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 22 Dec 2026 16:38:46 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[雷达系列 | 他山之石，荷兰皇家气象研究所如何制作QPE数据集]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/8iaZOnD9R5QhDmPAQApdUpDIdbicdKiaztAmiaXtvTqPPrvePpEhsjmdiaXAW9SUG6RqZ9g6z1GldVO6zKfu7fWLsoWmUiaIGoafcbo6icXWicYDveI/640?wxtype=jpeg&amp;wxfrom=0"/><p>一般来说入冬之后只想被窝里蠕动。骑电驴到到市区手都冻得不行，不知小伙伴们所在地方的天气怎么样？近来CDS发布了一个新产品：一套雷达降水数据集，我觉得它的技术路线可供在这个方向的小伙伴一些研究思路。哥白</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzkzMDYxNDYzOQ==&amp;mid=2247492441&amp;idx=1&amp;sn=457594ca7ccd8d14bedd15cdbbf7c4ec&amp;chksm=c3930d5b66a6fafcedc9c357a66de120391c2d8a500fb110f78c9fa218f24059df6b7390128d&amp;scene=0&amp;xtrack=1#rd</link>
@@ -301,12 +307,6 @@
       <title><![CDATA[雷达系列 | 如何滤除雷达的径向干扰]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/8iaZOnD9R5QjS8W3dssDBzwASC8PU7micQ7R0b9TLcAwefzMKosJzhCDtdEgVyavEFbxoR2xaibAOFhbic058eYaicahaQzovWTMIYAEBH5W9pAc/640?wxtype=jpeg&amp;wxfrom=0"/><p>雷达系列 | 如何滤除雷达的径向干扰一、引言如果你经常处理基数据，一定见过这样的场景：一张本该平滑的 PPI 图上，突然冒出几条笔直的"亮带"——它们从雷达中心向外辐射，显然是杂波。这就是径向干扰（R</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzkzMDYxNDYzOQ==&amp;mid=2247491961&amp;idx=1&amp;sn=3115ddc4b3e657e871e49599df0b9d56&amp;chksm=c320b51c37bf409b78e8b2d05a50902751454f8dcd6dd05a53b08d7291fb621517a2dcd104d5&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 21 Sep 2026 16:31:57 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[集合卡尔曼滤波器的子空间锁定]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/IlWY29v7tnibTC9p3FxjhQlzaSfAicR1Aiaqc9WiccwqRxMsoWiaicsibgiaq5kAGGicuBvCvh16N59KLq6KZC0lZpAFlpsmicRjRk7weYzfh0BAPsdtM/300?wxtype=jpeg&amp;wxfrom=0"/><p>推导 ETKF本推导遵循 Bishop et al. (2001) 与 Tippett et al. (2003) 的标准 ETKF 形式。1. 设定与符号考虑背景集合 ，（模式维数 常达 –， 仅</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzkzMDYxNDYzOQ==&amp;mid=2247491961&amp;idx=2&amp;sn=9e45931882c0bc6b0e92a1aa5c1bb7dd&amp;chksm=c3cb536e6d82a46f2650391bbe37de92e341534c6e1e2f1625e66c01ccb091703bf588c0b0b4&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Mon, 21 Sep 2026 16:31:57 +0800</pubDate>
     </item>
   </channel>
