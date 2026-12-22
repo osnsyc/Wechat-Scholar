@@ -10,6 +10,12 @@
       <title>gh_c54884b0166f</title>
     </image>
     <item>
+      <title><![CDATA[把VAE和扩散模型放进一个Transformer]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/eNiaQP3JpZOSiaiallicp8kiaRicg3lFT0P3D0PCT9jibTA57DgFN8xIW8qwfXZlwul37z3DAKKjXbVr26kkhM5FFqHqaTvBufGEwNPaljFgZXStibY/640?wxtype=jpeg&amp;wxfrom=0"/><p>题目：End-to-End Training for Unified Tokenization and Latent Denoising论文地址：https://arxiv.org/pdf/2603.</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzkzMDY4MTQxOA==&amp;mid=2247489576&amp;idx=1&amp;sn=92dbdf83c636587b5e6f6babd89cb65a&amp;chksm=c3a5cf5b56ec5caac37ec3efaea3393fd37ffb98a53e4668068f9fd8ffb5a03f172a5ab435b3&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 21 Dec 2026 22:30:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[RAG 正式被淘汰了]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/eNiaQP3JpZOQDH80ibglibPIwnLaXFPnlhWWSjUb7Zzzo3hMoaERCQDLic2iawAHProxQR8mHw6zLibHn4a9ria2htQjSanG73lzCq0E2r6iaQ9GBaE/640?wxtype=jpeg&amp;wxfrom=0"/><p>题目：Beyond RAG for Agent Memory: Retrieval by Decoupling and Aggregation 论文地址：https://arxiv.org/pdf/2</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzkzMDY4MTQxOA==&amp;mid=2247489568&amp;idx=1&amp;sn=6a500a814ae4c97861a62a68d880541c&amp;chksm=c31c15ad9493dae8303b1d2a38dd1923f67938abeb4a76f45f75837779455d3396ee4fc94b2b&amp;scene=0&amp;xtrack=1#rd</link>
@@ -302,12 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/eNiaQP3JpZOQGZPNbib1nezgNE2UslS8HjqxOJMc6FNuyDhpcThNQrFCUbDsGvtJMg6oSdjZzEvxFQzxRjloQu4WwNXTsTmuUGIMMLzIFQrUk/640?wxtype=jpeg&amp;wxfrom=0"/><p>题目：Breaking the Token Ceiling: Distilling Smaller, Stronger Byte Models论文地址：https://arxiv.org/pdf/26</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzkzMDY4MTQxOA==&amp;mid=2247489148&amp;idx=1&amp;sn=be1e327973f62253bf29e83a2296a726&amp;chksm=c39b28840c047a89b604978dea77357013e108ff59cbcddeec403295d2780c9f63dfdbbe9c33&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Sun, 01 Nov 2026 22:30:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[谷歌最新发现！我们用的softmax竟藏两个bug]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/eNiaQP3JpZOTdXKgm6656QUo3R5J88HulHADNIcxZ3uMiaJNuBBZPxKushElOTfIWQZ9xHT4KqB0r8o9L28QOQ1DFUZfXFrBibV7ZoYeibcEtGY/640?wxtype=jpeg&amp;wxfrom=0"/><p>题目：A Fix for Softmax and Cross-Entropy论文地址：https://arxiv.org/pdf/2610.31642 创新点指出主流框架中 softmax 与交叉熵</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzkzMDY4MTQxOA==&amp;mid=2247489123&amp;idx=1&amp;sn=498d606dbe7a32b4e7f960b8c78092d2&amp;chksm=c3743f2d0a909bc85a4e9821b07a4b106c8cab410679009f7c7e132f00d645869e752ebb5405&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sat, 31 Oct 2026 22:30:00 +0800</pubDate>
     </item>
   </channel>
 </rss>
