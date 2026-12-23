@@ -10,6 +10,12 @@
       <title>gh_f24964232d76</title>
     </image>
     <item>
+      <title><![CDATA[剖析NVIDIA Blackwell：Tensor Memory实测与孤立Kernel基准的失真边界]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/gvzXpmzO2KblS6N4Qb644fVGDBy0WH59GFics6YaicoSr0a3P6icJAGCpiapn671TMt5WC7QJK7B2Jjj2QUNhO19LdpGaledLafKO24G9dOQZLA/640?wxtype=jpeg&amp;wxfrom=0"/><p>本文由agent帮忙总结和解读，原文：Dissecting NVIDIA Blackwell: Tensor Memory And The Limits Of Isolated Kernel Benc</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ==&amp;mid=2247533224&amp;idx=1&amp;sn=b3c10876f87a767fb41d80e62baf30a0&amp;chksm=9e6ba4977e10ffa9d49cd449abdeb83382ad61d3e5defd86502dd0bd94cd263c086d00455c9f&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 23 Dec 2026 15:22:16 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[MegaMoE与Consistent RL：FlashInfer与cuDNN在Blackwell/Rubin上的最新进展]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/gvzXpmzO2KbxPWCgCCoxDGLfWvk9ia7rb51w2RqLujtv1TXc7libyWQ1HZvo0lMqoAgRyliav2760ApVrKNe9jhho0PsdggyzFLDjEewaS0Yvw/640?wxtype=jpeg&amp;wxfrom=0"/><p>演讲：GPU MODE Lecture 123 — Larger Fusions and Consistent RL: Recent Work in FlashInfer on Blackwell a</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ==&amp;mid=2247533210&amp;idx=1&amp;sn=fd90fc253ba0f68aed7653a760fffc1c&amp;chksm=9e5af6c69e8f317faf6f8babead20d7e899901f4efb12f3d1e08d3c05d9dd6608c378828929b&amp;scene=0&amp;xtrack=1#rd</link>
@@ -302,12 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/gvzXpmzO2KYxdcdMjib4aIzpot615kmp9qL5WppBvbic9zgqKOZTO4Fd7VdugBmEsdjhS7lV2mJ0RIH4jWbjLP88Tg781AV7ZE9YLUYNkpxho/640?wxtype=jpeg&amp;wxfrom=0"/><p>8 卡 H20 上的 DeepSeek-V4.1 优化实录：512K 首字加速 12.7 倍本文转载自知乎作者冯骐，已取得作者同意。原文（https://zhuanlan.zhihu.com/p/20</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ==&amp;mid=2247532479&amp;idx=1&amp;sn=257acc861740a4e5cbc3b15ecb75971b&amp;chksm=9e0c9332120e7a9557ac388f0b6d728db778b5cdfc9797240b49bc0b3d57c8376134ad7d1194&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Mon, 12 Oct 2026 21:33:26 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Humanize RLCR：自动编程时代的「判断工程」]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/gvzXpmzO2KZA7zLVct2djHsnHnA2YONO5v6kXBQbMWXwWkPp6uYwJCHQyMVo6U0wH4NZ24OwR1MCOmRIJjRqVF3d7jrojibda5KkTHxjEVSo/640?wxtype=jpeg&amp;wxfrom=0"/><p>Humanize RLCR：自动编程时代的「判断工程」论文：https://arxiv.org/abs/2610.08900代码：https://github.com/PolyArch/humaniz</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ==&amp;mid=2247532470&amp;idx=1&amp;sn=c1d44dd5a908554957e3437dc81449d9&amp;chksm=9e3c3a7b4c32ff65ecba83327ce418630dfe57da266ca96d59aaec2ab506c83a60d1f6b66658&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 09 Oct 2026 17:00:01 +0800</pubDate>
     </item>
   </channel>
 </rss>

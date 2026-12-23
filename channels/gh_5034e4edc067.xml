@@ -10,6 +10,18 @@
       <title>gh_5034e4edc067</title>
     </image>
     <item>
+      <title><![CDATA[谷歌后训练VP复盘：10万工程师盲测，把掉队的Gemini拉回前沿]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/QsOstc0fpvlAQCiakibA9ovicRtViaDS8L479ehnNFRibk2cibZkZGROmwArlMAN6ic8OMUBDelibSzakuC9KrU8FW7B44cusIH7hJdnt62I3MO6Tiaw/640?wxtype=jpeg&amp;wxfrom=0"/><p>昨天，Google官方博客发了一篇专访，受访者是Google DeepMind副总裁Melvin Johnson。他在Google待了11年，现在负责整个Gemini系列的后训练。开场他没绕弯子，直接</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&amp;mid=2650459850&amp;idx=1&amp;sn=7c8df8b0a60fbf4d0d45d0593680b7c8&amp;chksm=bf99df1172e806c0bbfc88d3957da869287619ccc39d65e0b1ffc897ec5f1a83d516d7566b53&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 23 Dec 2026 14:50:28 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[MedEvo：用知识导航引导医疗推理进化]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/QsOstc0fpvnvavIgUWggRnB55pfaWlv0CxQRJzupeSBvYVMOhx9bQNFZRXwc6sic6y4ic3FEJAeGotC9ZJKevKl6mM8MVOtBa8TTHLoKzySmM/300?wxtype=jpeg&amp;wxfrom=0"/><p>论文题目 MedEvo: Medical Reasoning Evolution through Knowledge Navigation本文作者 Xiaoliang Wang, Zhuo Chen,</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&amp;mid=2650459850&amp;idx=2&amp;sn=1c4f0d981648b707446cd10322db49f6&amp;chksm=bf97ee1ceafe90f0a7037f0f4cdbf3304b75531c7204a5cda7d2ebdc19da0b618a3d104637d4&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 23 Dec 2026 14:50:28 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[OpenAI发布最强模型GPT-Ada，但这次不向普通人开放了]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/QsOstc0fpvkGf8dX4Uhj3CzuMicQW8y41nFRC0yWkVyaKoDtx0lGJdF50YXKDN8YiasjYy2kqxHiciagogYqpoaxgsgeqnYuML4swKDdA0hkUoo/640?wxtype=jpeg&amp;wxfrom=0"/><p>距离GPT-6.3 Astra发布才过去十来天，OpenAI又推出了目前最强的模型GPT-Ada。不过，普通用户在ChatGPT里用不到它。OpenAI把它放进了邀请制计划OpenAI Voyager</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&amp;mid=2650459773&amp;idx=1&amp;sn=92912ff591ef882e439a4c3d331c839d&amp;chksm=bf1adf6a1c2494b88a1a4511a3dd374d8f8bdb350e8942e9c75ef98bafddd773a1888d579683&amp;scene=0&amp;xtrack=1#rd</link>
@@ -296,18 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/QsOstc0fpvkx1MFich8GQxiae50Jw5efO2JAhcRCgfhibziazQiceB5lMJlwUk7DulSMd9IsK2AicgDpSDzGMusSd7xVGibD6nwkR3wEIobeJM7qsc/640?wxtype=png&amp;wxfrom=0"/><p>Anthropic 正式发布 Claude Fable 5.2 和 Claude Mythos 5.2。 标准 API 单价降了 20%，出词速度最高提升 30%。 编程、推理、视觉都有进步，已经有人</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&amp;mid=2650456708&amp;idx=1&amp;sn=a839835b9fbf7c3b9f8a3b008e2b3de2&amp;chksm=bf6d974e7ec4aa66b06bfb108cf1459eb68a23a5b71badf8e2613f1eea9270f53b3aa819d418&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Tue, 10 Nov 2026 11:22:33 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Anthropic 详解 Claude 记忆：笔记、Dreaming 与 Wiki]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/QsOstc0fpvlvTiceVOwXsRumhEMCuVWZO3De1V66nkSK6q6kS59EegfF0U56mV1fa2akgu5scO3L2hzUddg1T43ZzOyx57ic6vhTDUvVHyxOA/640?wxtype=jpeg&amp;wxfrom=0"/><p>Anthropic 这篇工程长文讨论了 Claude 怎样留下经验、纠正记忆，并通过分层组织和离线计算让后续任务更容易找到所需知识。以下是全文翻译。智能体记忆的组成索伦·克尔凯郭尔曾写道，人生只能回头</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&amp;mid=2650456664&amp;idx=1&amp;sn=71bfd3f5ea3f7a2c8e43be8b47b02500&amp;chksm=bf6169eb08699d23c41f562dbf95301a5ed8e49560987497492ea5f176c620e4edd661ccc957&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 09 Nov 2026 11:21:15 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[MoE 训练终极手册]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/QsOstc0fpvl5apAPR2Lkmjxh1kqmtrwpKz0Mj4U66H3FjpLgSFj9fueBL54ia1JeuWOL74QAibu3AUCeD2xqgbFibt0vYrGL8z6U3Re1Tes0Fc/640?wxtype=jpeg&amp;wxfrom=0"/><p>Hugging Face 发布了一份免费的《MoE 训练终极手册》，从准备集群、跑通第一个模型，一直写到推理部署和 RL 后训练。配套代码、55 幅交互图，以及训练中踩过的坑，都放出来了。The Ul</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&amp;mid=2650456593&amp;idx=1&amp;sn=e6567dbd59c4ff5adefd021dd8be42ad&amp;chksm=bf04fcf6a3070b6c753ca81204475bef3fe0a697298f703d8167b0acdcc46e2cd349f55df7ae&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sun, 08 Nov 2026 09:49:31 +0800</pubDate>
     </item>
   </channel>
 </rss>
