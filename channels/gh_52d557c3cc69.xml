@@ -10,6 +10,12 @@
       <title>gh_52d557c3cc69</title>
     </image>
     <item>
+      <title><![CDATA[Claude 写的证明系统提速 30 倍，连模型架构都藏得住]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/n4iaQjlOL7qTkAhDnNDZSwV1fTFiatiaiaxL2jzDlEHDibfWiahyuSAhkyNvH8X7nbNqRVVb9hWE74AykJN3bFcVvfDUvP16OBicyQlN19w0ezicAp8/640?wxtype=jpeg&amp;wxfrom=0"/><p>你收到一段模型回复，读着挺顺。可你凭什么确定，回你的就是服务商承诺的那个模型？服务器被入侵、输出被动过手脚、模型被偷偷换掉、权重顺着回复一点点往外带，这些场景听着像谍战，在推理服务里都是实打实要防的事</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=Mzg4MzY5MzAyMw==&amp;mid=2247515938&amp;idx=1&amp;sn=85a7e80667623491f76c261682e7e381&amp;chksm=ce2aa6696041c839960a40b285e8d372e7e47d0905a6c4243b529131cda34a488dc1b639594d&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[训练时没见过的芯片，OpenAI 模型 28 小时写出跑到 97% 性能上限的算子]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/n4iaQjlOL7qSqsdC2NyYIEZPaNasKflXWiavvFLe1wyiaPkcBNzHEAkZzuJib3S3PlY06C4uibGWdYEWrP8XgoX27KCHvnuTQfljuYp6lMuTYL1g/640?wxtype=jpeg&amp;wxfrom=0"/><p>给一颗新芯片写算子，是件很磨人的活。硬件手册要一页页啃，存储层级要一点点摸，一个 kernel 从能跑，到跑得接近硬件极限，中间常常隔着几周甚至几个月。12 月 18 日，OpenAI 发了一篇不长的</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg4MzY5MzAyMw==&amp;mid=2247515922&amp;idx=1&amp;sn=01a0c190052c3c7271139f8ac06efb21&amp;chksm=cea1b3d3cc995c28a65feeda6435c4792e8a7cb3429a5c041449f895ec8417f277a9dcbdf26b&amp;scene=0&amp;xtrack=1#rd</link>
@@ -302,12 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/n4iaQjlOL7qR1u66siaek04u3tuiciasVg9qvzbg8nxW2cuITy9nypadkf0QJMHIJd7MglMjntQH2a0q5Ju3X17BePibpVRnyZZblHN1DN2VVhSc/640?wxtype=jpeg&amp;wxfrom=0"/><p>这两年搭 agent，圈子里有种默契，subagent 越多，架构越高级。路由 agent、规划 agent、各领域专家 agent，上面再罩一个编排器。图画出来方框套方框，特别有安全感。10 月 2</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg4MzY5MzAyMw==&amp;mid=2247515274&amp;idx=1&amp;sn=43814f2f006a903ebd07f19dac2352d2&amp;chksm=cee1810453b3a4cc759d5da9f12cac3d127b74e19c8e46f020a1eb2d030718652d0e81c67331&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[fuzzer 跑了万亿次都没抓到的 bug，被写数学证明的 Claude 抓住了]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/n4iaQjlOL7qTOO0FmxIYAuiaiaze3TSEuVwUEKqDqiaNZdb01XCDuOtlTF6DQ9xmMaeGZwk84CIYVcZ8sc0Oltic2omkYqISzLg4Ka4COzxeDACA/640?wxtype=jpeg&amp;wxfrom=0"/><p>软件行业有个著名诅咒：seL4，人类历史上验证得最彻底的操作系统内核，写代码用了 2 人年，形式化验证用了 20 人年。空客的飞控代码值这个价，剩下的 99.99% 软件不值。所以形式化验证 40 年</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=Mzg4MzY5MzAyMw==&amp;mid=2247515273&amp;idx=1&amp;sn=ca534ae8f503519f642c432ab63e91ff&amp;chksm=ceaf11bf4ed999ace13e3018aff89941df54e0b7ebfb94b04640cb97df8bfe3a17c5ff47ba41&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sun, 01 Nov 2026 09:10:44 +0800</pubDate>
     </item>
   </channel>
 </rss>
