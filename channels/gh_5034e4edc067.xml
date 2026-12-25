@@ -10,6 +10,12 @@
       <title>gh_5034e4edc067</title>
     </image>
     <item>
+      <title><![CDATA[拿DeepSeek-V4基座重训，他们做出反超官方的开源Agent模型]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/QsOstc0fpvkMSKvAvGz2oOGP0njChuMWGbvyNknnlZiac10XSZYh8neHklDNJPpzibU4R96bmtSaz0ibAQIibbo2eyf6anySU2niadja8WIR01Qw/640?wxtype=jpeg&amp;wxfrom=0"/><p>拿同一颗DeepSeek-V4-Flash裸基座重头后训练，Prime Intellect做出一款284B开源Agent模型：⁠INTELLECT-4。先跑136B token监督微调，再拿456张B</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&amp;mid=2650460020&amp;idx=1&amp;sn=38fd90809464955bd04b695863930643&amp;chksm=bff917aea58b514cdd05ef0acc3416bf90ce3559ebaa45662351862dbeea16572e0f18dcb5f3&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 25 Dec 2026 17:01:43 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[智谱开源GLM-5.4：754B循环架构全拆解]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/QsOstc0fpvlQzhLWX1bnLPOj0hq71k7uthUklHScCeyHse1DPZxH4MB4aOohAK8GfFNfwr2ib3t2K6hqicuUPnKwhc9yxSMle64n1sicljwgPE/640?wxtype=jpeg&amp;wxfrom=0"/><p>昨天我们刚发完循环Transformer的图解，原作者还在文末许愿，希望GLM-5.4早点开放权重。循环Transformer图解：让模型多想几轮不到24小时，智谱就开源了754B的GLM-5.4，权</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&amp;mid=2650459927&amp;idx=1&amp;sn=e6ee4fa07781ad8b3e6588e4d61e9b72&amp;chksm=bf760c8c406a753279fb188449db374ed94149b4d6436af8f031148ef03ff017e166aeee6647&amp;scene=0&amp;xtrack=1#rd</link>
@@ -302,12 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/QsOstc0fpvnxvtaOIjI15AeXul09PiaOwgLZFowYORgFhLrczFWNuibGibf3skiaNougu1fH2K7BelrOnhTdvkQtuR9wgD3reqO4xNWQfsW5YRY/640?wxtype=jpeg&amp;wxfrom=0"/><p>今年的科研速度已经可以用疯狂来形容了。前两年deepseek横空出世开源奉献，直接开启ai狂潮，去年搞科研的时候大家还在琢磨Prompt怎么写对应的效果最好，今年已经升级到用Codex配置skills</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&amp;mid=2650456886&amp;idx=1&amp;sn=792530bd69a2b1df01fc15ffa97547a8&amp;chksm=bfb781505369db2b5cc784985787026fc3e4374f96d6f42db75ae5573cae8b3e6545c3ff7ecc&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Thu, 12 Nov 2026 10:10:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[重温《苦涩的教训》：Sutton 还在思考新方法]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/QsOstc0fpvlh1MuAL9ZTQy7zzEQUUlxdnHP7jaYTZDJDxvpPux0V639kvWxm1YpIWVCy3bto4dWmhFxBd5UTCL059GOywfnTzwTvJuun3n4/640?wxtype=jpeg&amp;wxfrom=0"/><p>前几天看到 Richard Sutton 发的一条帖子：2019年3月13日，Sutton 写下《The Bitter Lesson》，后来常被概括成“大力出奇迹”。七年多过去，他还在思考“新方法”。</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&amp;mid=2650456829&amp;idx=1&amp;sn=74b02a47c71df6d269e4f0e80212c6d2&amp;chksm=bf6e16e5772f0b1520fbac5fe5dbcf3c6b1eca341c9a2b5c69f01b7683738294d98c219c2f87&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 11 Nov 2026 13:18:36 +0800</pubDate>
     </item>
   </channel>
 </rss>
