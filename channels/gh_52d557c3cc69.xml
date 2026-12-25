@@ -10,6 +10,12 @@
       <title>gh_52d557c3cc69</title>
     </image>
     <item>
+      <title><![CDATA[Claude Code 最佳实践换了，提示词退场，现在拼的是你那套环境]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/n4iaQjlOL7qRgAyVNQepkWEAAy2N8mCxEZhIotHodliaDF8VneGzAQswW0xWSnibYeoiagaVY8zJrnUTia1KVZt4hy10yVBJXaDibnt55ictib0jLHQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>今年年初，用 Claude Code 的人大概都写过这样的提示词。请一步一步来，重要，一定要用这个 helper，继续，别停。那时候模型干一会儿就停，得人盯着催。每个编辑、每条命令，几乎都要手动点同意</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=Mzg4MzY5MzAyMw==&amp;mid=2247515945&amp;idx=1&amp;sn=89c93446ca8252677851f421da0838de&amp;chksm=ce5c12676d1d82d2132ee50e4e6ecb4b054bedead2b49bc2ce8f258c5e906eda4ef1b4919f49&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[Claude 写的证明系统提速 30 倍，连模型架构都藏得住]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/n4iaQjlOL7qTkAhDnNDZSwV1fTFiatiaiaxL2jzDlEHDibfWiahyuSAhkyNvH8X7nbNqRVVb9hWE74AykJN3bFcVvfDUvP16OBicyQlN19w0ezicAp8/640?wxtype=jpeg&amp;wxfrom=0"/><p>你收到一段模型回复，读着挺顺。可你凭什么确定，回你的就是服务商承诺的那个模型？服务器被入侵、输出被动过手脚、模型被偷偷换掉、权重顺着回复一点点往外带，这些场景听着像谍战，在推理服务里都是实打实要防的事</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg4MzY5MzAyMw==&amp;mid=2247515938&amp;idx=1&amp;sn=85a7e80667623491f76c261682e7e381&amp;chksm=ce2aa6696041c839960a40b285e8d372e7e47d0905a6c4243b529131cda34a488dc1b639594d&amp;scene=0&amp;xtrack=1#rd</link>
@@ -302,12 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/n4iaQjlOL7qQwnX7MicEu1NCuuH46fYRM1DPVrtCiaPO3rdYeQkrcW37ia58s0B2dCO1rLQAt0RYanPappEtyBh5vIxLSRQRFibCdicogPlyBrTIw/640?wxtype=jpeg&amp;wxfrom=0"/><p>10 月 22 日夜里，METR 发了一份报告。第二天，OpenAI 发了一份。两份放在一起读，是一个完整的故事。一份讲笼子，一份讲锁。OpenAI 那篇讲它怎么把前沿模型的训练环境锁起来，然后让自己</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg4MzY5MzAyMw==&amp;mid=2247515275&amp;idx=1&amp;sn=24fcc81f939a46a341e9845d701225c9&amp;chksm=ce08bd4a1daa57d4bcbd984c02af937fa75c3ee3cf3833aa9ef4129582f0639bd92fe745a9c8&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Tue, 03 Nov 2026 00:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[你的 agent 架构，是不是照抄了公司的组织架构图]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/n4iaQjlOL7qR1u66siaek04u3tuiciasVg9qvzbg8nxW2cuITy9nypadkf0QJMHIJd7MglMjntQH2a0q5Ju3X17BePibpVRnyZZblHN1DN2VVhSc/640?wxtype=jpeg&amp;wxfrom=0"/><p>这两年搭 agent，圈子里有种默契，subagent 越多，架构越高级。路由 agent、规划 agent、各领域专家 agent，上面再罩一个编排器。图画出来方框套方框，特别有安全感。10 月 2</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=Mzg4MzY5MzAyMw==&amp;mid=2247515274&amp;idx=1&amp;sn=43814f2f006a903ebd07f19dac2352d2&amp;chksm=cee1810453b3a4cc759d5da9f12cac3d127b74e19c8e46f020a1eb2d030718652d0e81c67331&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

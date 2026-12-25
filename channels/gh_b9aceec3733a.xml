@@ -10,6 +10,12 @@
       <title>gh_b9aceec3733a</title>
     </image>
     <item>
+      <title><![CDATA[为什么 AI 生图画远处的微小人脸和招牌小字，总是变成“外星鬼画符”？揭秘扩散模型背后的头号功臣与画质内鬼：VAE 潜空间 8×8 有损压缩]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_png/swpukQFIAUMnH4JodkCMQ1GRGJow46TRaqXxia1luWiaxLBU2nHXnwLhIrgHZdeDutGSPozA2oG7GZq92UYa5whDFGZyiaeoWu9cFNNfTm8eOc/640?wxtype=png&amp;wxfrom=0"/><p>导读：玩过 AI 生图和视频生成的朋友，一定对这种“精神分裂”式的画质表现印象深刻：让 AI 画一张人物大头特写，连虹膜血丝和皮肤绒毛都逼真得吓人；可一旦把镜头拉远画一张全身街景照，</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzE5OTA5MTAyOA==&amp;mid=2247486210&amp;idx=1&amp;sn=f3b9bfecb6a4fbba633cfc733647b569&amp;chksm=97ddf913b780c8591a08f4d6dd126703840f1cdb660cbcd9d77252abe7d4ee3e313ca2f1d244&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 25 Dec 2026 07:24:15 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[为什么不打开相机时摇晃旗舰手机，镜头里会传来“咔哒咔哒”的零件松动声？从电磁悬浮 OIS、滚珠限位墙到陀螺仪闭环防抖]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_png/swpukQFIAUPh5HdMXTAKYpECC9oZ32YEE7jicZCSwDg6Yf0lRqMHeodZCSWjnByOXAtcicFQK5ibiboIr0FzPcnJxRajsx2wLVExxyYmNhAupcg/640?wxtype=png&amp;wxfrom=0"/><p>导读：你有没有试过把现在的旗舰手机锁屏，凑到耳边轻轻摇晃两下？十有八九你会听到后置镜头里传来一阵清脆的 “咔哒、咔哒” 声，就像里面有一颗螺丝掉了下来！更神奇的是，只要你点开屏幕上的</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzE5OTA5MTAyOA==&amp;mid=2247486209&amp;idx=1&amp;sn=71c97a0fcbc5744a2aa33a3453130df7&amp;chksm=97c597b9a6fc19410b16772634a6f21c95726b09c2f177cbdaf7b82778e1834d9246cc7f6255&amp;scene=0&amp;xtrack=1#rd</link>
@@ -302,12 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/swpukQFIAUNwm1ueBVlGjtylQYH66avYibgrm0PmaBSWyZcI6qCyUVLCR83Wnj9PbDY9sQKUXUepY1XtzCWcY3ib3MCn97K674vsewFSc9k9E/640?wxtype=jpeg&amp;wxfrom=0"/><p>你有没有用过手机里的"扫描文档"？把一张合同、一张发票放在桌上，随手一拍。桌上光很不均匀，左边靠近窗户一片亮，右边被杯子投了一道斜影，纸本身也微微发黄。拍出来的原图是这样的：左半边纸是纯白，右半边的纸</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzE5OTA5MTAyOA==&amp;mid=2247485830&amp;idx=1&amp;sn=8e35ea25375e025e48ba8b6644f7ed09&amp;chksm=977875715371f95bd07c4dc496a4aaa28c143b23240a2aba34b0a8f1c27e27b902e2789e4312&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Mon, 26 Oct 2026 06:54:11 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[一张灰度图，怎么自动把"物"和"底"分开——大津二值化（Otsu's Method）]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/swpukQFIAUMROUJTvFT7icsnzwwicOY0DKRiazS78O8KxO7PDIHyqtQF4Xh4HQDjYO2MXfzXicx6j75L4IHbdicLWlnQ9aBGBSGnvG9IicMKxianicY/640?wxtype=jpeg&amp;wxfrom=0"/><p>你有一张灰度照片，想把前景物体和背景分开，变成一张黑白二值图（前景白、背景黑，或反过来）。最直觉的办法是选个阈值：亮度大于它的归前景，小于它的归背景。但阈值选多少？128？100？150？每张图的光照</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzE5OTA5MTAyOA==&amp;mid=2247485794&amp;idx=1&amp;sn=1d516ec22e4416205fd9e130ffab530a&amp;chksm=97d36177bf382da02aa5aefbfc5171247c72be6b9d5fa12e04eca309546b8e93ae44f74d3e5a&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sun, 25 Oct 2026 07:08:45 +0800</pubDate>
     </item>
   </channel>
 </rss>
