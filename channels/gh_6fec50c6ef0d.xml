@@ -10,6 +10,18 @@
       <title>gh_6fec50c6ef0d</title>
     </image>
     <item>
+      <title><![CDATA[Grok4.8敲定1.8T循环模型：1.7T让位，圣诞后先放beta，3.6T已开训约20天完成]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/2tDg2pWHTrSwmqCwovhOuicia0oVoibr1184TwQUibbxM4BBJWEv0HmicrHmhfluVPASRjvTibWIKxYL7ehSXYONzZBcyibqARmh4wB5u859ib73YCY/640?wxtype=jpeg&amp;wxfrom=0"/><p>圣诞前夜，xAI 把已经排好队的模型换掉了。更有意思的是换上来的那位：参数只多了一点点，本事全花在把同一段网络层翻来覆去地跑上。按马斯克的说法，这套打法在内部对比里把原定方案甩在了身后。是架构真赢了</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247507690&amp;idx=1&amp;sn=d6e6e3bb46d548f0fb69736924718b4f&amp;chksm=c1c0cd834ca5dbe918d8c847abc77f9f252be363ffe773cb97e7e666cfd3ddd8ef340e341625&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 25 Dec 2026 09:33:43 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[Ultralytics VLM对打YOLOE实测：21个骑手框只有13个真的，云端本地差在哪]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/2tDg2pWHTrR1p3UweWaHqyJROTyaRjAmG7x1zD90IyK829spOCGsAYJr5VAmq7qrVHjK2CgUlWsVrhIuo7CMibWbKQpEHuqUfrvAa9L5egKA/300?wxtype=jpeg&amp;wxfrom=0"/><p>斋浦尔街头一张图，模型报出 21 个「骑手」框，人工核对只有 13 个是真的，6 个是行人，2 个说不清。把 VLM 的 2B、4B 和 YOLOE-26 拉到工地和印度街头跑一圈，框多不等于检得准</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247507690&amp;idx=2&amp;sn=d01ae12a84f50ab52a7e014f1c3eac23&amp;chksm=c1a048ce6f2eca757778c604ba24fe5a85269bc76745190ccc0ad84761b8d7bff6fecc54ff58&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 25 Dec 2026 09:33:43 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[Dory2.0-4B发布！在AIME上击败Qwen3.6-35B-A3B，四档思考任挑，输出token反降44%]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/2tDg2pWHTrR1xRXboyUZektMk7oCXjwibNVIV6ZbY3zibXEvw5licJRYRVx9ABXqL61XibdwNR0ibFFiczbWE7Q4OpHyMA38lQDsic7DhcD2SMLe8c/640?wxtype=jpeg&amp;wxfrom=0"/><p>一条推文把 AI 圈炸了一下：40 亿参数的小模型，在三项数学测试里压过了 350 亿参数的千问。传得最凶的说法是「小模型逆袭」，可把英伟达那张完整对比表摊开看，事情比一句话有意思得多。不给参数加码</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247507664&amp;idx=1&amp;sn=2650c0833210b9dadca17278b164156e&amp;chksm=c153db7ee570797bc6ad4aac7d724eb818aa8405494957c22c4f47f5fd6711aae14196ef3d3a&amp;scene=0&amp;xtrack=1#rd</link>
@@ -296,18 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/2tDg2pWHTrTgO5VzsQhTN9GoyylENUUzLeD9PHo7zZAozPkmTh5pxw31KXwSCL4zFkJYcFLGkpUrcDhic0nvqxkJDPucCvoau1831eEW1D1g/640?wxtype=jpeg&amp;wxfrom=0"/><p>大模型越做越大，动不动几百GB的权重，普通人的笔记本只能干瞪眼。这两天，一家实验室丢出一个有点反常识的新模型：264亿参数，权重压到20GB左右，一台内存够用的笔记本就能本地跑，还在显卡内核生成的基准</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247506690&amp;idx=1&amp;sn=4018bc3239a74e6346dfb1d22a51da96&amp;chksm=c1dafbe471a1ad1d87adada7f08dbbfd3336fcf8a0cebebbad8c68a5ecab58a5337cdc7b6f2a&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Mon, 23 Nov 2026 09:52:08 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[AI时代10x工程师的秘诀：把不可能的活接下来]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/2tDg2pWHTrS0YSHTTdibJkgs3DNUsBpsFV4vyJRErNkpnHyZqFd1iaNZpCAwhCZLqHlxjDyv0h3Uiavp6MScz7T9oSymp26EIiaSbvAHoXyjwDw/300?wxtype=jpeg&amp;wxfrom=0"/><p>"10 倍工程师"这个说法，被喊了多少年，还是没人说得清到底怎么炼成。到了 AI 时代，答案看着像是明摆着的：开一堆 agent 让它们互相调度，活干得多十倍，人不就成了？真这么干，多半只换来十倍的</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247506690&amp;idx=2&amp;sn=9265f2771c87902d03aae1e457b01acd&amp;chksm=c1d848dc26aaec1b86cb8530ab52a600c0130601b4dd1006bdd412abe5181e34123acec202e4&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 23 Nov 2026 09:52:08 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[AI时代10x工程师的秘诀：把不可能的活接下来]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/2tDg2pWHTrS0YSHTTdibJkgs3DNUsBpsFV4vyJRErNkpnHyZqFd1iaNZpCAwhCZLqHlxjDyv0h3Uiavp6MScz7T9oSymp26EIiaSbvAHoXyjwDw/640?wxtype=jpeg&amp;wxfrom=0"/><p>"10 倍工程师"这个说法，被喊了多少年，还是没人说得清到底怎么炼成。到了 AI 时代，答案看着像是明摆着的：开一堆 agent 让它们互相调度，活干得多十倍，人不就成了？真这么干，多半只换来十倍的</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247506681&amp;idx=1&amp;sn=4fc16a2601965fb34701b4bdb68ad2c7&amp;chksm=c185f12de263208a32924a37c4fad0fbebd60a1398386ba5606ffe385ac56c671da155987744&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sun, 22 Nov 2026 10:37:51 +0800</pubDate>
     </item>
   </channel>
 </rss>
