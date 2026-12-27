@@ -10,6 +10,18 @@
       <title>gh_5138cebd4585</title>
     </image>
     <item>
+      <title><![CDATA[CNN也能玩Loop？不到一半计算量，反超循环Transformer]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/nFNzd9xjFeAbMqjWOBQo6aIJqE7nvsyuADOm49gofNw2kRJMT4nrUTpUDQDJA9iapeteEY07zC7aiaVlpKhzDkVIibc9gbADt5I069ickxzC918/640?wxtype=jpeg&amp;wxfrom=0"/><p>Loop 的红利，并不专属于 Transformer。上个月，智谱 GLM-5.4 的发布，让 Loop Transformer 架构再次受到广泛关注。不同于传统 Transformer 逐层执行的计</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&amp;mid=2247724909&amp;idx=1&amp;sn=fe091fbd8ce3fc989c4559ab7fdf69d0&amp;chksm=976bc3eec37fdc9d2241d4b118c433b35051ed38c53ca2fa58027abdeea26539cf6ab6688f9e&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sat, 26 Dec 2026 21:20:33 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[近7万下载量！阿里工业级多模态Agent安全基准火了]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/nFNzd9xjFeBszrN0MWPCNPHIeBKrz95leYSshg4Wwt7TRWDtSFXDndrxtfF4Z3J9ia0V1AENYGuiamyGx9lrFgNy9Gz4cHFRKKbL3P7DKwnoc/300?wxtype=jpeg&amp;wxfrom=0"/><p>Agent 时代日新月异，安全问题也层出不穷。阿里巴巴安全部扎根阿里内部全域 Agent 业务，深入研究 Agent 安全的原理与体系，构建了多项工业级 Agent 安全评测基准，受到社区广泛关注和复</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&amp;mid=2247724909&amp;idx=2&amp;sn=59d7c8b49db702848e6cc3cec3ac7fb2&amp;chksm=976be74b9720127b1fda8987137f5a8dfad84895d181db678fdfd619608882e1d81df564c934&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sat, 26 Dec 2026 21:20:33 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[什么才是「真正的端侧模型」？面壁智能给出新答案]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/nFNzd9xjFeCLYAQGSmiahMbxhgU3AziaoIOYElKrJJbJNpGUL682LGPMlPIXc944b9Y7dB96BiaaWhXPEc4nb4hCXq1TPZyLukSeVszwNJ260I/640?wxtype=jpeg&amp;wxfrom=0"/><p>AI 的下一场进化，正在我们手边的设备上发生。能在手机上跑起来的大模型，就是真正的端侧模型吗？以实时视频对话为例，识别一张照片和持续理解手机摄像头传来的画面，完全是两回事。后者不仅要求模型看得懂不断变</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&amp;mid=2247724882&amp;idx=1&amp;sn=a47b7003cd507035bcac92146c79a4ae&amp;chksm=970d35533feded824eced982f6f99c0a2b39ce35356ed48c7081c6a060fbe10a192230e4c522&amp;scene=0&amp;xtrack=1#rd</link>
@@ -296,18 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/nFNzd9xjFeDStiaQIxBvt223lzIqBC7tUWaVaOlMHkJ30tO9mz5JK7MY81uHjKUTBriaFCLz4gBpne3NXKib0JiaoLgmlzUVROicpXmRsUalPfAM/640?wxtype=jpeg&amp;wxfrom=0"/><p>不靠梯度、不重新训练，一个大模型竟然把自己的权重改好了。1947 年 2 月 20 日，图灵在伦敦数学学会的演讲里说：我们想要的，是一台能从经验中学习的机器；让机器改动自己的指令，就是实现它的机制，“</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&amp;mid=2247724047&amp;idx=1&amp;sn=0f7d52679594b122f1f23b720546bde7&amp;chksm=97a7c49d4ee31820c567cf65d270151799053ff65e49feda1b3a846ab94113a7158e87d5fbc4&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Sun, 22 Nov 2026 20:04:20 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[80位学者梳理多模态智能体记忆：297种架构，仅17种自进化]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/nFNzd9xjFeClCSMibMNvqbb2hNr50WjbUO38HbsOfBjhCia9cW4iau9nSx7IyMflXicC97tSLx3R3ia3BSaZbT4ZV20RyTiaQhDyUuh3A0ibkwOiaPY/300?wxtype=jpeg&amp;wxfrom=0"/><p>从纠正一条错误记录，到主动改进后续检索规则，Agent 记忆正迈向更高层级。©作者 | Qingyue Jiao单位 | 圣母大学博士生研究方向 | 多模态智能体记忆与长期交互智能体看到杯子被移动后，</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&amp;mid=2247724047&amp;idx=2&amp;sn=b170203a2abf5ebe577357cdf97f1a6d&amp;chksm=978e695e7900c46586f7e5c2feb61542a0e66dcfc73197d30d94a92395458ff6a6c54b5192b5&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sun, 22 Nov 2026 20:04:20 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[ICLR Rebuttal成独角戏？超「5700篇」论文无人回应]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/nFNzd9xjFeDiaVhHcXDkLalN5CYKMaQCssFmlmnvbcGvsWwEjDIAVsMDrVjuDjA0w4XZ7Xmeiaz17VPK3r4rJEmWibh5T8BhjzqVJSVVmW0WKg/640?wxtype=jpeg&amp;wxfrom=0"/><p>补做实验、逐条回应质疑，作者却仍等不到审稿人反馈，ICLR 公开评审引发新的争议。ICLR 2027 的 Rebuttal 已经结束，但仍有数千篇论文没有等到任何审稿人的公开回应。Rebuttal 截</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&amp;mid=2247724026&amp;idx=1&amp;sn=04d688e2caddfa101e605a0f08e9a1e9&amp;chksm=97eb99304c834a1a241c48a611cc933fdba6a2c092f023db2fb75e5e086dd340b03075309da7&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 19 Nov 2026 22:23:15 +0800</pubDate>
     </item>
   </channel>
 </rss>
