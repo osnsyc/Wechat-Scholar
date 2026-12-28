@@ -10,6 +10,18 @@
       <title>gh_6fec50c6ef0d</title>
     </image>
     <item>
+      <title><![CDATA[HorizonKV v0.3.0开源！Qwen4百万token显存砍近半，但这几处得先看清]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/2tDg2pWHTrRlQUEicEnTh22FwOBibKeEktlicPW3XoXq7Zz4ylibEAgReuHWTK7TOw7iayy0nibs9WiakwNuVzYvw3AMvRwC1OPLGMJC0hPQOcWIko/640?wxtype=jpeg&amp;wxfrom=0"/><p>在本地跑百万 token，最先撑不住的往往不是算力，是显存里那份越攒越大的 KV 缓存。一个 MIT 开源项目 HorizonKV 今天放出 v0.3.0，思路很直接：模型权重不动、不重训，把冷掉的</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247507770&amp;idx=1&amp;sn=db48262b60e5780c4b71b99fecc26730&amp;chksm=c1deb537b004f13abd0673392b8b6e50440925fe272bf4021f67ff76ad3a50a853bf38c47820&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 28 Dec 2026 08:29:54 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[1222万只是开胃菜，2038年还有1545万排队：毕业生峰值图里，三个容易被忽略的前提]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/2tDg2pWHTrTcFB7yPqtVtNEYItVkLCz6ZZGDTTa7HpgiafbmBcJ6OAUc3pQKOfoug97cZLo9RT6mEN11wibP4TgHhLiciarZ17XFbV3Micj3LCyk/300?wxtype=jpeg&amp;wxfrom=0"/><p>「熬过这两年周期就好了」，这句话最近不太有人信了。一张预测图把话说到最直白：2025 届高校毕业生 1222 万，2038 年还有约 1545 万在路上排队。发图的人补了一句更扎心的，今年大概率是未</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247507770&amp;idx=2&amp;sn=65c3a26a3a03232413ea7c5737b51545&amp;chksm=c13ddf5422051b98725a537cce36511cf972233f3aa1accdeb46c5016ab5624d26800532120f&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 28 Dec 2026 08:29:54 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[Ling-3.3-Flash圣诞开源！560B参数不变AA指数涨11分排开源第2，幻觉率降四成，MIT商用配DSpark加速]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/2tDg2pWHTrRm7LKRzBmnjzicza6rTg0hChdx88RyI93anQ8nKelUcKDeXzOYa0yetxD6NgdqMLt0PjDC4l0Qu6FjMDSgIwgmRBbwq3pgepNM/640?wxtype=jpeg&amp;wxfrom=0"/><p>圣诞夜的开源圈没闲着。蚂蚁百灵把 Ling-3.3-Flash 的权重直接放了出去，参数规模跟 17 天前那版一模一样，榜单分数却往上蹿了一大截。不用加卡、不用改参数表，这波提升到底是练出来的，还是</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247507751&amp;idx=1&amp;sn=82eb4bbe64d436902a43d91ef86def87&amp;chksm=c126d031e63ae1f4af7b4631b30df68120c3c58bde099159739c031db5cd826e65ad2fef4a9e&amp;scene=0&amp;xtrack=1#rd</link>
@@ -296,18 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/2tDg2pWHTrTcBBicqhH9JKoCgLe4NH2erBeoMzclwsyqxtibuykXxvGbia0LibianhpvxkFVKkHscP0hoThXxGOxa8X6oXLAdWJGJHRTSeiaTX5lw/300?wxtype=jpeg&amp;wxfrom=0"/><p>一张拍歪的表格，人眼读起来不费劲，直接和空白模板相减却是满屏报错。页面是斜的，一角离镜头更远，手写栏又多出模板上没有的内容。要让比较有意义，得先把两张图放进同一个坐标系。图像对齐干的就是这件事：把书</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247506894&amp;idx=2&amp;sn=3d7880b691b346850fbfd03ab160ccdd&amp;chksm=c1bf1881ce6b663ce71e3e2f5dcfc6ea2cf238bf619b304e45792e544e59ea6d12bc6de29736&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Fri, 27 Nov 2026 10:06:30 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[港大CLI-Anything：让AI不点鼠标操作软件]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/2tDg2pWHTrSU3anVbIHzUdoibeTicVrFic4Se8oPeDnN0ZhG4K0urEegVAfFLJnEG1kXG8xOrMvxqHibVyBJmFo9v5tpvYQwKjcbsBP5NibeTqicY/640?wxtype=jpeg&amp;wxfrom=0"/><p>让 AI 去操作 Blender、GIMP 这类专业软件，大多数办法是让它盯着屏幕截图，找按钮、移动鼠标、点下去。这条路又慢又费 token，界面一改版，之前记下的坐标全作废。香港大学团队换了个方向</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247506857&amp;idx=1&amp;sn=f146ad012690734cbc5b8b97873aba11&amp;chksm=c1785c8fae4e866ad9a6ce08a44680680d5386161dd1577fb47f8011982ceaff9bc815690c2c&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 26 Nov 2026 09:52:31 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[转做AI产品工程，最难的是界面这道坎]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/2tDg2pWHTrTnfGpPw7dIpglB3711uvb3g2ReWo4pPkqaxuThJTxRl2Jq4lwKzoAEjRicPnt7iciclhxMWaU86pib9gjYZZ8Hd7JrXKUn3ddkSE0/300?wxtype=jpeg&amp;wxfrom=0"/><p>一位做功能开关的工程师，转岗去做 AI 产品工程。有人问他这跨度大不大，他的回答有点出人意料：没招聘启事说的那么大。不管你做不做 AI 产品，软件工程这行本身正在剧变。就算一直守着老本行做系统，也躲</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247506857&amp;idx=2&amp;sn=0f73dd6be76a668f5fce76b6d5037d40&amp;chksm=c10c6e014f902230bcd1f3a98b83c9d047df9f3fa3f54a9f4ee4f3996c0fc072e80e5ca181f0&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 26 Nov 2026 09:52:31 +0800</pubDate>
     </item>
   </channel>
 </rss>
