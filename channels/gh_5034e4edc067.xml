@@ -10,6 +10,12 @@
       <title>gh_5034e4edc067</title>
     </image>
     <item>
+      <title><![CDATA[Claude桌面端被指植入木马，Anthropic承认后连夜删除]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/QsOstc0fpvlicMXaZZibCmRje2jucOALygp1her9nzvdWicmmfvcn8XR1TaEMT5El39ibypy3D9rbjJdia3N3ib9nUZibNyzfP6yeNlnx6skVnDZoc/640?wxtype=jpeg&amp;wxfrom=0"/><p>前两天，有开发者逆向拆开Claude Desktop，在安装包里揪出一个255KB的加密探测模块，很快在海外技术圈传开。Anthropic Claude Code团队工程师Addy Osmani随后出</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&amp;mid=2650460353&amp;idx=1&amp;sn=5029c2c4bbe3c011ce9f1471ff2b2169&amp;chksm=bfbd1805194161eb3235e5abea550903364dc3e0f603233d94d2f3d7231e572b9f94a16ee1f3&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 29 Dec 2026 10:53:34 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[8GB显卡跑通DeepSeek V4.1和Qwen 4，扒开LocalMaxxer源码看懂了]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/QsOstc0fpvlj8q92Aj8zGjo3b524BFU2iaosYFwIlmicD8Ch5scrbShE6vkSF9jibuLQaRsLhZGb7fwiaX9UeaxTAbDiaBPq3dDgYFSZvPHStSCQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>前两天聊本地部署DeepSeek V4.1 Flash，大家还在讨论96GB显存的RTX Pro 6000的价格。这两天看到一个GitHub上新冒头的开源项目LocalMaxxer，直接把硬件门槛拉了</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&amp;mid=2650460279&amp;idx=1&amp;sn=b79cfc5585608cf2f53c422a9a4858c3&amp;chksm=bf020810efe6ae170929e37a4f3324a8760c2bb420386fe87cbe3f5b9275320a6e9833d772bc&amp;scene=0&amp;xtrack=1#rd</link>
@@ -302,12 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/QsOstc0fpvlDYPbuZgOa66ROXVygMpdGHYcCS4fcLQjol5WTqXJnB6VSrSqiarZibPIqkbZVmvKffrrkDbCthS3wXLgXTIyfW11nYHB2RGTzU/640?wxtype=jpeg&amp;wxfrom=0"/><p>前 OpenAI 研究员 Will DePue 发了一条长帖，一口气点名 DeepSeek、月之暗面、MiniMax 和蚂蚁，称它们的六个模型留下了 Blackwell 的初始化指纹。Will 曾参与</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&amp;mid=2650457175&amp;idx=1&amp;sn=0bd9119cfd0dca2c4d08f8238a57692f&amp;chksm=bff656ed2674d5d1afbdb3d3b8105e4ae2966d5153743d9f7e6ee0cd37c9b3d34c543fd0b449&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Tue, 17 Nov 2026 19:21:28 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Strata“黑魔法”：12GB 显卡如何跑起 Qwen3.8-Flash-Next]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/QsOstc0fpvlHvCBCoFliaibHEPrlSkNpxCQuoDAwYyqLdfBMpjhR9fZichZtsxVfbkoUOPMicRHuFarj8exSy8kGgcoJzNI4ial0PkN2IrZe1NEM/640?wxtype=jpeg&amp;wxfrom=0"/><p>今年9月，开发者 Niko1221 开源了 Strata。它最初想做的是：用一张12—24GB的 NVIDIA 显卡，配64GB内存和桌面 CPU，跑起125B的 Qwen3.8-Flash-Next</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&amp;mid=2650457133&amp;idx=1&amp;sn=bf0c93ede2926b74021418128f9ac6c1&amp;chksm=bf52f90e77c4df671fb6caa5cebfb756861147bc53283d7a1e8671c3bddc1515307c300569d1&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 16 Nov 2026 21:53:19 +0800</pubDate>
     </item>
   </channel>
 </rss>
