@@ -10,6 +10,12 @@
       <title>gh_6fec50c6ef0d</title>
     </image>
     <item>
+      <title><![CDATA[Qwen4-35B-A3B别只盯显存：27个量化版实测，12GB以下token最多涨到3倍，16GB最稳]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/2tDg2pWHTrTZ46icSSyfwGVQToW1F60ujfhic4eEbL3PmW8tGgBI87w5anAB8khyUVq3T8MYcZCvoobjG27eqE7kAv4wwsfp5C9eRvl4CgXLc/640?wxtype=jpeg&amp;wxfrom=0"/><p>本地跑千问 35B，显存压得越低越划算吗？一份覆盖 27 个量化版本的横向实测给了反直觉的答案：模型压得太小，AI 反而更爱说废话，输入输出消耗的 token 成倍往上翻。这 27 个版本覆盖 8G</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247507781&amp;idx=1&amp;sn=1e53aa20be107fd4b7d0f290fc5467c4&amp;chksm=c11f2f3b264419d2152a5e27f69dddaee3b32e8b4c8fd671eb6ec5abfc030c2139ef5a098b4a&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[HorizonKV v0.3.0开源！Qwen4百万token显存砍近半，但这几处得先看清]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/2tDg2pWHTrRlQUEicEnTh22FwOBibKeEktlicPW3XoXq7Zz4ylibEAgReuHWTK7TOw7iayy0nibs9WiakwNuVzYvw3AMvRwC1OPLGMJC0hPQOcWIko/640?wxtype=jpeg&amp;wxfrom=0"/><p>在本地跑百万 token，最先撑不住的往往不是算力，是显存里那份越攒越大的 KV 缓存。一个 MIT 开源项目 HorizonKV 今天放出 v0.3.0，思路很直接：模型权重不动、不重训，把冷掉的</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247507770&amp;idx=1&amp;sn=db48262b60e5780c4b71b99fecc26730&amp;chksm=c1deb537b004f13abd0673392b8b6e50440925fe272bf4021f67ff76ad3a50a853bf38c47820&amp;scene=0&amp;xtrack=1#rd</link>
@@ -301,12 +307,6 @@
       <title><![CDATA[腾讯DFly2开源！吐字快4.2倍还不加显存]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/2tDg2pWHTrQBEEEVVgmdUKq49WmOUxMQ11kORGf5wJlC4RMGx4C9WhJlLjOVXDSVzgQstBDBBaBUfFrpNpuv44UrVhH6TibwVQrV6kLJ0HYw/640?wxtype=jpeg&amp;wxfrom=0"/><p>官方宣传图：Hy4 flash 搭配 DFly2，吐字速度最高提升 4.2 倍大模型吐字慢，十有八九卡在长文上。上下文拉到几十万 token，每吐一个字都要把整段材料和全部权重重过一遍，等得人心焦。</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247506894&amp;idx=1&amp;sn=58fbbec5a45605df76ee4d296fb62ad8&amp;chksm=c12dbedb0e02bcf884581a94a929210327ef888eb7b1ca2f3b6757eee66826f45f5e0f887b35&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 27 Nov 2026 10:06:30 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[图像对齐8组全过：ALIKED联手LightGlue]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/2tDg2pWHTrTcBBicqhH9JKoCgLe4NH2erBeoMzclwsyqxtibuykXxvGbia0LibianhpvxkFVKkHscP0hoThXxGOxa8X6oXLAdWJGJHRTSeiaTX5lw/300?wxtype=jpeg&amp;wxfrom=0"/><p>一张拍歪的表格，人眼读起来不费劲，直接和空白模板相减却是满屏报错。页面是斜的，一角离镜头更远，手写栏又多出模板上没有的内容。要让比较有意义，得先把两张图放进同一个坐标系。图像对齐干的就是这件事：把书</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247506894&amp;idx=2&amp;sn=3d7880b691b346850fbfd03ab160ccdd&amp;chksm=c1bf1881ce6b663ce71e3e2f5dcfc6ea2cf238bf619b304e45792e544e59ea6d12bc6de29736&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Fri, 27 Nov 2026 10:06:30 +0800</pubDate>
     </item>
   </channel>
