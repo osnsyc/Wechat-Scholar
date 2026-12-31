@@ -10,6 +10,12 @@
       <title>gh_f24964232d76</title>
     </image>
     <item>
+      <title><![CDATA[看完 Sebastian Raschka 整理的 102 个开源大模型架构图，聊聊今年做推理引擎的一些变化]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/gvzXpmzO2KYGib1ccs16TlPrpHSm9X2B5T1kLsdwDibBGic9XQdoKNRgEwjPtIm2E7Yib6sLGuY3HtPbCcibZBvuGuNwQy6zQYic38dRZ3MR7Py7Q/640?wxtype=jpeg&amp;wxfrom=0"/><p>本文由 Gemini 整理而来。前两天看到 Sebastian Raschka 把今年公开权重的 102 个大模型的架构图拼到了一起，放大看了一遍，里面不少模型我们今年在 SGLang 里都适配过。我</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ==&amp;mid=2247533281&amp;idx=1&amp;sn=49c686c110cd1c228bfc246be0702ea0&amp;chksm=9ed72a63b0b3834fd3ba18043e821a13bf4d46fc3ba17d6c00fbe6343d39d2a6186fc8b02936&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[从北门出发，用 MAGI-2 逛成都动物园]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/gvzXpmzO2KYPW84ab4eWLeLz1FpoWYF674W2fxmzTygYe9mo8tCglTG1y24y5XxH3KicW3PyutqWCHUAIEbBWXhK2IfBK5yHuphmeQ0xImEA/640?wxtype=jpeg&amp;wxfrom=0"/><p>从北门走到红鹳池，再去熊猫馆，这趟游园先剪出了 14 分 20 秒。每一帧的底片都由 SGLang Diffusion 运行 MAGI-2 无损模式生成。视频还没完全做完，先和大家分享这一版。 全片为</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ==&amp;mid=2247533271&amp;idx=1&amp;sn=58de51b32e73e044af41d189a6e40e0f&amp;chksm=9e7e23b48f40f84232597da38aad5cbaa3d68b6e52904be53885e13e9ca4076e0eff30f100da&amp;scene=0&amp;xtrack=1#rd</link>
@@ -302,12 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/gvzXpmzO2KZ3K9KSDNqqictJLlHDvlV3NM59eeOroedpHJlegpb3G5unsK60OU05jorcePFalibjXokLs1D1CWaS29EtIicxIVvqnCMLIAfv5I/640?wxtype=jpeg&amp;wxfrom=0"/><p>本期「SGLang 技术解读」：MiniMax-H3 的 DiT 光 BF16 权重就有 61.7 GiB，SGLang 让它在一张 RTX 4090 D（24GB）上跑起来并提速：逐层 offloa</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ==&amp;mid=2247532593&amp;idx=1&amp;sn=890d9839e836941b051ba985a8a216d7&amp;chksm=9e88afac3923c05c3d845c8420e3e810d33cd055f749b9a119ab4ce1e3b7b08d3bcce9240dc7&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Mon, 19 Oct 2026 20:26:04 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[DeepSeek V4.1 全景：跨层共享 KV、mHC、Engram 查表、有界重放 | SGLang 技术解读]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/gvzXpmzO2KZQtvw5SLbY4DgfrtvpfGfNrSx4ibcjcrkwFx6O4RgZOAllEtEs4UCFVvvo9YpxodZp1mTaic2opbBNxrz1m7VcFhYwWhk4JYlUA/640?wxtype=jpeg&amp;wxfrom=0"/><p>本期「SGLang 技术解读」：DeepSeek V4.1 全景。三个反常识的设计：40 层里只有 4 层生成长距离 KV、其余层都在复用；模型带着两张共 189 GiB 的查表；prefill 时后</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ==&amp;mid=2247532586&amp;idx=1&amp;sn=2a9f97f969df69799524b496dc6babc4&amp;chksm=9e72d865f97b6ca8839c3a7e2985c419e48a275be0198866903100c73cb0c4dffdc8a517b686&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sun, 18 Oct 2026 23:07:21 +0800</pubDate>
     </item>
   </channel>
 </rss>
