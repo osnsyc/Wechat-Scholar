@@ -10,6 +10,18 @@
       <title>gh_6fec50c6ef0d</title>
     </image>
     <item>
+      <title><![CDATA[UD3.5量化Qwen4-35B-A3B，16GB跑起来：Terminal Bench 4.1登顶，思考更短]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/2tDg2pWHTrRxe55XSjdkicph5hgYPibX41yBrsmMxqf3JZQ2CyNWCRqxNR8Xb3lRF7V8jjR1ZicHEy5BwYdJJRbXPxYeaRQXMDa2dibonOF87FI/640?wxtype=jpeg&amp;wxfrom=0"/><p>给大模型压体积，最怕省下显存却压坏了脑子。12 月 28 日，Unsloth 放出 Dynamic v3.5（简称 UD3.5）量化算法，头一个落地就是 Qwen4-35B-A3B 的 GGUF 文</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247507946&amp;idx=1&amp;sn=34d93158cc7c4fcf7ae755a6cde0496c&amp;chksm=c12640c0761d7ce7b36be298bba327c457f525887b0b64d8e51afd4e28fa886b1a99a93fd05a&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sat, 02 Jan 2027 09:43:26 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[Nano Banana 3自动标注实测：112个掩码导出COCO前，先核26个画歪的框和7段被误删的木头]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/2tDg2pWHTrTsGMf7euHMHTJkPmHhoaxJZz3LGA0G8J6Cd1BQ9OVsy3Do8MicWicibsUNOwNkEN62yVN54JQwOIS5aABhhb5rBrLLszSjomA7QM/300?wxtype=jpeg&amp;wxfrom=0"/><p>给目标检测准备训练集，最费人的一直是抠mask，跑模型反倒省事。一张街景里有十几个人，人身上还挎着包，包和人贴在一起，手工描一遍边界就得耗掉半天。换个思路：让 Nano Banana 3 直接吐彩色</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247507946&amp;idx=2&amp;sn=0dc0ae006b0a50ce08ff3fe93cfe1d63&amp;chksm=c12bbe555bd9b861ffc6d8cba2a9eafe9fc7c7ea6bad8e611fce662da06bac1dee661bb8f37d&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sat, 02 Jan 2027 09:43:26 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[只有2%的程序员靠AI提速10倍，头部1%几乎不写提示词：把业务规则搬进YAML，再让独立校验兜底]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/2tDg2pWHTrTlPXQB9Mlr6ueOx12nakGyKZs8rNKjg5qSxibuzreUiaDfa1rDa66RWmgsxc1TZspUibvBV66WkuaATUCEmH2zWGqb7JbybFmFKE/640?wxtype=jpeg&amp;wxfrom=0"/><p>一提 AI 写码，老板脑子里常冒出同一个画面：裁掉一半人，产出翻十倍，利润表立刻好看。真按这个剧本去推，多数团队会撞上一堵墙。有份针对开发者的实测研究问了一个很直白的问题：用 AI 之后，你真报过</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247507900&amp;idx=1&amp;sn=508cb9eb69bffe3b7b50a2b54738de9f&amp;chksm=c1543e187197b06cef15bccd9ff7468404627d4707834f76279ebf96dd69db4f977ec6b09f5b&amp;scene=0&amp;xtrack=1#rd</link>
@@ -296,18 +308,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/2tDg2pWHTrSoJcpW3zlibowFkDiaoyJulNLwOmutmmWWrhqPVHMtdF5icqSIMEZ7iattbjPd6b8ib7LdOCWu6viaFNIEBLicbtmwLNrADoM7ibYGK6E/300?wxtype=jpeg&amp;wxfrom=0"/><p>说实话，AI 在那儿一行行往外吐代码的时候，你平时在干什么？我以前的答案是：盯着看。真就只是看着，改动一行行刷出来，我冲着还没完全读懂的代码点点头，心里安慰自己等它跑完再好好过一遍。有时候确实做到了，</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247506997&amp;idx=2&amp;sn=380085d4f4863397d094841a582d2b13&amp;chksm=c1269f991e5df3f6c9dea32409dacd4cfa0777f79f060f8ccd2976165649c924bebdc248f9bc&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Tue, 01 Dec 2026 08:39:38 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[GLM-5.3塞进一台Mac，GLM-5.5曝3万亿参数]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/2tDg2pWHTrTw0r8JVPnZibKH8xGy4Cib3KPLjklppPC4E6E69AtqFLY6wbj47Jk7Ej6wuMFDANQ01FZOyNeBv7yDbe8aGfQzzLOUsFbciaJuOA/640?wxtype=jpeg&amp;wxfrom=0"/><p>把完整版旗舰大模型塞进一台桌面机，连续跑满一整天，没崩，也没动硬盘交换。几乎同一周，另一条消息在圈里传开：智谱管理层在上海路演时说，下一代旗舰的参数量是当前版本的四倍，年底发布。一边往桌面上塞，一边</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247506979&amp;idx=1&amp;sn=63cca12ea0a253a8daf36ab4032f42e5&amp;chksm=c13c2cfdbd374bab156cda3db8f905546206f73f89f2fdf1588a4a880475c874c5a07a69bb60&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 30 Nov 2026 11:10:59 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[给 AI 一张产品地图，测试 token 省三分之二]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/2tDg2pWHTrT6IZquVGPrFh4T5IpCx4CicnicNtiadFcpj4E876uw9NKichPBmuYWhBMfGdvPT7lR0MYOceTBNYEctsMrNRSh5ccdPhozvb77Bh8/300?wxtype=jpeg&amp;wxfrom=0"/><p>过去一年，做软件和产品这行的玩法变了不少。等 Claude Code 真正好使了，软件工程基本就剩两件事：会不会指挥编码智能体，以及能不能同时管住好几路。这段时间我大部分精力都花在指挥它们成批吐代码</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=Mzg5ODAzMTkyMg==&amp;mid=2247506979&amp;idx=2&amp;sn=3211889838f0bbde1b96cbe0ebcb0e31&amp;chksm=c1c85b111e9144ff156b0bc59939ce82f48c345737a1d0adb3b63d15ef1c9177f2aad08bbac4&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 30 Nov 2026 11:10:59 +0800</pubDate>
     </item>
   </channel>
 </rss>
